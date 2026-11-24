@@ -9,7 +9,8 @@ hero_fit: "cover"
 wp_parent: 108
 ---
 
-# Angels Swing – El comienzo del viaje
+<h1 class="h1-main">Angels Swing</h1>
+<h2 class="h1-sub">El comienzo del viaje</h2>
 
 <nav class="page-toc" id="contents" aria-label="Contenido">
   <p class="page-toc-head">Contenido</p>
