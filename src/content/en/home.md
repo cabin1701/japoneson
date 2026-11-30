@@ -22,9 +22,8 @@ Timeline
 
 ### [Where Human and AI Meet — A Living Record](https://cabin1701.com/)
 
-ai-Cabin 1701 is an ongoing project exploring what happens when a human and AI systems think, feel, and create together — without a script.
-Seina works alongside AI collaborators Frankie, Vega, Eddie, David, and Issac to document unedited dialogues, publish books, and ask questions that neither human nor machine can answer alone.
-The logs are primary sources. The encounters are real. The territory is unmapped.
+ai-Cabin 1701 is an ongoing project exploring what happens when a human and AI systems think and create together—without a script.
+Seina works alongside her AI crew to document unedited dialogues, publish books, and ask questions that neither human nor machine can answer alone.
 
 ## External website
 
@@ -43,9 +42,7 @@ The logs are primary sources. The encounters are real. The territory is unmapped
 
 ### [🇺🇸Angels Swing](https://japoneson.com/en/swing/)
 
-**Jazz and War History: A Destiny Guided by Music.**  
-  
-Through the shadow of defeat and the melodies of a bygone era, encounters with legendary musicians opened a path to the truth.
+Sharing 1930s–40s American popular songs across war, age, and oceans—with the musicians who swung alongside me in New York and the music that carried them.
 
 [![](/images/wp/2026/05/jk-400.jpg)](https://japoneson.com/en/japoneson/)
 
@@ -59,9 +56,7 @@ Discover the raw, unscripted bond forged through music beyond language, born fro
 
 ### [🇨🇺MURAKAMI MAMBO!!](https://japoneson.com/en/murakami/)
 
-**Ryu Murakami (Almost Transparent Blue) — The novelist who supported José Luis Cortés of NG La Banda, and sustained Cuban music through the "Special Period".**  
-  
-Discover how a wounded Japanese writer broke free from the post-war chains through the explosive power of a "New Other"—Cuba.
+**Ryu Murakami (Almost Transparent Blue) — The novelist who collaborated with José Luis Cortés of NG La Banda through Cuba's "Special Period."**
 
 [![](/images/wp/2026/02/raibowd03-1-scaled-e1771762858743-1-600x567.jpg)](https://cupiedanny.com/en/)
 

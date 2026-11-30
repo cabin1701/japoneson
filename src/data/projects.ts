@@ -16,7 +16,7 @@ export type Project = {
   image: string;
   imageAlt: string;
   taglineBold?: string;
-  description: string;
+  description?: string;
   href: string;
   external?: boolean;
   es?: ProjectTranslation;
@@ -30,12 +30,10 @@ export const projects: Project[] = [
     flag: '🇺🇸',
     image: IMG('2026/05/CDjacket-1024x1024.jpg'),
     imageAlt: 'I Have a Dream — Seina album cover',
-    taglineBold: 'Jazz and War History: A Destiny Guided by Music.',
-    description: 'Through the shadow of defeat and the melodies of a bygone era, encounters with legendary musicians opened a path to the truth.',
+    description: 'Sharing 1930s–40s American popular songs across war, age, and oceans—with the musicians who swung alongside me in New York and the music that carried them.',
     href: '/en/swing/',
     es: {
-      taglineBold: 'Jazz e historia de guerra: un destino guiado por la música.',
-      description: 'A través de la sombra de la derrota y las melodías de una época pasada, los encuentros con músicos legendarios abrieron un camino hacia la verdad.',
+      description: 'Compartir las canciones populares estadounidenses de los años 30 y 40 más allá de la guerra, la edad y los océanos, con los músicos que swinguearon conmigo en Nueva York y la música que nos llevó.',
     },
   },
   {
@@ -43,12 +41,10 @@ export const projects: Project[] = [
     flag: '🇨🇺',
     image: IMG('2026/05/jk-400.jpg'),
     imageAlt: 'Por La Chocolate — JAPONÉSON album cover',
-    taglineBold: '“JAPONÉSON” is a coined word combining Japón (Japan) and Son (the root and soul of Cuban music)—a bridge connecting two distant worlds through sound.',
-    description: '',
+    description: 'From a chance encounter in East Harlem to living in Havana—an archive of post-revolution Cuban music and the people who lived it.',
     href: '/en/cuba/',
     es: {
-      taglineBold: '“JAPONÉSON” es una palabra acuñada que une Japón y el Son (la raíz de la música cubana): un puente que conecta dos mundos a través de la música.',
-      description: '',
+      description: 'De un encuentro casual en East Harlem a la vida en La Habana: un archivo de la música cubana posrevolucionaria y de la gente que la vivió.',
     },
   },
   {
@@ -56,12 +52,10 @@ export const projects: Project[] = [
     flag: '🇨🇺',
     image: IMG('2026/05/murakami02-1024x1020.jpg'),
     imageAlt: 'Murakami Mambo',
-    taglineBold: 'Ryu Murakami (Almost Transparent Blue) — The novelist who supported José Luis Cortés of NG La Banda, and sustained Cuban music through the "Special Period".',
-    description: 'Discover how a wounded Japanese writer broke free from the post-war chains through the explosive power of a "New Other"—Cuba.',
+    taglineBold: 'Ryu Murakami (Almost Transparent Blue) — The novelist who collaborated with José Luis Cortés of NG La Banda through Cuba\'s "Special Period."',
     href: '/en/murakami/',
     es: {
-      taglineBold: 'Ryu Murakami (Azul casi transparente) — El novelista que apoyó a José Luis Cortés de NG La Banda, y sostuvo la música cubana durante el "Período Especial".',
-      description: 'Descubre cómo un escritor japonés herido se liberó de las cadenas de la posguerra a través del poder explosivo de un "Nuevo Otro" — Cuba.',
+      taglineBold: 'Ryu Murakami (Azul casi transparente) — El novelista que colaboró con José Luis Cortés de NG La Banda durante el "Período Especial" de Cuba.',
     },
   },
   {

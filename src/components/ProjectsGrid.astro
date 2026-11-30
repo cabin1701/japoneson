@@ -36,7 +36,7 @@ const externalLabel = lang === 'es' ? 'Sitio externo' : 'External website';
             </h3>
             {t.subtitle && <div class="card-subtitle">{t.subtitle}</div>}
             {t.taglineBold && <p class="tagline">{t.taglineBold}</p>}
-            <p class="desc">{t.description}</p>
+            {t.description && <p class="desc">{t.description}</p>}
             {p.external && <span class="external-tag">{externalLabel}</span>}
           </div>
         </a>
