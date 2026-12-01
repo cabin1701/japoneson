@@ -52,7 +52,7 @@ const jennings = {
   ],
 };
 const weeks = { '@type': 'Person', name: 'Todd Bryant Weeks' };
-const seina = { '@type': 'Person', '@id': 'https://cabin1701.com/#person', name: 'Shoko "Seina" Shiraishi' };
+const seina = { '@type': 'Person', '@id': 'https://cabin1701.com/#person', name: 'Shoko "Seina" Shiraishi', url: 'https://cabin1701.com/' };
 
 // 一次資料
 const sources = [
