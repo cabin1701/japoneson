@@ -6,6 +6,10 @@ hero_slideshow:
   - /images/about/about-hero-2.jpg
   - /images/about/about-hero-3.jpg
 hero_slideshow_duration: 5000
+hero_slideshow_captions:
+  - "Del brazo con la estatua de Bob Hope ❤️ San Diego"
+  - "Mis ángeles, Bob Cranshaw y Grady Tate"
+  - "Danny Rojo de PORNOSON y Cupie Danny, en Congahead Studio"
 hero_height: 900
 hero_title_font: '"Cinzel", serif'
 hero_title_weight: 600
@@ -432,7 +436,7 @@ Grady me contó que vino a Japón por primera vez en 1969 — así que le dije e
 
 ![](/images/about/about-mariko.jpg)
 
-En el autobús de la gira "100 Gold Fingers" (1999)
+Con Grady Tate (1999) — Foto de Cyrus Chestnut
 
 #### [Volver al Índice](#table-of-contents)
 

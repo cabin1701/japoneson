@@ -20,6 +20,7 @@ interface Props {
   overlayBottom?: number; // overlay opacity at bottom (0..1)
   slideshow?: string[]; // background slideshow images (cross-fade)
   slideshowDuration?: number; // ms per slide (default 5000)
+  slideshowCaptions?: string[]; // one line under the hero, changes with each slide
   // 2026-07-31 追加。
   // HERO は CSS の背景画像で敷いているため、写真に alt を付ける場所が無い。
   // 「誰がいつどこで撮ったか」が機械にもスクリーンリーダーにも渡らない。
@@ -61,6 +62,7 @@ const {
   overlayBottom = 0,
   slideshow,
   slideshowDuration = 5000,
+  slideshowCaptions,
 } = Astro.props;
 
 const hasSlideshow = Array.isArray(slideshow) && slideshow.length > 0;
@@ -118,8 +120,24 @@ const titleStyle = [
     {subtitle && <p class="subtitle">{subtitle}</p>}
   </div>
 </section>
+{hasSlideshow && slideshowCaptions && slideshowCaptions.length > 0 && (
+  <p class="hero-caption">
+    {slideshowCaptions.map((c, i) => (
+      <span class="hero-caption-item" style={i === 0 ? '' : 'display: none;'}>{c}</span>
+    ))}
+  </p>
+)}
 
 <style>
+  .hero-caption {
+    margin: 0.8rem auto 0;
+    padding: 0 1.5rem;
+    max-width: 900px;
+    text-align: center;
+    font-size: 15px;
+    color: #666;
+    min-height: 1.6em;
+  }
   .p-hero {
     width: 100%;
     background-size: cover;
@@ -286,6 +304,12 @@ const titleStyle = [
       slides[i].style.opacity = '0';
       i = (i + 1) % slides.length;
       slides[i].style.opacity = '1';
+      const caps = box.closest('.p-hero')?.nextElementSibling;
+      if (caps?.classList.contains('hero-caption')) {
+        caps.querySelectorAll<HTMLElement>('.hero-caption-item').forEach((c, k) => {
+          c.style.display = k === i ? '' : 'none';
+        });
+      }
     }, dur);
   });
 

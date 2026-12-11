@@ -40,6 +40,7 @@ const en = defineCollection({
     hero_title_hidden: z.boolean().optional(),
     hero_slideshow: z.array(z.string()).optional(), // background slideshow images (cross-fade)
     hero_slideshow_duration: z.number().optional(), // ms per slide (default 5000)
+    hero_slideshow_captions: z.array(z.string()).optional(), // one caption per slide
   }),
 });
 
@@ -71,6 +72,7 @@ const es = defineCollection({
     hero_title_hidden: z.boolean().optional(),
     hero_slideshow: z.array(z.string()).optional(),
     hero_slideshow_duration: z.number().optional(),
+    hero_slideshow_captions: z.array(z.string()).optional(),
   }),
 });
 

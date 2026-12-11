@@ -6,6 +6,10 @@ hero_slideshow:
   - /images/about/about-hero-2.jpg
   - /images/about/about-hero-3.jpg
 hero_slideshow_duration: 5000
+hero_slideshow_captions:
+  - "Arm in arm with the Bob Hope statue ❤️ San Diego"
+  - "My angels, Bob Cranshaw and Grady Tate"
+  - "Danny Rojo of PORNOSON and Cupie Danny, at Congahead Studio"
 hero_height: 900
 hero_title_font: '"Cinzel", serif'
 hero_title_weight: 600
@@ -401,7 +405,7 @@ Mariko-san's name appears in an academic biography of Joe Henderson: ["Joe Hende
 
 ![](/images/about/about-mariko.jpg)
 
-On the "100 Gold Fingers" tour bus (1999)
+With Grady Tate (1999) — Photo by Cyrus Chestnut
 
 #### [Return to Table of Contents](#table-of-contents)
 
