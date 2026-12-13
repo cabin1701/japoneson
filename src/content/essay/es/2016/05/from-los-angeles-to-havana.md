@@ -19,8 +19,6 @@ Hoy fui al mercado y compré carne de cerdo, huevos y boniatos.
 Los boniatos costaban unos 4 yenes por libra, lo que equivale a unos 10 yenes por kilo.
 Para empezar, simplemente los cociné al vapor. Y, vaya, estaban riquísimos.
 
-![boniatos(*'▽')](https://media.cabin1701.com/crystallize/2016/IMG_8786S.jpg) boniatos(\*'▽')
-
 Ayer invité a mi compañera de clase Yukari a ir conmigo a una conferencia de estudios culturales japoneses en mi escuela.
 
 Fue un encuentro en el que un monje budista zen de visita desde Los Ángeles vino a hablarnos.

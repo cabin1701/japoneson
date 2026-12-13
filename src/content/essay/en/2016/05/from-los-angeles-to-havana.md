@@ -19,8 +19,6 @@ Today, I went to the market and bought pork, eggs, and sweet potatoes.
 The sweet potatoes were about 4 yen per pound, which comes out to around 10 yen per kilo.
 For starters, I just steamed them. And oh, man—they were so good.
 
-![sweet potatoes(*'▽')](https://media.cabin1701.com/crystallize/2016/IMG_8786S.jpg) sweet potatoes(\*'▽')
-
 Yesterday, I invited my classmate Yukari to go with me to a Japanese cultural studies conference at my school.
 
 It was a gathering where a Zen Buddhist priest visiting from Los Angeles came to speak to us.
