@@ -2,6 +2,7 @@
 title: "From Los Angeles to Havana: Facing the Pain of History"
 date: 2016-05-27
 lang: en
+excerpt: "From Havana in 2016: memories of former American POWs, the Go For Broke Monument in Los Angeles, and the wounded \"Japanese\" Seina found within herself."
 hero: "https://media.cabin1701.com/japoneson/essay/2016/05/go-for-broke-monument.jpg"
 heroAlt: "With my friend from L.A. at the Go For Broke Monument."
 category: ["Angels Swing", "History"]
@@ -19,31 +20,37 @@ The sweet potatoes were about 4 yen per pound, which comes out to around 10 yen 
 For starters, I just steamed them. And oh, man—they were so good.
 
 ![sweet potatoes(*'▽')](https://media.cabin1701.com/crystallize/2016/IMG_8786S.jpg) sweet potatoes(\*'▽')
+
 Yesterday, I invited my classmate Yukari to go with me to a Japanese cultural studies conference at my school.
 
 It was a gathering where a Zen Buddhist priest visiting from Los Angeles came to speak to us.
 The priest, Kojima-san, was thoughtful toward us and gave his talk in Japanese.
 
 ![Kojima-san ☆ Our interpreter was César, a manga-loving geek](https://media.cabin1701.com/crystallize/2016/IMG_8782S.jpg) Kojima-san ☆ Our interpreter was César, a manga-loving geek
+
 I don't think of myself as having a specific religion, yet I felt that at my core, I carry a philosophy close to Zen. Maybe that's why his talk felt so easy for me to understand.
 
 Seeing the Cuban people listen so earnestly made me feel happy.
 
 ![Cuban people listening to the talk ☆](https://media.cabin1701.com/crystallize/2016/IMG_8783S.jpg) Cuban people listening to the talk ☆
+
 When I asked Kojima-san about a certain friend of mine living in Los Angeles, he seemed to know him.
 When I contacted that friend on Facebook, he said he knew Kojima-san very well, too.
 
 Three years ago, because of my interest in the history of the Pacific War, I attended the convention of the American Defenders of Bataan & Corregidor Memorial Society held in Norfolk, Virginia, where I had the honor of singing. That connection began when I met former American prisoners of war through a project I carried out in 1999.
 
 ![My name tag.](https://media.cabin1701.com/crystallize/2016/IMG_1927.jpg) My name tag.
+
 For some reason, my flight routed through Hawaii, so I had to stay there for one night. I visited Pearl Harbor in Hawaii and boarded the USS Missouri, where the instrument of unconditional surrender was signed.
 
 ![USS Missouri](https://media.cabin1701.com/crystallize/2016/IMG_1729.jpg) USS Missouri
+
 I stopped by New York, where I had lived for a long time, and then went to Virginia to attend the convention. I visited the MacArthur Memorial in the same city, and afterward traveled to San Diego, California, to meet someone who had served as General MacArthur's bodyguard in Japan. Through that former bodyguard's thoughtful arrangement, the MacArthur Memorial had been informed of my visit in advance, and the museum staff treated me with great kindness. After San Diego, I visited Los Angeles to meet Monica Lewis, the singer who had toured Korea with Danny Kaye to entertain the troops during the Korean War.
 
 In Los Angeles, I visited that friend I had met on Facebook. He worked at the Japanese American National Museum (JANM), sharing the history of Japanese Americans. He was also a musician, and we had become close online over the themes of music, America, Japan, and the Pacific War. Thanks to my friendship with him, I was able to learn a great deal about the history of Japanese Americans during the Pacific War as well.
 
 ![With my friend from L.A. at the Go For Broke Monument.](https://media.cabin1701.com/crystallize/2016/IMG_2272.jpg) With my friend from L.A. at the Go For Broke Monument.
+
 From 2011 to 2013, I pursued the history of the Pacific War with tremendous intensity.
 Along the way, I learned that from the perspective of Japan and Asia, the Pacific War is called the Greater East Asia War. I hadn't even known something as basic as that.
 
@@ -62,6 +69,7 @@ Because I wanted to see Clifton with my own eyes, feel it, and think for myself.
 And more than anything, I thought that from the perspective of American historical views and public opinion, and from the Japanese side as well, what he was doing must be very, very difficult. Overcoming all of that to visit the atomic-bombed cities the way he did, I just wanted, on my own impulse, to say "thank you" to Clifton.
 
 ![Clifton](https://media.cabin1701.com/crystallize/2016/IMG_8051-e1464312521954.jpg) Clifton
+
 My makeup had washed off in the heavy rain, and since I didn't have a proper bag, I had a supermarket shopping bag slung over my shoulder—yet he was a complete gentleman to me.
 
 When I told a Japanese friend who was involved in activities with former American POWs that I had met Clifton, she happened to be a friend of his too, and she told me all sorts of things about him.

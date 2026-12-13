@@ -2,6 +2,7 @@
 title: "De Los Ángeles a La Habana: Enfrentando el dolor de la historia"
 date: 2016-05-27
 lang: es
+excerpt: "Desde La Habana, en 2016: recuerdos de exprisioneros de guerra estadounidenses, el Monumento Go For Broke en Los Ángeles y la «japonesa» herida que Seina encontró en sí misma."
 hero: "https://media.cabin1701.com/japoneson/essay/2016/05/go-for-broke-monument.jpg"
 heroAlt: "Con mi amigo de Los Ángeles en el Monumento Go For Broke."
 category: ["Angels Swing", "History"]
@@ -19,31 +20,37 @@ Los boniatos costaban unos 4 yenes por libra, lo que equivale a unos 10 yenes po
 Para empezar, simplemente los cociné al vapor. Y, vaya, estaban riquísimos.
 
 ![boniatos(*'▽')](https://media.cabin1701.com/crystallize/2016/IMG_8786S.jpg) boniatos(\*'▽')
+
 Ayer invité a mi compañera de clase Yukari a ir conmigo a una conferencia de estudios culturales japoneses en mi escuela.
 
 Fue un encuentro en el que un monje budista zen de visita desde Los Ángeles vino a hablarnos.
 El monje, Kojima-san, tuvo la gentileza de dar su charla en japonés pensando en nosotras.
 
 ![Kojima-san ☆ Nuestro intérprete fue César, un fanático del manga](https://media.cabin1701.com/crystallize/2016/IMG_8782S.jpg) Kojima-san ☆ Nuestro intérprete fue César, un fanático del manga
+
 No considero que profese una religión en particular, pero sentí que, en mi interior, llevo una filosofía cercana al zen. Quizás por eso me resultó tan fácil comprender sus palabras.
 
 Ver a los cubanos escuchar con tanta seriedad me hizo sentir muy feliz.
 
 ![Cubanos escuchando la charla ☆](https://media.cabin1701.com/crystallize/2016/IMG_8783S.jpg) Cubanos escuchando la charla ☆
+
 Cuando le pregunté a Kojima-san por un amigo mío que vive en Los Ángeles, parecía conocerlo.
 Cuando me puse en contacto con ese amigo por Facebook, me dijo que él también conocía muy bien a Kojima-san.
 
 Hace tres años, debido a mi interés por la historia de la Guerra del Pacífico, asistí a la convención de la American Defenders of Bataan & Corregidor Memorial Society celebrada en Norfolk, Virginia, donde tuve el honor de cantar. Ese vínculo comenzó cuando conocí a exprisioneros de guerra estadounidenses a través de un proyecto que llevé a cabo en 1999.
 
 ![Mi credencial con mi nombre.](https://media.cabin1701.com/crystallize/2016/IMG_1927.jpg) Mi credencial con mi nombre.
+
 Por alguna razón, mi vuelo hacía escala en Hawái, así que tuve que pasar allí una noche. Visité Pearl Harbor, en Hawái, y subí a bordo del acorazado USS Missouri, donde se firmó el instrumento de rendición incondicional.
 
 ![USS Missouri](https://media.cabin1701.com/crystallize/2016/IMG_1729.jpg) USS Missouri
+
 Hice una parada en Nueva York, donde había vivido durante mucho tiempo, y luego fui a Virginia para asistir a la convención. Visité el Monumento a MacArthur en esa misma ciudad y, después, viajé a San Diego, California, para conocer a alguien que había servido como guardaespaldas del general MacArthur en Japón. Gracias a la atenta gestión de ese antiguo guardaespaldas, el Monumento a MacArthur había sido informado de mi visita con antelación y el personal del museo me trató con gran amabilidad. Después de San Diego, visité Los Ángeles para conocer a Monica Lewis, la cantante que había recorrido Corea junto a Danny Kaye para animar a las tropas durante la Guerra de Corea.
 
 En Los Ángeles, visité a ese amigo que había conocido en Facebook. Trabajaba en el Museo Nacional Japonés-Estadounidense (JANM), difundiendo la historia de los japoneses-estadounidenses. También era músico, y nos habíamos hecho cercanos por internet en torno a temas como la música, Estados Unidos, Japón y la Guerra del Pacífico. Gracias a mi amistad con él, pude aprender muchísimo también sobre la historia de los japoneses-estadounidenses durante la Guerra del Pacífico.
 
 ![Con mi amigo de Los Ángeles en el Monumento Go For Broke.](https://media.cabin1701.com/crystallize/2016/IMG_2272.jpg) Con mi amigo de Los Ángeles en el Monumento Go For Broke.
+
 De 2011 a 2013, seguí la pista de la historia de la Guerra del Pacífico con una intensidad enorme.
 En el camino, supe que desde la perspectiva de Japón y Asia, la Guerra del Pacífico se llama la Guerra de la Gran Asia Oriental. Ni siquiera sabía algo tan básico como eso.
 
@@ -62,6 +69,7 @@ Porque quería ver a Clifton con mis propios ojos, sentirlo y pensar por mí mis
 Y, más que nada, pensé que desde la perspectiva de la visión histórica y la opinión pública estadounidense, y también desde el lado japonés, lo que él estaba haciendo debía de ser muy, muy difícil. Al verlo superar todo eso para visitar de esa manera las ciudades bombardeadas con bombas atómicas, simplemente quise, por impulso propio, decirle «gracias» a Clifton.
 
 ![Clifton](https://media.cabin1701.com/crystallize/2016/IMG_8051-e1464312521954.jpg) Clifton
+
 Se me había corrido todo el maquillaje por la fuerte lluvia y, como no tenía un bolso adecuado, llevaba colgada al hombro una bolsa de supermercado; aun así, él se comportó como un completo caballero conmigo.
 
 Cuando le conté a una amiga japonesa que participaba en actividades con exprisioneros de guerra estadounidenses que había conocido a Clifton, resultó que ella también era amiga suya, y me contó muchas cosas sobre él.

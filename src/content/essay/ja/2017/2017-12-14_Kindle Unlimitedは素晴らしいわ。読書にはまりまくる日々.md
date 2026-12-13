@@ -11,6 +11,7 @@ crystallize: true
 ---
 
 ![featured](https://media.cabin1701.com/crystallize/2017/04-e1511922028137.jpg)
+
 キューバに居ると、家にネットが無いし、テレビは元々好きじゃないけどスペイン語だし、だから日本のアニメを買ってきて（キューバで人気）見るか、本を読む。後は好物の「考える」。
 
 2か月前からKindle Unlimitedに登録し、読み漁ってる。

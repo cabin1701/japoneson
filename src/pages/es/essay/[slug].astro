@@ -50,7 +50,7 @@ const articleLd = {
 };
 ---
 
-<Layout markdown title={`${post.data.title} – JAPONÉSON`} lang="es" jsonLd={articleLd}>
+<Layout markdown title={`${post.data.title} – JAPONÉSON`} lang="es" description={post.data.excerpt} jsonLd={articleLd}>
   <Header lang="es" />
 
   {post.data.hero ? (
@@ -323,6 +323,17 @@ const articleLd = {
     max-width: 100%;
     height: auto;
     margin: 2rem auto;
+  }
+  /* 写真のあとに続く一行は、キャプションとして小さく出す（2026-12-13） */
+  .post-body :global(p:has(> img:first-child)) {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--color-muted);
+    text-align: center;
+    line-height: 1.5;
+  }
+  .post-body :global(p:has(> img:first-child) > img) {
+    margin-bottom: 0.5rem;
   }
 
   .post-meta-row {
