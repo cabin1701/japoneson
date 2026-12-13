@@ -84,6 +84,7 @@ const essay = defineCollection({
     lang: z.enum(['en', 'es', 'ja']),
     excerpt: z.string().optional(),
     hero: z.string().optional(),
+    heroAlt: z.string().optional(),
     category: z.array(z.string()).min(1).max(2).optional(),
     tags: z.array(z.string()).optional(),
     author: z.string().optional(),

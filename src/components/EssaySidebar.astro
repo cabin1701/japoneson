@@ -18,7 +18,7 @@ const recent = all
 
 const slugOf = (id: string) => id.replace(/^(en|es|ja)\//, '');
 const essayHref = `${base}${lang}/essay/`;
-const searchHref = lang === 'es' ? `${base}es/search/` : `${base}en/search/`;
+const searchHref = lang === 'es' ? `${base}es/search/` : lang === 'ja' ? `${base}ja/search/` : `${base}en/search/`;
 
 const fmtDate = (d: Date) =>
   lang === 'es'

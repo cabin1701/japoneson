@@ -56,7 +56,8 @@ const articleLd = {
   {post.data.hero ? (
     <section
       class="post-hero"
-      aria-label={post.data.title}
+      role="img"
+      aria-label={post.data.heroAlt ?? post.data.title}
       style={`background-image: url('${/^https?:\/\//.test(post.data.hero ?? '') ? post.data.hero : `${base}${post.data.hero}`}');`}
     ></section>
   ) : (
@@ -209,21 +210,21 @@ const articleLd = {
   .essay-hero-title {
     margin: 0;
     font-family: 'Cinzel', serif;
-    font-weight: 600;
-    font-size: 4rem;
+    font-weight: 500;
+    font-size: 3rem;
     line-height: 1.05;
     letter-spacing: 0.02em;
-    color: var(--color-accent);
-    text-shadow: 0 2px 14px rgba(255, 255, 255, 0.5);
+    color: #a6cef1;
   }
   .essay-hero-sub {
     margin: 0.85rem 0 0;
     font-family: 'Cormorant Infant', serif;
     font-style: italic;
     font-weight: 500;
-    font-size: 1.35rem;
-    color: var(--color-navy);
+    font-size: 1.5rem;
+    color: #ffdd00;
     letter-spacing: 0.02em;
+    text-shadow: 0 1px 6px rgba(2, 2, 2, 0.78);
   }
 
   .post-header-plain {
