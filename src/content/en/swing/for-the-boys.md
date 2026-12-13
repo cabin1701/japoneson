@@ -127,7 +127,7 @@ There are several sculptures and other works of art that are well worth a visit.
 
 <div class="hg-image">
 
-[![](/images/wp/2026/05/スクリーンショット-2026-05-26-22.15.41-e1779801434468.png)](http://generalmacarthurshonorguard.com/wordpress/the-stories/the-stories-korean-war-poem/)
+<a href="http://generalmacarthurshonorguard.com/wordpress/the-stories/the-stories-korean-war-poem/" target="_blank" rel="noopener"><img src="/images/wp/2026/05/スクリーンショット-2026-05-26-22.15.41-e1779801434468.png" alt="" /></a>
 
 </div>
 
