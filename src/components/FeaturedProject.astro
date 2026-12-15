@@ -16,6 +16,7 @@ const t = lang === 'es'
       booksHref: 'https://cabin1701.com/es/books/',
       booksTitle: 'Libros',
       booksDesc: 'Libros creados con IA — diálogos sin editar e historias sobre la vida junto a la IA.',
+      support: ['Cabin1701 y Japonéson son proyectos independientes financiados por Seina.', 'Si desea apoyar nuestro trabajo, le invitamos a comprar uno de nuestros libros.', 'Su apoyo nos ayuda a seguir documentando y preservando historias para las generaciones futuras.'],
     }
   : {
       quote: "Listen up, crew! Let's keep it 'Que Sera, Sera' and sail through this flashy destiny!!",
@@ -25,6 +26,7 @@ const t = lang === 'es'
       booksHref: 'https://cabin1701.com/books/',
       booksTitle: 'Books',
       booksDesc: 'Books created with AI — unedited dialogues and stories from living alongside AI.',
+      support: ['Cabin1701 and Japonéson are independent projects funded by Seina.', 'If you would like to support our work, please consider purchasing one of our books.', 'Your support helps us continue documenting and preserving stories for future generations.'],
     };
 ---
 
@@ -56,11 +58,15 @@ const t = lang === 'es'
         <a href={t.booksHref} target="_blank" rel="noopener noreferrer">{t.booksTitle}</a>
       </p>
       <p class="featured-desc">{t.booksDesc}</p>
+      <div class="support">{t.support.map((p) => <p>{p}</p>)}</div>
     </div>
   </div>
 </section>
 
 <style>
+  .support { max-width: 640px; margin: 2rem auto; padding: 0 1.5rem; text-align: center; font-family: 'Cormorant Infant', serif; font-style: italic; font-size: 1.2rem; line-height: 1.6; }
+  .support p { margin: 0 0 0.6rem; }
+
   .featured {
     padding: 2.5rem 0;
   }
