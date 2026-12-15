@@ -52,10 +52,10 @@ export const projects: Project[] = [
     flag: '🇨🇺',
     image: IMG('2026/05/murakami02-1024x1020.jpg'),
     imageAlt: 'Murakami Mambo',
-    taglineBold: 'Ryu Murakami (Almost Transparent Blue) — The novelist who collaborated with José Luis Cortés of NG La Banda through Cuba\'s "Special Period."',
+    description: 'Ryu Murakami (Almost Transparent Blue) — The novelist who collaborated with José Luis Cortés of NG La Banda through Cuba\'s "Special Period."',
     href: '/en/murakami/',
     es: {
-      taglineBold: 'Ryu Murakami (Azul casi transparente) — El novelista que colaboró con José Luis Cortés de NG La Banda durante el "Período Especial" de Cuba.',
+      description: 'Ryu Murakami (Azul casi transparente) — El novelista que colaboró con José Luis Cortés de NG La Banda durante el "Período Especial" de Cuba.',
     },
   },
   {
@@ -79,17 +79,6 @@ export const projects: Project[] = [
     es: {
       title: 'Vivimos con gatos',
       description: 'Un registro de nuestra vida con más de 40 gatos locales. Nuestros esfuerzos, nuestros duelos y las pequeñas vidas que compartimos.',
-    },
-  },
-  {
-    title: 'CRYSTALLIZE',
-    image: IMG('2026/04/logobluebg-YOUTUBE.jpg'),
-    imageAlt: 'Crystallize logo',
-    description: 'A journey of 17 years. The business and blogs of spiritual, emotional release with essential oils.',
-    href: 'https://crystallize.jp/',
-    external: true,
-    es: {
-      description: 'Un viaje de 17 años. El negocio y los blogs de liberación espiritual y emocional con aceites esenciales.',
     },
   },
 ];
