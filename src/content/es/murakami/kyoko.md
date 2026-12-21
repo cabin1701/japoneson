@@ -9,7 +9,7 @@ wp_parent: 19793
 
 ## Because of You
 
-## La historia de la "Esperanza" y la "Regeneración"
+## La historia de la "Esperanza" y el "Renacimiento"
 
 Mi único objetivo era volver a verlo, darle las gracias, bailar con él y escucharlo decir: 'Has mejorado'. | Kyoko
 
