@@ -132,7 +132,7 @@ I got the job. Looking back, I think it was the "Que Será, Será." And my life 
 
 I quit in three months. Ha.
 
-But at that job, I visited a place called Reiyama Kannon. I didn't know it then. Twenty-five years later, that one visit became the single shared language — the only thread — connecting my path to the journey of the former POWs I would spend years trying to remember.
+But at that job, I visited a place called Ryozen Kannon. I didn't know it then. Twenty-five years later, that one visit became the single shared language — the only thread — connecting my path to the journey of the former POWs I would spend years trying to remember.
 
 Teisan Kanko Entrance Ceremony (1987)
 
