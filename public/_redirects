@@ -30,3 +30,6 @@
 # 2026-11-02 WP の古い記事（Brave に残っていた）。記事は移っていないので、村上龍さんの入口へ（船長）
 /home/espanol/ryu-murakami-u-s-a-cuba-luego-japon/  /es/murakami/  301
 /home/espanol/ryu-murakami-u-s-a-cuba-luego-japon  /es/murakami/  301
+
+# 2026-12-23 祈りサイト（inori）の記事が呼ぶ古い写真。inori を閉じたら消してよい
+/wp/wp-content/uploads/*  https://media.cabin1701.com/japoneson/inori-wp/:splat  302
