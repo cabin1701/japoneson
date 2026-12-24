@@ -1,5 +1,4 @@
 ---
-import JiiChat from '../components/JiiChat.astro';
 import { FEEDS } from '../lib/feed';
 
 interface Props {
@@ -164,7 +163,6 @@ const pageJsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [w
   </head>
   <body data-pagefind-filter={`lang:${lang}`}>
     <slot />
-    {lang !== 'ja' && <JiiChat lang={lang} />}
     <script is:inline>
       // Click a thumbnail to view it enlarged (simple lightbox).
       // Applies to the Press page and to any ".press-block" section on project pages.
