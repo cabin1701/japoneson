@@ -147,7 +147,17 @@ const nav: NavItem[] = [
           { label: "Why Was Lloyd's in Kanmon?", labelEs: "El misterio de Lloyd's en Kanmon", path: 'mystery/meiji/lloyds/' },
         ],
       },
-      { label: 'The Heike Story', labelEs: 'La Historia de los Heike', path: 'mystery/hieke/' },
+      {
+        label: 'The Heike Story',
+        labelEs: 'La Historia de los Heike',
+        path: 'mystery/heike/',
+        children: [
+          { label: 'The Women of the Heike — Kyoto', labelEs: 'Las mujeres del clan Heike — Kioto', path: lang === 'es' ? 'essay/?q=Las%20mujeres%20del%20clan%20Heike%20%E2%80%94%20Kioto' : 'essay/?q=The%20Women%20of%20the%20Heike%20%E2%80%94%20Kyoto' },
+          { label: 'Following the Heike Trail', labelEs: 'Siguiendo la ruta de los Heike', path: lang === 'es' ? 'essay/?q=Siguiendo%20la%20ruta%20de%20los%20Heike' : 'essay/?q=Following%20the%20Heike%20Trail' },
+          { label: 'The Dazaifu Exile — Fukuoka', labelEs: 'El exilio en Dazaifu — Fukuoka', path: lang === 'es' ? 'essay/?q=El%20exilio%20en%20Dazaifu%20%E2%80%94%20Fukuoka' : 'essay/?q=The%20Dazaifu%20Exile%20%E2%80%94%20Fukuoka' },
+          { label: 'Remembering Taira no Kiyotsune', labelEs: 'Recordando a Taira no Kiyotsune', path: lang === 'es' ? 'essay/?q=Recordando%20a%20Taira%20no%20Kiyotsune' : 'essay/?q=Remembering%20Taira%20no%20Kiyotsune' },
+        ],
+      },
       { label: 'Ancient Whispers', labelEs: 'Susurros Antiguos', path: 'mystery/ancient/' },
     ],
   },

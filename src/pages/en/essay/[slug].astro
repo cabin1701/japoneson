@@ -336,6 +336,16 @@ const articleLd = {
   .post-body :global(p:has(> img:first-child) > img) {
     margin-bottom: 0.5rem;
   }
+  /* figure のキャプションも、同じ見た目にする（2026-12-22） */
+  .post-body :global(figure) { margin: 2rem 0; }
+  .post-body :global(figure img) { margin: 0 auto 0.5rem; }
+  .post-body :global(figcaption) {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--color-muted);
+    text-align: center;
+    line-height: 1.5;
+  }
 
   .post-meta-row {
     margin-top: 1.5rem;

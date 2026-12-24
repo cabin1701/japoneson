@@ -4,13 +4,24 @@ import Header from '../../../../components/Header.astro';
 import Footer from '../../../../components/Footer.astro';
 import Breadcrumb from '../../../../components/Breadcrumb.astro';
 import ProjectHero from '../../../../components/ProjectHero.astro';
+import HeikeUpdates from '../../../../components/HeikeUpdates.astro';
+import { getHeikeUpdates } from '../../../../lib/heikeUpdates';
 
 const base = import.meta.env.BASE_URL;
 const IMG = (p: string) => `/images/wp/${p}`;
 
+const hasUpdates = (await getHeikeUpdates('en')).length > 0;
+
+const tabi = [
+  { img: 'tabi-kenreimonin', tag: 'The Women of the Heike — Kyoto', lang: 'en', title: 'The Women of the Heike — Kyoto', text: 'Following the path of Taira no Tokuko (Kenreimon-in), who survived the Battle of Dan-no-ura, and the life she lived afterward in Kyoto.' },
+  { img: 'tabi-meguri', tag: 'Following the Heike Trail', lang: 'en', title: 'Following the Heike Trail', text: 'A journey to collect shrine and temple stamps, sparked by a flyer for the "Heike Story Tour"—traveling through Shimonoseki, Miyajima, Takamatsu, and Kobe.' },
+  { img: 'tabi-dazaifu', tag: 'The Dazaifu Exile — Fukuoka', lang: 'en', title: 'The Dazaifu Exile — Fukuoka', text: 'Tracing the Heike clan\'s flight to Dazaifu—and the unexpected ties leading to the Harada family, Itoshima, and the Battle of Ashiyaura.' },
+  { img: 'tabi-kiyotsune', tag: 'Remembering Taira no Kiyotsune', lang: 'en', title: 'Remembering Taira no Kiyotsune', text: 'Tracing the final days of Taira no Kiyotsune, who drowned himself at Yanagigaura—revisiting past travels through a Noh talk event and chant.' },
+];
+
 const trail = [
   { slug: 'mystery', title: 'THE MYSTERY ENTERTAINMENT', path: `${base}en/mystery/` },
-  { slug: 'hieke', title: 'THE HEIKE STORY', path: `${base}en/mystery/hieke/` },
+  { slug: 'heike', title: 'THE HEIKE STORY', path: `${base}en/mystery/heike/` },
 ];
 ---
 
@@ -36,6 +47,14 @@ const trail = [
 
     <section class="intro">
       <div class="intro-inner">
+        <nav class="page-toc">
+          <a href="#overview">Overview</a>
+          <a href="#journeys">Journeys</a>
+          <a href="#anime">Anime</a>
+          {hasUpdates && <a href="#updates">Latest Updates</a>}
+        </nav>
+        <hr class="red-divider toc-divider" />
+
         <p class="heike-quote">
           "The bell of Gion Shoja temple tolls, and its sound carries the truth: Nothing lasts forever."
         </p>
@@ -58,7 +77,8 @@ const trail = [
 
         <hr class="red-divider" />
 
-        <h2 class="overview">The Heike Story : A Story Overview</h2>
+
+        <h2 class="overview" id="overview">The Heike Story : A Story Overview</h2>
 
         <h3 class="num">1. What is "The Tale of the Heike"?</h3>
         <p>
@@ -106,7 +126,26 @@ const trail = [
 
     <hr class="red-section-start" />
 
-    <section class="anime-block">
+    <section class="tabi-block" id="journeys">
+      <h2 class="tabi-heading">Journeys into the Heike Story</h2>
+      <p class="tabi-sub">Following the footsteps of the Taira clan—where chance encounters along the way slowly deepened the story.</p>
+      <div class="tabi-grid">
+        {tabi.map((t) => (
+          <article class="tabi-card" lang={t.lang}>
+            <a href={t.tag ? `${base}en/essay/?q=${encodeURIComponent(t.tag)}` : undefined}>
+              <img src={`${base}images/mystery/heike/${t.img}.jpg`} alt={t.title} loading="lazy" />
+              <h3>{t.title}</h3>
+              <p>{t.text}</p>
+            </a>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <hr class="red-section-end" />
+
+    <section class="anime-block" id="anime">
+      <h2 class="anime-title">Recommended: "The Heike Story" (Anime)</h2>
       <div class="anime-inner">
         <div class="anime-video">
           <iframe
@@ -118,7 +157,6 @@ const trail = [
           ></iframe>
         </div>
         <div class="anime-text">
-          <h3 class="anime-title">Recommended: "The Heike Story" (Anime)</h3>
           <p>
             If you want to feel the emotional depth and the "Mujo"
             (impermanence) of this story visually, I highly recommend this
@@ -141,8 +179,7 @@ const trail = [
         </div>
       </div>
     </section>
-
-    <hr class="red-section-end" />
+    <HeikeUpdates lang="en" />
   </main>
   <Footer lang="en" />
 </Layout>
@@ -155,7 +192,7 @@ const trail = [
     padding: 3rem 1.5rem 3rem;
   }
   .intro-inner {
-    max-width: 820px;
+    max-width: 1080px;
     margin: 0 auto;
   }
   .intro-inner p {
@@ -176,7 +213,7 @@ const trail = [
     line-height: 1.4;
     color: var(--color-navy);
     text-align: center;
-    margin: 1rem 0 1.5rem;
+    margin: 1rem auto 1.5rem;
     max-width: 760px;
   }
   .intro-inner p.heike-lead {
@@ -197,11 +234,12 @@ const trail = [
 
   .intro-inner h2.overview {
     font-family: var(--font-display-cinzel);
-    font-weight: 700;
+    font-weight: 600;
     font-size: 30px;
-    color: var(--color-accent);
+    letter-spacing: 0.03em;
+    color: var(--color-navy);
+    text-align: center;
     margin: 2.5rem 0 1.5rem;
-    letter-spacing: 0.01em;
   }
   .intro-inner h3.num {
     font-family: 'Gabriela', serif;
@@ -220,6 +258,21 @@ const trail = [
     margin: 0 0 1.5rem;
   }
   .intro-inner ul li { margin: 0 0 0.6rem; }
+
+  .page-toc {
+    display: flex;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    justify-content: center;
+    gap: clamp(0.7rem, 3vw, 2rem);
+    font-family: var(--font-display-cinzel);
+    font-size: clamp(12px, 3.4vw, 21px);
+    font-weight: 700;
+  }
+  .page-toc a { color: var(--color-navy); text-decoration: none; }
+  .page-toc a:hover { color: var(--color-accent); text-decoration: underline; }
+
+  .intro-inner hr.toc-divider { margin: 1.2rem 0 2rem; }
 
   .anime-block {
     background: var(--color-bg);
@@ -244,12 +297,14 @@ const trail = [
     display: block;
     border: 0;
   }
-  .anime-text h3.anime-title {
+  .anime-title {
     font-family: var(--font-display-cinzel);
-    font-weight: 700;
-    font-size: 24px;
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: 0.03em;
     color: var(--color-navy);
-    margin: 0 0 1.2rem;
+    text-align: center;
+    margin: 0 0 2rem;
   }
   .anime-text p {
     font-family: Helvetica, Arial, sans-serif;
@@ -269,7 +324,45 @@ const trail = [
   hr.red-section-start { margin-bottom: 2rem; }
   hr.red-section-end { margin-top: 2rem; }
 
+  .tabi-block {
+    background: var(--color-bg);
+    padding: 2rem 1.5rem 4rem;
+    max-width: 1128px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .tabi-heading {
+    font-family: var(--font-display-cinzel);
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: 0.03em;
+    color: var(--color-navy);
+    margin: 0 0 0.6rem;
+  }
+  .tabi-sub { font-size: 15px; color: #6a6a6a; margin: 0 0 2.5rem; }
+  .tabi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+  .tabi-card { border-bottom: 1px solid #ccc; padding-bottom: 1.5rem; }
+  .tabi-card a { display: block; text-decoration: none; color: inherit; }
+  .tabi-card img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    display: block;
+  }
+  .tabi-card h3 {
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--color-accent);
+    margin: 1.5rem 0 1rem;
+  }
+  .tabi-card p { font-size: 14px; line-height: 1.7; color: #2a2a2a; margin: 0; }
+
   @media (max-width: 800px) {
+    .tabi-grid { grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
     .anime-inner { grid-template-columns: 1fr; gap: 1.5rem; }
     .anime-video { max-width: 100%; }
   }

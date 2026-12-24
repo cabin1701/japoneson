@@ -1,6 +1,6 @@
 ---
 title: "La Historia de los Heike"
-slug: hieke
+slug: heike
 wp_id: 18811
 wp_parent: 18501
 ---

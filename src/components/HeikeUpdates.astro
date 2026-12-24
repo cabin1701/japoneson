@@ -1,0 +1,40 @@
+---
+// The Heike Story のページの下に出る新しい記事。
+import { getHeikeUpdates } from '../lib/heikeUpdates';
+interface Props { lang: 'en' | 'es' }
+const { lang } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+const HEADING = lang === 'es' ? 'Novedades' : 'Latest Updates';
+
+const posts = await getHeikeUpdates(lang);
+
+const slugOf = (id: string) => id.replace(/^(en|es)\//, '');
+const src = (hero: string) => (/^https?:\/\//.test(hero) ? hero : `${base}${hero}`);
+---
+
+{posts.length > 0 && (
+  <section class="updates" id="updates">
+    <h2>{HEADING}</h2>
+    <div class="updates-grid">
+      {posts.map((p) => (
+        <article>
+          <a href={`${base}${lang}/essay/${slugOf(p.id)}/`}>
+            {p.data.hero && <img src={src(p.data.hero)} alt="" loading="lazy" />}
+            <h3>{p.data.title}</h3>
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .updates { max-width: 1128px; margin: 0 auto; padding: 2rem 1.5rem 4rem; text-align: center; border-top: 6px solid var(--color-accent); }
+  .updates h2 { font-family: var(--font-display-cinzel); font-weight: 600; font-size: 30px; color: var(--color-navy); margin: 0 0 2rem; }
+  .updates-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .updates a { display: block; text-decoration: none; color: inherit; }
+  .updates img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .updates h3 { font-size: 16px; font-weight: 500; color: var(--color-accent); margin: 1rem 0; }
+  @media (max-width: 800px) { .updates-grid { grid-template-columns: repeat(2, 1fr); gap: 1.2rem; } }
+</style>

@@ -33,3 +33,11 @@
 
 # 2026-12-23 祈りサイト（inori）の記事が呼ぶ古い写真。inori を閉じたら消してよい
 /wp/wp-content/uploads/*  https://media.cabin1701.com/japoneson/inori-wp/:splat  302
+/en/mystery/hieke /en/mystery/heike/ 301
+/en/mystery/hieke/ /en/mystery/heike/ 301
+/es/mystery/hieke /es/mystery/heike/ 301
+/es/mystery/hieke/ /es/mystery/heike/ 301
+/en/mystery/hieke/posts-19391 /en/mystery/heike/ 301
+/en/mystery/hieke/posts-19391/ /en/mystery/heike/ 301
+/es/mystery/hieke/posts-19391 /es/mystery/heike/ 301
+/es/mystery/hieke/posts-19391/ /es/mystery/heike/ 301

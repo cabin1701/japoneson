@@ -40,7 +40,7 @@ The 19th Century
 
 ### The Meiji Restoration
 
-[![](/images/wp/2026/02/IMG_0012-scaled-e1771766815902-1-e1772714196464-1024x751.jpeg)](https://japoneson.com/en/mystery/hieke/) 
+[![](/images/wp/2026/02/IMG_0012-scaled-e1771766815902-1-e1772714196464-1024x751.jpeg)](https://japoneson.com/en/mystery/heike/) 
 
 The 12th Century
 
