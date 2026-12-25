@@ -87,5 +87,5 @@
 /from/rock.japoneson.com/mentai/juntaro/  /ja/rock/voices/#juntaro  301
 /from/rock.japoneson.com/archives/*  /ja/essay/:splat  301
 /from/rock.japoneson.com/*  /ja/rock/  301
-# cat の古い行き先。ルールを切り替えるまでの間だけ残す
+# cat の古い行き先（2026-12-25 に数十分使った）。ブラウザが覚えている分のために残す
 /cat-old/*  /from/cat.japoneson.com/:splat  301

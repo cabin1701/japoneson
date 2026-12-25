@@ -16,6 +16,9 @@ const base = import.meta.env.BASE_URL;
 const enc = encodeURIComponent;
 const posts = kind === 'post' ? await catPosts() : [];
 const i = posts.findIndex((p) => p.id === entry.id);
+// サムネの写真は、本文に同じ写真がない時だけ、記事の上に元の大きさで置く（大きく引き伸ばすと荒れる）
+const stem = (u: string) => u.split('/').pop()!.replace(/(-e\d+|-\d+x\d+)?\.\w+$/, '');
+const lead = kind === 'post' && thumb && !(entry.body ?? '').includes(stem(thumb)) ? thumb : null;
 const newer = i > 0 ? posts[i - 1] : null;
 const older = i >= 0 ? posts[i + 1] : null;
 ---
@@ -30,6 +33,7 @@ const older = i >= 0 ? posts[i + 1] : null;
         {categories.map((c) => <a href={`${base}ja/cats/category/${enc(c.slug)}/`}>{c.name}</a>)}
       </p>
     )}
+    {lead && <p class="lead-photo"><img src={lead} alt="" /></p>}
     <Content />
     {tags.length > 0 && (
       <p class="tags">{tags.map((t) => <a href={`${base}ja/cats/tag/${enc(t.slug)}/`}>#{t.name}</a>)}</p>
@@ -47,6 +51,7 @@ const older = i >= 0 ? posts[i + 1] : null;
 <style>
   .cat-article { max-width: 780px; margin: 0 auto; padding: 40px 20px 80px; line-height: 1.95; }
   h1 { font-size: 28px; line-height: 1.5; }
+  .lead-photo { text-align: center; }
   .crumb, .meta, .tags { font-size: 14px; display: flex; flex-wrap: wrap; gap: 12px; }
   .cat-article :global(img), .cat-article :global(video) { max-width: 100%; height: auto; max-height: 640px; border-radius: 4px; }
   .cat-article :global(iframe) { width: 100%; aspect-ratio: 16 / 9; border: 0; }

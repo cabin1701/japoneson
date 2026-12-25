@@ -55,7 +55,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/img_6808-2-1-e1728351
 	<p><a href="/ja/cats/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/0622b-e1722841121860.jpg" alt="" loading="lazy"></a></p>
 <p>ほとんど食べなくなってどんどん痩せて行った猫。今は隣県で暮らしています。</p>
 <h3>かわいい仔猫（天国）</h3>
-	<p><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5299-300x225.jpg" alt="" loading="lazy"></p>
+	<p><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5299-1280.jpg" alt="" loading="lazy"></p>
 <p>いつの間にかいなくなった。多分死んだのかな。のりたまがいつも様子を見に行ってた。のりたまの子ども？わからない。</p>
 	<hr>
 <h3><strong>おじいさん〜酒屋さん</strong></h3>
@@ -69,10 +69,10 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/img_6808-2-1-e1728351
 	<p><a href="/ja/cats/tag/2kuro1/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5848.jpg" alt="" loading="lazy"></a></p>
 <p>メヤニ―のお母さん。黒目が上寄りで、オトボケ顔。気が弱いけど子供を護る為にシャーシャーする。避妊済（2024年８月）。</p>
 <h3>黒イチ子</h3>
-	<p><a href="/ja/cats/tag/2kuro1ko/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5893-300x225.jpg" alt="" loading="lazy"></a></p>
+	<p><a href="/ja/cats/tag/2kuro1ko/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5893-1280.jpg" alt="" loading="lazy"></a></p>
 <p>黒イチの子供なので黒イチ子（右の仔猫）と呼んでる。</p>
 <h3>黒イチ美</h3>
-	<p><a href="/ja/cats/"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/img_6737-1-e1728346967532.jpg" alt="" loading="lazy"></a></p>
+	<p><a href="/ja/cats/"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/img_6737-1280.jpg" alt="" loading="lazy"></a></p>
 <p>黒イチの子供がもう一頭見つかりました（左）。黒イチ子とうり二つで区別がつかない。</p>
 <h3>麻生 ♀（TNR）</h3>
 	<p><a href="/ja/cats/tag/2aso/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_6045-1-e1723519275982.jpg" alt="" loading="lazy"></a></p>
@@ -91,14 +91,14 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/img_6808-2-1-e1728351
 	<p><a href="/ja/cats/tag/2kiji_chu/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5862-scaled-e1722994389539.jpg" alt="" loading="lazy"></a></p>
 <p>中くらいの大きさ。まだ仔猫。母親は多分キジマム。顔がかわいい。</p>
 <h3>キジダー</h3>
-	<p><a href="/ja/cats/tag/2kijider/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5879-300x225.jpg" alt="" loading="lazy"></a></p>
+	<p><a href="/ja/cats/tag/2kijider/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5879-1280.jpg" alt="" loading="lazy"></a></p>
 <p>キジマムに似ててすごく分りにくい。マムより強そうだから「キジダー」。</p>
 <h3>ゾロ♀（TNR)</h3>
-	<p><a href="/ja/cats/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5805-300x225.jpg" alt="" loading="lazy"></a></p>
+	<p><a href="/ja/cats/"><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_5805-1280.jpg" alt="" loading="lazy"></a></p>
 <p>メイにすごく似てるので血縁じゃないかと思う。どこかで餌をもらってる子。避妊済み。</p>
-<h3>しろちょん♀（TNR)</h3>
+<h3>しろちょん♂（TNR)</h3>
 	<p><a href="/ja/cats/tag/2shirochon/"><img src="https://media.cabin1701.com/japoneson/cats/2024/10/img_6213-1.jpg" alt="" loading="lazy"></a></p>
-<p>白にがらがちょんちょんとあるから、目印的に「しろちょん」。避妊済み。</p>
+<p>メスかと思ってたら・・・オスだったしろちょん。左耳が桜だったのはケンカか何かだったようです。</p>
 <h3>クロニー♂</h3>
 	<p><a href="/ja/cats/tag/clony/"><img src="https://media.cabin1701.com/japoneson/cats/2024/10/img_5564-e1728349919970.jpg" alt="" loading="lazy"></a></p>
 <p>クロニー（黒２）。キンタマがあったのでオス。豹のように颯爽としてる。</p>
@@ -111,7 +111,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/img_6808-2-1-e1728351
 	<p><img src="https://media.cabin1701.com/japoneson/cats/2024/08/Shiro.jpg" alt="" loading="lazy"></p>
 <p>のりたま担当の家に来ていた野良猫。避妊手術をしてリターン。今は、のりたまと一緒に餌をもらってる。</p>
 <h3>オロナイン</h3>
-	<p><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_6378-500x361.jpg" alt="" loading="lazy"></p>
+	<p><img src="https://media.cabin1701.com/japoneson/cats/2024/08/img_6378-1280.jpg" alt="" loading="lazy"></p>
 <p>この町のあるおばあさんが可愛がってる猫。首に傷があり、おばあさんがオロナインを塗っていると言っていたので、ぼくたちは「オロナイン」と呼んでいます。</p>
 <h3>みぃ♀（地域猫）</h3>
 	<p><a href="/ja/cats/"><img src="https://media.cabin1701.com/japoneson/cats/2024/10/img_7484-1.jpg" alt="" loading="lazy"></a>ぼくの町の老婦人が迷い込んだ野良猫を避妊をし、地域猫として餌をあげている子。</p>
