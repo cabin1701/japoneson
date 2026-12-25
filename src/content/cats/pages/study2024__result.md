@@ -8,7 +8,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/09a.jpg"
 
 <div class="wp-body">
 <h2>結果</h2>
-<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/09a.jpg" alt="" loading="lazy"></p>
+<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/09a.jpg" alt="自由研究の手書きポスター「結果」" loading="lazy"></p>
 <p><strong>≪事前確認・準備≫</strong></p>
 <ol>
 <li>むずかしいけどおよその数を確認できた。</li>

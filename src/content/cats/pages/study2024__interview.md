@@ -8,7 +8,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/07a.jpg"
 
 <div class="wp-body">
 <h2>地域の人へのアンケート</h2>
-<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/07a.jpg" alt="" loading="lazy"></p>
+<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/07a.jpg" alt="地域の人へのアンケート結果の手書きグラフ" loading="lazy"></p>
 <p><strong>Q6.今いる猫たちをどうしたいですか？</strong></p>
 <ul>
 <li>保護をしたい</li>
@@ -34,7 +34,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/07a.jpg"
 <li>動物を殺処分する</li>
 </ul>
 <p><strong>Q2.猫の殺処分の数はどのくらいですか？</strong></p>
-<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/08bcut.jpg" alt="" loading="lazy"></p>
+<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/08bcut.jpg" alt="下関市の猫の収容と処分状況の表" loading="lazy"></p>
 <p><strong>Q3.だれが殺処分するのですか？</strong></p>
 <p>市の職員（獣医師も）。<br>
 収容頭数が多すぎる場合や、事故にあって助かる見込みがない時もその対象となる。</p>

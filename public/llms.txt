@@ -9,6 +9,7 @@
 - [The Mystery Entertainment](https://japoneson.com/en/mystery/): Oral histories of Kanmon, General MacArthur, Korean War, and Allied POWs.
 - [Angels Swing](https://japoneson.com/en/swing/): American popular songs of the 1930s-40s and the wartime history underneath.
 - [Essays](https://japoneson.com/en/essay/): Personal essays, field encounters, and cultural reflections.
+- [ぼくたちは、ねこたちと くらす](https://japoneson.com/en/cats/): Records of community cats in our town in Japan: rescue, TNR (trap-neuter-return) and daily diaries (Japanese), with an introduction to the book in English and Spanish.
 - [Cabin1701](https://cabin1701.com/): Sister sanctuary documenting human-AI co-creation and Living With AI.
 
 ## Markdown

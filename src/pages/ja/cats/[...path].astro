@@ -3,14 +3,14 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import CatHeader from '../../../components/CatHeader.astro';
 import Footer from '../../../components/Footer.astro';
-import { catPosts } from '../../../lib/cats';
+import { catPosts, excerpt } from '../../../lib/cats';
 
 export async function getStaticPaths() {
   const all = await getCollection('cats');
   return all.map((entry) => ({ params: { path: entry.data.path }, props: { entry } }));
 }
 const { entry } = Astro.props;
-const { title, date, kind, categories, tags, thumb } = entry.data;
+const { title, date, kind, categories, tags, thumb, thumbAlt } = entry.data;
 const { Content } = await render(entry);
 const base = import.meta.env.BASE_URL;
 const enc = encodeURIComponent;
@@ -19,10 +19,12 @@ const i = posts.findIndex((p) => p.id === entry.id);
 // サムネの写真は、本文に同じ写真がない時だけ、記事の上に元の大きさで置く（大きく引き伸ばすと荒れる）
 const stem = (u: string) => u.split('/').pop()!.replace(/(-e\d+|-\d+x\d+)?\.\w+$/, '');
 const lead = kind === 'post' && thumb && !(entry.body ?? '').includes(stem(thumb)) ? thumb : null;
+// 要約は本文の書き出し（船長の言葉のまま）
+const description = excerpt(entry.body, 110) || title;
 const newer = i > 0 ? posts[i - 1] : null;
 const older = i >= 0 ? posts[i + 1] : null;
 ---
-<Layout title={`${title} — ぼくたちは、ねこたちと くらす`} lang="ja" ogImage={thumb}>
+<Layout title={`${title} — ぼくたちは、ねこたちと くらす`} lang="ja" ogImage={thumb} description={description}>
   <CatHeader />
   <main class="cat-article">
     <p class="crumb"><a href={`${base}ja/cats/`}>ぼくたちは、ねこたちと くらす</a></p>
@@ -33,7 +35,7 @@ const older = i >= 0 ? posts[i + 1] : null;
         {categories.map((c) => <a href={`${base}ja/cats/category/${enc(c.slug)}/`}>{c.name}</a>)}
       </p>
     )}
-    {lead && <p class="lead-photo"><img src={lead} alt="" /></p>}
+    {lead && <p class="lead-photo"><img src={lead} alt={thumbAlt ?? title} /></p>}
     <Content />
     {tags.length > 0 && (
       <p class="tags">{tags.map((t) => <a href={`${base}ja/cats/tag/${enc(t.slug)}/`}>#{t.name}</a>)}</p>

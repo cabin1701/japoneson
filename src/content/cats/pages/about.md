@@ -8,7 +8,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/08/8aff940d-1fd9-4e04-a0
 
 <div class="wp-body">
 <h3>About me</h3>
-<p><img src="https://media.cabin1701.com/japoneson/cats/2024/08/8aff940d-1fd9-4e04-a0fd-903f03cb0e5e.jpg" alt="" loading="lazy"></p>
+<p><img src="https://media.cabin1701.com/japoneson/cats/2024/08/8aff940d-1fd9-4e04-a0fd-903f03cb0e5e.jpg" alt="岩の上でくつろぐ黒猫と長毛のキジ猫" loading="lazy"></p>
 <p>（私が担当しているヴェガ（母）とリラ（子））</p>
 <hr>
 <p>私は、べつに、猫好きではありません。</p>

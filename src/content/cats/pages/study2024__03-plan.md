@@ -28,7 +28,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/06a.jpg"
 <li>プランターなどに土を売れ、トイレをつくり現在の猫が糞尿をしている場所に設置する。</li>
 <li>なれてきたら、地域共用のスペース（ゴミステーションのとなり）などにトイレを移動させ、ゴミ捨ての時に一緒に捨てる。</li>
 </ol>
-<p><a href="https://media.cabin1701.com/japoneson/cats/2024/09/05b.jpg"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/05b.jpg" alt="" loading="lazy"></a></p>
+<p><a href="https://media.cabin1701.com/japoneson/cats/2024/09/05b.jpg"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/05b.jpg" alt="手書きポスター「トイレ」設置の方法" loading="lazy"></a></p>
 <hr>
 <h2>実施</h2>
 <p><strong>≪事前確認・準備≫</strong></p>

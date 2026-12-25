@@ -8,7 +8,7 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/01_hyoshi-e1727353521
 
 <div class="wp-body">
 <p><strong>2024年の夏休み。ぼくの町に住む小学五年生の女の子が、ぼくたちが取り組んだ「地域猫への取り組み」を自由研究のテーマに選びました。</strong></p>
-<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/01_hyoshi-500x323.jpg" alt="" loading="lazy"></p>
+<p><img src="https://media.cabin1701.com/japoneson/cats/2024/09/01_hyoshi-500x323.jpg" alt="自由研究の表紙「地域猫への取り組み」" loading="lazy"></p>
 <h2>もくじ</h2>
 <p><strong>・<a href="/ja/cats/study2024/01-intro/">「研究を始めた動機」と「研究に至った経緯」</a></strong></p>
 <p><strong>・<a href="/ja/cats/study2024/02-cats/">猫について</a></strong><br>

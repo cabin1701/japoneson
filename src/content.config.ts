@@ -103,6 +103,7 @@ const cats = defineCollection({
     kind: z.enum(['post', 'page']),
     date: z.coerce.date(),
     thumb: z.string().optional(),
+    thumbAlt: z.string().optional(),
     categories: z.array(z.object({ name: z.string(), slug: z.string() })).default([]),
     tags: z.array(z.object({ name: z.string(), slug: z.string() })).default([]),
   }),

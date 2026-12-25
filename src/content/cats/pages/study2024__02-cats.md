@@ -7,11 +7,11 @@ thumb: "https://media.cabin1701.com/japoneson/cats/2024/09/04c.jpg"
 ---
 
 <div class="wp-body">
-<h2>猫について<a href="https://media.cabin1701.com/japoneson/cats/2024/09/04a.jpg"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/04a.jpg" alt="" loading="lazy"></a></h2>
+<h2>猫について<a href="https://media.cabin1701.com/japoneson/cats/2024/09/04a.jpg"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/04a.jpg" alt="手書きポスター「猫について」猫の繁殖の説明" loading="lazy"></a></h2>
 <p>≪猫の繁殖≫</p>
 <p>メス猫は生後５か月から妊娠が可能。また、生後４～１２カ月で子猫を産めるようになる。１回の出産で４～８匹の子猫を産み、年に2～4回の出産が可能。更に１回での妊娠率はほぼ100％となており、血縁関係なく繁殖する。</p>
 <p>環境庁の計算上だと、一匹のメスが三年後には2000頭以上に増えると予想している。</p>
-<p><a href="https://media.cabin1701.com/japoneson/cats/2024/09/04b.jpg"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/04b.jpg" alt="" loading="lazy"></a></p>
+<p><a href="https://media.cabin1701.com/japoneson/cats/2024/09/04b.jpg"><img src="https://media.cabin1701.com/japoneson/cats/2024/09/04b.jpg" alt="手書きポスター「不妊・去勢手術」さくらカットの説明" loading="lazy"></a></p>
 <h5>≪不妊・去勢手術≫</h5>
 <p>手術済身の印に、オスは右耳、メスは左耳に桜の花びら様のカット（さくらカット）がされる。</p>
 <p><strong>不妊・去勢手術をすると</strong></p>
