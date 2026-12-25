@@ -41,3 +41,32 @@
 /en/mystery/hieke/posts-19391/ /en/mystery/heike/ 301
 /es/mystery/hieke/posts-19391 /es/mystery/heike/ 301
 /es/mystery/hieke/posts-19391/ /es/mystery/heike/ 301
+
+# 2026-12-25 猫のサイト（cat.japoneson.com）は /ja/cats/ に引っ越した。
+# Cloudflare の転送ルールが cat.japoneson.com/◯ を japoneson.com/cat-old/◯ に送り、ここで新しい場所に分ける
+/cat-old/wp-content/uploads/*  https://media.cabin1701.com/japoneson/cats/:splat  301
+/cat-old/en  /en/cats/  301
+/cat-old/en/  /en/cats/  301
+/cat-old/cats  /ja/cats/town/  301
+/cat-old/cats/  /ja/cats/town/  301
+/cat-old/cats/2004sakurai  /ja/cats/town/2004sakurai/  301
+/cat-old/cats/2004sakurai/  /ja/cats/town/2004sakurai/  301
+/cat-old/about  /ja/cats/about/  301
+/cat-old/about/  /ja/cats/about/  301
+/cat-old/privacy-policy  /ja/privacy-policy/  301
+/cat-old/privacy-policy/  /ja/privacy-policy/  301
+/cat-old/study2024  /ja/cats/study2024/  301
+/cat-old/study2024/  /ja/cats/study2024/  301
+/cat-old/study2024/%e7%b5%90%e6%9e%9c%e3%83%bb%e8%80%83%e5%af%9f  /ja/cats/study2024/result/  301
+/cat-old/study2024/%e7%b5%90%e6%9e%9c%e3%83%bb%e8%80%83%e5%af%9f/  /ja/cats/study2024/result/  301
+/cat-old/study2024/:page  /ja/cats/study2024/:page/  301
+/cat-old/study2024/:page/  /ja/cats/study2024/:page/  301
+/cat-old/archives/category/:name  /ja/cats/category/:name/  301
+/cat-old/archives/category/:name/  /ja/cats/category/:name/  301
+/cat-old/archives/tag/:name  /ja/cats/tag/:name/  301
+/cat-old/archives/tag/:name/  /ja/cats/tag/:name/  301
+/cat-old/archives/author/*  /ja/cats/all/  301
+/cat-old/archives/:id  /ja/cats/:id/  301
+/cat-old/archives/:id/  /ja/cats/:id/  301
+/cat-old  /ja/cats/  301
+/cat-old/*  /ja/cats/  301

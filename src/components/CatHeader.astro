@@ -1,0 +1,56 @@
+---
+// 元の cat.japoneson.com のヘッダー
+const c = `${import.meta.env.BASE_URL}ja/cats/`;
+const nav = [
+  { label: '猫たち', href: `${c}town/` },
+  { label: '地域猫への取り組み', href: `${c}study2024/`, children: [
+    { label: '「研究を始めた動機」と「研究に至った経緯」', href: `${c}study2024/01-intro/` },
+    { label: '計画・実施', href: `${c}study2024/03-plan/` },
+    { label: '猫について｜猫の繁殖・不妊去勢・', href: `${c}study2024/02-cats/` },
+    { label: '「アンケート」と「インタビュー」', href: `${c}study2024/interview/` },
+    { label: '結果・考察', href: `${c}study2024/result/` },
+    { label: '写真資料', href: `${c}study2024/photos/` },
+  ] },
+  { label: 'ブログ', href: `${c}#diary`, children: [
+    { label: 'ねこたちの日記', href: `${c}category/cats/` },
+    { label: 'TNRと地域猫への挑戦', href: `${c}category/tnr/` },
+    { label: '日々の雑記', href: `${c}category/diary/` },
+    { label: 'おしらせ', href: `${c}category/news/` },
+  ] },
+  { label: 'Youtube', href: 'https://www.youtube.com/@cat.japoneson' },
+  { label: '「わたし」', href: `${c}about/` },
+  { label: 'English', href: `${import.meta.env.BASE_URL}en/cats/` },
+];
+---
+<header class="cat-header" data-pagefind-ignore>
+  <a class="brand" href={c}>
+    <img src={`${import.meta.env.BASE_URL}images/cats/logo.jpg`} alt="" width="70" height="70" />
+    <span>ぼくたちは、ねこたちと くらす</span>
+  </a>
+  <div class="right">
+    <a class="up" href={`${import.meta.env.BASE_URL}ja/`}>JAPONÉSON</a>
+    <nav>
+      <ul>
+        {nav.map((n) => (
+          <li>
+            <a href={n.href}>{n.label}{n.children && ' ▾'}</a>
+            {n.children && <ul>{n.children.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ul>}
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>
+<style>
+  .cat-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding: 10px 24px; background: #fff; color: #333; }
+  .brand { display: flex; align-items: center; gap: 14px; font-size: 20px; color: inherit; text-decoration: none; }
+  .right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+  .up { font-size: 11px; letter-spacing: .08em; color: #888; text-decoration: none; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  nav > ul { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 14px; }
+  nav li { position: relative; }
+  nav a { color: #333; text-decoration: none; display: block; padding: 4px 0; }
+  nav li ul { display: none; position: absolute; right: 0; top: 100%; z-index: 20; min-width: 250px; background: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.15); padding: 6px 14px; }
+  nav li:hover > ul, nav li:focus-within > ul { display: block; }
+  @media (max-width: 700px) { .right { align-items: flex-start; } nav li ul { left: 0; right: auto; } }
+</style>

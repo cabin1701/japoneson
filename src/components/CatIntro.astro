@@ -1,0 +1,113 @@
+---
+// 猫の紹介と本の案内（1ページ）。記事は日本語だけ（/ja/cats/）
+import Layout from '../layouts/Layout.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+
+interface Props { lang: 'en' | 'es' }
+const { lang } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+const t = {
+  en: {
+    title: 'We Live with Cats',
+    description: 'A neighborhood in a small town in Japan, living with more than 40 stray cats. Our story, and the book.',
+    story: [
+      'Once upon a time, an elderly couple lived in our small Japanese seaside town.',
+      'The old man loved cats dearly. He cared for them every day, taking them to get spayed and neutered, making sure they were fed and safe.',
+      'Eventually, the old man became bedridden and passed away. His wife was left alone.',
+      'Every day, the cats kept coming to her doorstep, looking for food. Stray cats from all over the neighborhood joined them too.',
+      'A year after her husband’s death, the old woman had to leave this town, leaving behind more than ten cats.',
+      'So, we decided to step in. We decided to live together with the cats in this town.',
+    ],
+    approachTitle: 'Our Approach to Community Cat Welfare (TNR)',
+    approach: [
+      'One of our local primary school students took on “Community Cat Welfare” as a summer research project.',
+      'Our efforts, our small challenges.',
+      'An older woman in the neighborhood often says:',
+    ],
+    quote: '“It’s not that I particularly like cats. It’s just... there’s no choice, is there? It’s just how our paths crossed.”',
+    after: 'We continue to share their daily lives, their stories of life and farewells, through our documentary logs and videos.',
+    youtube: 'Watch our documentary stories on YouTube',
+    bookTitle: 'The Book',
+    book: [
+      'This nonfiction book documents the lives of stray cats and the people around them in a town in Japan, primarily between June 2024 and February 2025.',
+      'It includes documentary photographs of real events, animals, and places, and a summer research project on stray cats by a local fifth-grade student.',
+    ],
+    bookMeta: 'By Shoko “Seina” Shiraishi / Yuka K. · Kindle eBook · English',
+    amazon: 'View on Amazon',
+    japanese: 'Our diary in Japanese',
+  },
+  es: {
+    title: 'Vivimos con gatos',
+    description: 'Un barrio de una pequeña localidad de Japón que convive con más de 40 gatos callejeros. Nuestra historia y el libro.',
+    story: [
+      'Había una vez un matrimonio de ancianos que vivía en nuestro pequeño pueblo japonés junto al mar.',
+      'El anciano quería mucho a los gatos. Los cuidaba cada día, los llevaba a esterilizar y se aseguraba de que comieran y estuvieran a salvo.',
+      'Con el tiempo, el anciano quedó postrado en cama y falleció. Su esposa se quedó sola.',
+      'Cada día, los gatos seguían llegando a su puerta en busca de comida. También se sumaban gatos callejeros de todo el barrio.',
+      'Un año después de la muerte de su marido, la anciana tuvo que marcharse del pueblo y dejó atrás más de diez gatos.',
+      'Así que decidimos hacernos cargo. Decidimos convivir con los gatos en este pueblo.',
+    ],
+    approachTitle: 'Cómo cuidamos a los gatos del barrio (TNR: capturar, esterilizar y devolver)',
+    approach: [
+      'Una alumna de la escuela primaria del pueblo eligió el cuidado de los gatos del barrio como proyecto de investigación de verano.',
+      'Nuestros esfuerzos, nuestros pequeños retos.',
+      'Una señora mayor del barrio suele decir:',
+    ],
+    quote: '«No es que los gatos me gusten especialmente. Es que... no queda otra, ¿no? Nuestros caminos se cruzaron así.»',
+    after: 'Seguimos compartiendo su vida diaria, sus historias de vida y de despedida, en nuestro diario y en nuestros videos.',
+    youtube: 'Ver nuestras historias en YouTube',
+    bookTitle: 'El libro',
+    book: [
+      'Este libro de no ficción documenta la vida de los gatos callejeros y de las personas que los rodean en una localidad de Japón, principalmente entre junio de 2024 y febrero de 2025.',
+      'Incluye fotografías documentales de acontecimientos, animales y lugares reales, y el proyecto de investigación de verano sobre los gatos callejeros de una alumna local de quinto de primaria.',
+    ],
+    bookMeta: 'De Shoko “Seina” Shiraishi / Yuka K. · Libro electrónico Kindle · En inglés',
+    amazon: 'Ver en Amazon',
+    japanese: 'Nuestro diario en japonés',
+  },
+}[lang];
+---
+<Layout title={`${t.title} — Japonéson`} description={t.description} lang={lang} ogImage="images/cats/hero.jpg">
+  <Header lang={lang} />
+  <main>
+    <section class="hero" style={`background-image:url('${base}images/cats/hero.jpg')`}>
+      <h1>{t.title}</h1>
+    </section>
+    <div class="wrap">
+      {t.story.map((s) => <p>{s}</p>)}
+      <iframe src="https://www.youtube.com/embed/lehh8tbu6mk" title={t.title} loading="lazy" allowfullscreen></iframe>
+      <h2>{t.approachTitle}</h2>
+      {t.approach.map((s) => <p>{s}</p>)}
+      <blockquote>{t.quote}</blockquote>
+      <p>{t.after}</p>
+      <p><a href="https://www.youtube.com/@cat.japoneson" target="_blank" rel="noopener">{t.youtube}</a></p>
+
+      <section class="book">
+        <h2>{t.bookTitle}</h2>
+        <img src={`${base}images/cats/book.jpg`} alt="We Live with the Cats" loading="lazy" />
+        <h3><cite>We Live with the Cats: A Story of the Stray Cats and a Neighborhood in Some Town in Japan</cite></h3>
+        <p class="meta">{t.bookMeta}</p>
+        {t.book.map((s) => <p>{s}</p>)}
+        <p><a class="button" href="https://www.amazon.com/dp/B0HTK9R148" target="_blank" rel="noopener">{t.amazon}</a></p>
+      </section>
+
+      <p class="ja"><a class="button ghost" href={`${base}ja/cats/`} hreflang="ja">{t.japanese}</a></p>
+    </div>
+  </main>
+  <Footer lang={lang} />
+</Layout>
+
+<style>
+  .hero { min-height: 60vh; background-size: cover; background-position: center; display: flex; align-items: flex-end; padding: 32px; }
+  h1 { color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.7); margin: 0; font-size: clamp(30px, 5vw, 52px); }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; line-height: 1.85; text-align: center; }
+  iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; margin: 24px 0; }
+  blockquote { font-style: italic; margin: 24px 0; }
+  .book { border-top: 1px solid #c9a; margin-top: 48px; padding-top: 24px; }
+  .book img { max-width: min(300px, 80%); height: auto; box-shadow: 0 6px 24px rgba(0,0,0,.2); }
+  .meta { font-size: 14px; opacity: .75; }
+  .button { display: inline-block; border: 1px solid currentColor; border-radius: 40px; padding: 10px 30px; text-decoration: none; }
+  .ja { margin-top: 48px; }
+</style>

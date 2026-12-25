@@ -70,13 +70,11 @@ Un rastro salvaje y sin guion de sonrisas y encuentros crudos por las Américas 
 
 [Facebook](https://www.facebook.com/cupiedanny/)
 [Instagram](https://www.instagram.com/cupiedanny/)
-[![](/images/wp/2026/02/img_6194-1-e1724569568281-1-600x569.jpg)](https://cat.japoneson.com/)
+[![](/images/wp/2026/02/img_6194-1-e1724569568281-1-600x569.jpg)](/es/cats/)
 
-### [Vivimos con gatos](https://cat.japoneson.com/)
+### [Vivimos con gatos](/es/cats/)
 
 Un registro de nuestra vida con más de 40 gatos locales. Nuestros esfuerzos, nuestros duelos y las pequeñas vidas que compartimos.
-
-## Sitio externo en japonés
 
 [Facebook](https://www.facebook.com/cat.japoneson/)
 [Instagram](https://www.instagram.com/cat.japoneson/)
@@ -87,4 +85,3 @@ Un registro de nuestra vida con más de 40 gatos locales. Nuestros esfuerzos, nu
 
 Un viaje de 17 años. El negocio y los blogs de liberación espiritual y emocional con aceites esenciales.
 
-## Sitio externo en japonés

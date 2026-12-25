@@ -1,0 +1,55 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import CatHeader from '../../../components/CatHeader.astro';
+import Footer from '../../../components/Footer.astro';
+import { catPosts } from '../../../lib/cats';
+
+export async function getStaticPaths() {
+  const all = await getCollection('cats');
+  return all.map((entry) => ({ params: { path: entry.data.path }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { title, date, kind, categories, tags, thumb } = entry.data;
+const { Content } = await render(entry);
+const base = import.meta.env.BASE_URL;
+const enc = encodeURIComponent;
+const posts = kind === 'post' ? await catPosts() : [];
+const i = posts.findIndex((p) => p.id === entry.id);
+const newer = i > 0 ? posts[i - 1] : null;
+const older = i >= 0 ? posts[i + 1] : null;
+---
+<Layout title={`${title} — ぼくたちは、ねこたちと くらす`} lang="ja" ogImage={thumb}>
+  <CatHeader />
+  <main class="cat-article">
+    <p class="crumb"><a href={`${base}ja/cats/`}>ぼくたちは、ねこたちと くらす</a></p>
+    <h1>{title}</h1>
+    {kind === 'post' && (
+      <p class="meta">
+        <time>{date.getUTCFullYear()}/{date.getUTCMonth() + 1}/{date.getUTCDate()}</time>
+        {categories.map((c) => <a href={`${base}ja/cats/category/${enc(c.slug)}/`}>{c.name}</a>)}
+      </p>
+    )}
+    <Content />
+    {tags.length > 0 && (
+      <p class="tags">{tags.map((t) => <a href={`${base}ja/cats/tag/${enc(t.slug)}/`}>#{t.name}</a>)}</p>
+    )}
+    {kind === 'post' && (
+      <nav class="pager">
+        <span>{older && <a href={`${base}ja/cats/${older.data.path}/`}>← {older.data.title}</a>}</span>
+        <span>{newer && <a href={`${base}ja/cats/${newer.data.path}/`}>{newer.data.title} →</a>}</span>
+      </nav>
+    )}
+  </main>
+  <Footer lang="ja" />
+</Layout>
+
+<style>
+  .cat-article { max-width: 780px; margin: 0 auto; padding: 40px 20px 80px; line-height: 1.95; }
+  h1 { font-size: 28px; line-height: 1.5; }
+  .crumb, .meta, .tags { font-size: 14px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .cat-article :global(img), .cat-article :global(video) { max-width: 100%; height: auto; max-height: 640px; border-radius: 4px; }
+  .cat-article :global(iframe) { width: 100%; aspect-ratio: 16 / 9; border: 0; }
+  .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 56px; font-size: 14px; }
+  .pager span:last-child { text-align: right; }
+</style>

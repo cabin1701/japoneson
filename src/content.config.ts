@@ -94,4 +94,18 @@ const essay = defineCollection({
   }),
 });
 
-export const collections = { en, es, essay };
+// 猫のサイト（元 cat.japoneson.com）。日本語だけ
+const cats = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/cats' }),
+  schema: z.object({
+    title: z.string(),
+    path: z.string(), // /ja/cats/<path>/
+    kind: z.enum(['post', 'page']),
+    date: z.coerce.date(),
+    thumb: z.string().optional(),
+    categories: z.array(z.object({ name: z.string(), slug: z.string() })).default([]),
+    tags: z.array(z.object({ name: z.string(), slug: z.string() })).default([]),
+  }),
+});
+
+export const collections = { en, es, essay, cats };

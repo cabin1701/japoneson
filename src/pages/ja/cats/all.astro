@@ -1,0 +1,16 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import CatHeader from '../../../components/CatHeader.astro';
+import Footer from '../../../components/Footer.astro';
+import CatCards from '../../../components/CatCards.astro';
+import { catPosts } from '../../../lib/cats';
+const posts = await catPosts();
+---
+<Layout title="にっき＆おしらせ — ぼくたちは、ねこたちと くらす" lang="ja">
+  <CatHeader />
+  <main style="max-width:1170px;margin:0 auto;padding:40px 20px 80px">
+    <h1>にっき＆おしらせ</h1>
+    <CatCards posts={posts} />
+  </main>
+  <Footer lang="ja" />
+</Layout>

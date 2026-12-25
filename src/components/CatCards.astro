@@ -1,0 +1,37 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { excerpt } from '../lib/cats';
+interface Props { posts: CollectionEntry<'cats'>[] }
+const { posts } = Astro.props;
+const fmt = (d: Date) => `${d.getUTCFullYear()}年${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
+---
+<ul class="cat-cards">
+  {posts.map((p) => {
+    const href = `${import.meta.env.BASE_URL}ja/cats/${p.data.path}/`;
+    return (
+      <li>
+        <a class="thumb" href={href}>
+          {p.data.thumb && <img src={p.data.thumb} alt="" loading="lazy" />}
+          <time>{fmt(p.data.date)}</time>
+        </a>
+        <div class="body">
+          <h3><a href={href}>{p.data.title}</a></h3>
+          <p>{excerpt(p.body)}</p>
+          <a class="more" href={href}>Read More</a>
+        </div>
+      </li>
+    );
+  })}
+</ul>
+<style>
+  .cat-cards { list-style: none; padding: 0; display: grid; gap: 30px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  li { display: flex; flex-direction: column; background: #fff; box-shadow: 0 0 10px rgba(0,0,0,.08); }
+  .thumb { position: relative; display: block; aspect-ratio: 37 / 27; background: #eee; }
+  img { width: 100%; height: 100%; object-fit: cover; }
+  time { position: absolute; top: 0; left: 0; background: #e53935; color: #fff; font-size: 12px; padding: 6px 12px; }
+  .body { padding: 16px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
+  h3 { font-size: 16px; line-height: 1.6; margin: 0; }
+  h3 a { color: #222; text-decoration: none; }
+  p { font-size: 13px; color: #666; margin: 0; flex: 1; }
+  .more { align-self: flex-end; font-size: 12px; color: #e53935; text-decoration: none; }
+</style>

@@ -66,13 +66,11 @@ A wild, unscripted trail of smiles and raw encounters across the Americas and Cu
 
 [Facebook](https://www.facebook.com/cupiedanny/)
 [Instagram](https://www.instagram.com/cupiedanny/)
-[![](/images/wp/2026/02/img_6194-1-e1724569568281-1-600x569.jpg)](https://cat.japoneson.com/)
+[![](/images/wp/2026/02/img_6194-1-e1724569568281-1-600x569.jpg)](/en/cats/)
 
-### [We Live with Cats](https://cat.japoneson.com/)
+### [We Live with Cats](/en/cats/)
 
 A record of our life with over 40 local cats. Our efforts, our heartbreaks, and the tiny lives we shared.
-
-## External website Japanese
 
 [Facebook](https://www.facebook.com/cat.japoneson/)
 [Instagram](https://www.instagram.com/cat.japoneson/)
@@ -83,4 +81,3 @@ A record of our life with over 40 local cats. Our efforts, our heartbreaks, and 
 
 A journey of 17 years. The business and blogs of spiritual, emotional release with essential oils.
 
-## External website Japanese

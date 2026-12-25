@@ -1,0 +1,26 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import CatHeader from '../../../../components/CatHeader.astro';
+import Footer from '../../../../components/Footer.astro';
+import CatCards from '../../../../components/CatCards.astro';
+import { catPosts } from '../../../../lib/cats';
+
+export async function getStaticPaths() {
+  const posts = await catPosts();
+  const all = new Map(posts.flatMap((p) => p.data.categories.map((x) => [x.slug, x.name] as const)));
+  return [...all].map(([slug, label]) => ({
+    params: { name: slug },
+    props: { label, list: posts.filter((p) => p.data.categories.some((x) => x.slug === slug)) },
+  }));
+}
+const { label, list } = Astro.props;
+---
+<Layout title={`${label} — ぼくたちは、ねこたちと くらす`} lang="ja">
+  <CatHeader />
+  <main style="max-width:1000px;margin:0 auto;padding:40px 20px 80px">
+    <p><a href={`${import.meta.env.BASE_URL}ja/cats/`}>ぼくたちは、ねこたちと くらす</a></p>
+    <h1>{label}</h1>
+    <CatCards posts={list} />
+  </main>
+  <Footer lang="ja" />
+</Layout>

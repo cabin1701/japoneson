@@ -171,6 +171,7 @@ const nav: NavItem[] = [
       { label: 'The Roosters Shone Like No Other', labelEs: 'The Roosters brillaban como ningún otro', path: 'rock/takano/' },
     ],
   },
+  { label: 'Cats', labelEs: 'Gatos', path: 'cats/' },
   { label: 'Essay', labelEs: 'Ensayos', path: 'essay/' },
 ];
 
@@ -203,7 +204,7 @@ function label(item: NavItem): string {
 <header class="site-header" data-pagefind-ignore>
   <div class="header-inner">
     <div class="logo-row">
-      <a class="logo" href={lang === 'ja' ? `${base}ja/rock/` : prefix}>
+      <a class="logo" href={lang === 'ja' ? `${base}ja/` : prefix}>
         <span class="logo-main">JAPONÉSON</span>
         <span class="logo-sub">Shoko "Seina" Shiraishi</span>
       </a>
@@ -211,7 +212,7 @@ function label(item: NavItem): string {
     </div>
     <nav aria-label="Primary" class="primary-nav">
       <ul class="nav-root">
-        {(lang === 'ja' ? navJa : nav).map((n) => (
+        {(lang === 'ja' ? [{ label: 'ねこたちと くらす', href: `${base}ja/cats/` } as NavItem, ...navJa] : nav).map((n) => (
           <li class={n.children ? 'has-sub' : ''}>
             <a href={resolve(n)}>
               {label(n)}{n.children && <span class="caret"> ▾</span>}
