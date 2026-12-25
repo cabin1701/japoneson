@@ -2,26 +2,12 @@
 import Layout from '../../../layouts/Layout.astro';
 import CatHeader from '../../../components/CatHeader.astro';
 import Footer from '../../../components/Footer.astro';
+import CatSlider from '../../../components/CatSlider.astro';
 import CatCards from '../../../components/CatCards.astro';
 import { catPosts } from '../../../lib/cats';
 
 const base = import.meta.env.BASE_URL;
 const posts = await catPosts();
-const img = (p: string) => `https://media.cabin1701.com/japoneson/cats/${p}`;
-const slides = [
-  ['2024/10/img_7011.jpg', 'ぼくたちの町には', '猫がたくさんいます'],
-  ['2024/10/img_5644.jpg', 'ヴェガとリラ', '地域猫', '母と子。ヴェガ星人とリラ星人'],
-  ['2024/08/img_5763-1-scaled-e1722826373891.jpg', 'ネーラとメイ', '地域猫', 'おとなしいネーラと、すっとぼけメイ'],
-  ['2024/10/img_6762-1-e1729207385344.jpg', 'ユキさん', '地域猫', '青い瞳の美人さん'],
-  ['2024/10/img_7035-1.jpg', 'メヤニー', '地域猫', 'みんなに愛されるかわいい子'],
-  ['2024/10/img_7360-2-1.jpg', '富士男さん', '野良猫', '傷を負った、おとなしい子'],
-  ['2024/10/img_5805.jpg', 'ゾロ', '地域猫'],
-  ['2024/10/img_7145-1-1.jpg', 'はたモン', 'TNR'],
-  ['2024/06/IMG_5270-scaled-e1719387929311.jpg', 'のりたま', '地域猫', '性根たくましい三毛'],
-  ['2024/10/img_6847-1-e1729207543706.jpg', 'キャロル', '保護', '「ねこはち」で穏やかに暮らしています。'],
-  ['2024/08/johnny02-e1722690528665.jpg', 'ジョニー', '保護', '「ねこはち」で穏やかに暮らしています。'],
-  ['2024/10/img_7535-1-e1729208549313.jpg', '麻生一家', '地域猫', '麻生と子供たち'],
-];
 const story = [
   'あるところに、おじいさんとおばあさんが すんでいました。',
   'おじいさんは たいそう猫（ねこ）を かわいがりました。',
@@ -43,20 +29,7 @@ const shorts = [
   <CatHeader />
   <main class="home">
     <h1 class="sr">ぼくたちは、ねこたちと くらす</h1>
-    <section class="slider" aria-label="町の猫たち">
-      {slides.map(([src, title, ...subs], i) => (
-        <div class:list={['slide', { on: i === 0 }]}>
-          <img src={img(src)} alt={title} loading={i === 0 ? 'eager' : 'lazy'} />
-          <div class="caption">
-            <h2>{title}</h2>
-            {subs.map((s) => <p>{s}</p>)}
-            <a href={`${base}ja/cats/town/`}>ねこたち</a>
-          </div>
-        </div>
-      ))}
-      <button class="prev" type="button" aria-label="前へ">‹</button>
-      <button class="next" type="button" aria-label="次へ">›</button>
-    </section>
+    <CatSlider lang="ja" />
 
     <section class="blue story">
       <iframe src="https://www.youtube.com/embed/lehh8tbu6mk" title="ぼくたちは、ねこたちとくらす" loading="lazy" allowfullscreen></iframe>
@@ -102,33 +75,9 @@ const shorts = [
   <Footer lang="ja" />
 </Layout>
 
-<script>
-  const slides = document.querySelectorAll('.slider .slide');
-  let i = 0;
-  const go = (d: number) => {
-    slides[i].classList.remove('on');
-    i = (i + d + slides.length) % slides.length;
-    slides[i].classList.add('on');
-  };
-  let timer = setInterval(() => go(1), 6000);
-  const click = (d: number) => { clearInterval(timer); go(d); timer = setInterval(() => go(1), 6000); };
-  document.querySelector('.slider .prev')?.addEventListener('click', () => click(-1));
-  document.querySelector('.slider .next')?.addEventListener('click', () => click(1));
-</script>
-
 <style>
   .home { background: #fff; color: #333; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .slider { position: relative; height: min(85vh, 760px); min-height: 420px; overflow: hidden; }
-  .slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity 1s, visibility 1s; }
-  .slide.on { opacity: 1; visibility: visible; }
-  .slide img { width: 100%; height: 100%; object-fit: cover; }
-  .caption { position: absolute; left: clamp(20px, 6%, 90px); top: 50%; transform: translateY(-30%); color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.75); }
-  .caption h2 { font-size: clamp(30px, 4.5vw, 52px); color: #fff; margin: 0 0 8px; }
-  .caption p { font-size: clamp(16px, 2.2vw, 26px); font-weight: 700; margin: 4px 0; }
-  .caption a { display: inline-block; margin-top: 20px; background: #f06292; color: #fff; padding: 12px 34px; border-radius: 3px; text-decoration: none; text-shadow: none; }
-  .slider button { position: absolute; top: 50%; border: 0; background: none; color: #fff; font-size: 44px; cursor: pointer; text-shadow: 0 1px 8px #000; padding: 0 10px; }
-  .prev { left: 0; } .next { right: 0; }
   .blue { background: #1e73be; color: #fff; text-align: center; padding: 60px 20px 70px; line-height: 2.2; }
   .blue iframe { width: min(560px, 100%); aspect-ratio: 16 / 9; border: 0; margin-bottom: 24px; }
   .study { background: rgba(238,238,34,.67); border: 1px solid #000; text-align: center; padding: 90px 20px; margin-bottom: 60px; }

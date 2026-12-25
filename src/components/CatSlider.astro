@@ -1,0 +1,87 @@
+---
+// 猫のトップのスライド（ja・en・es で同じ写真）
+interface Props { lang: 'ja' | 'en' | 'es' }
+const { lang } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const img = (p: string) => `https://media.cabin1701.com/japoneson/cats/${p}`;
+const photos = [
+  '2024/10/img_7011.jpg',
+  '2024/10/img_5644.jpg',
+  '2024/08/img_5763-1-scaled-e1722826373891.jpg',
+  '2024/10/img_6762-1-e1729207385344.jpg',
+  '2024/10/img_7035-1.jpg',
+  '2024/10/img_7360-2-1.jpg',
+  '2024/10/img_5805.jpg',
+  '2024/10/img_7145-1-1.jpg',
+  '2024/06/IMG_5270-scaled-e1719387929311.jpg',
+  '2024/10/img_6847-1-e1729207543706.jpg',
+  '2024/08/johnny02-e1722690528665.jpg',
+  '2024/10/img_7535-1-e1729208549313.jpg',
+];
+// 写真と同じ順。[名前, ひとこと...]
+const t = {
+  ja: {
+    label: '町の猫たち', button: 'ねこたち', prev: '前へ', next: '次へ',
+    text: [
+      ['ぼくたちの町には', '猫がたくさんいます'],
+      ['ヴェガとリラ', '地域猫', '母と子。ヴェガ星人とリラ星人'],
+      ['ネーラとメイ', '地域猫', 'おとなしいネーラと、すっとぼけメイ'],
+      ['ユキさん', '地域猫', '青い瞳の美人さん'],
+      ['メヤニー', '地域猫', 'みんなに愛されるかわいい子'],
+      ['富士男さん', '野良猫', '傷を負った、おとなしい子'],
+      ['ゾロ', '地域猫'],
+      ['はたモン', 'TNR'],
+      ['のりたま', '地域猫', '性根たくましい三毛'],
+      ['キャロル', '保護', '「ねこはち」で穏やかに暮らしています。'],
+      ['ジョニー', '保護', '「ねこはち」で穏やかに暮らしています。'],
+      ['麻生一家', '地域猫', '麻生と子供たち'],
+    ],
+  },
+  en: { label: 'The cats of our town', button: '', prev: 'Previous', next: 'Next', text: [] as string[][] },
+  es: { label: 'Los gatos de nuestro pueblo', button: '', prev: 'Anterior', next: 'Siguiente', text: [] as string[][] },
+}[lang];
+---
+<section class="slider" aria-label={t.label}>
+  {photos.map((src, i) => {
+    const [title, ...subs] = t.text[i] ?? [];
+    return (
+      <div class:list={['slide', { on: i === 0 }]}>
+        <img src={img(src)} alt={lang === 'ja' ? title : t.label} loading={i === 0 ? 'eager' : 'lazy'} />
+        {lang === 'ja' && (<div class="caption">
+          <h2>{title}</h2>
+          {subs.map((s) => <p>{s}</p>)}
+          <a href={`${base}ja/cats/town/`}>{t.button}</a>
+        </div>)}
+      </div>
+    );
+  })}
+  <button class="prev" type="button" aria-label={t.prev}>‹</button>
+  <button class="next" type="button" aria-label={t.next}>›</button>
+</section>
+
+<script>
+  const slides = document.querySelectorAll('.slider .slide');
+  let i = 0;
+  const go = (d: number) => {
+    slides[i].classList.remove('on');
+    i = (i + d + slides.length) % slides.length;
+    slides[i].classList.add('on');
+  };
+  let timer = setInterval(() => go(1), 6000);
+  const click = (d: number) => { clearInterval(timer); go(d); timer = setInterval(() => go(1), 6000); };
+  document.querySelector('.slider .prev')?.addEventListener('click', () => click(-1));
+  document.querySelector('.slider .next')?.addEventListener('click', () => click(1));
+</script>
+
+<style>
+  .slider { position: relative; height: min(85vh, 760px); min-height: 420px; overflow: hidden; }
+  .slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity 1s, visibility 1s; }
+  .slide.on { opacity: 1; visibility: visible; }
+  .slide img { width: 100%; height: 100%; object-fit: cover; }
+  .caption { position: absolute; left: clamp(20px, 6%, 90px); top: 50%; transform: translateY(-30%); color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.75); }
+  .caption h2 { font-size: clamp(30px, 4.5vw, 52px); color: #fff; margin: 0 0 8px; }
+  .caption p { font-size: clamp(16px, 2.2vw, 26px); font-weight: 700; margin: 4px 0; }
+  .caption a { display: inline-block; margin-top: 20px; background: #f06292; color: #fff; padding: 12px 34px; border-radius: 3px; text-decoration: none; text-shadow: none; }
+  .slider button { position: absolute; top: 50%; border: 0; background: none; color: #fff; font-size: 44px; cursor: pointer; text-shadow: 0 1px 8px #000; padding: 0 10px; }
+  .prev { left: 0; } .next { right: 0; }
+</style>

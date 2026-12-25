@@ -3,6 +3,7 @@
 import Layout from '../layouts/Layout.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
+import CatSlider from './CatSlider.astro';
 
 interface Props { lang: 'en' | 'es' }
 const { lang } = Astro.props;
@@ -72,10 +73,9 @@ const t = {
 <Layout title={`${t.title} — Japonéson`} description={t.description} lang={lang} ogImage="images/cats/hero.jpg">
   <Header lang={lang} />
   <main>
-    <section class="hero" style={`background-image:url('${base}images/cats/hero.jpg')`}>
-      <h1>{t.title}</h1>
-    </section>
+    <CatSlider lang={lang} />
     <div class="wrap">
+      <h1>{t.title}</h1>
       {t.story.map((s) => <p>{s}</p>)}
       <iframe src="https://www.youtube.com/embed/lehh8tbu6mk" title={t.title} loading="lazy" allowfullscreen></iframe>
       <h2>{t.approachTitle}</h2>
@@ -100,8 +100,7 @@ const t = {
 </Layout>
 
 <style>
-  .hero { min-height: 60vh; background-size: cover; background-position: center; display: flex; align-items: flex-end; padding: 32px; }
-  h1 { color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.7); margin: 0; font-size: clamp(30px, 5vw, 52px); }
+  h1 { margin: 0 0 32px; font-size: clamp(30px, 5vw, 46px); }
   .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; line-height: 1.85; text-align: center; }
   iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; margin: 24px 0; }
   blockquote { font-style: italic; margin: 24px 0; }
