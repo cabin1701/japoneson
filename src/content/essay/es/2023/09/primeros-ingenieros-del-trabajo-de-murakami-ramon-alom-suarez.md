@@ -79,7 +79,7 @@ dile mi espanol es no muy bueno pero buena persona.
 
 **LUISITO:** Y el té respondió hermana ?
 
-**SHOKO:** si. [https://japoneson.com/es/angelsswing/dream/ryu](https://japoneson.com/es/angelsswing/dream/ryu)
+**SHOKO:** si. [https://japoneson.com/es/swing/dream/ryu](https://japoneson.com/es/swing/dream/ryu)
 es su palabras. dile a ramon, esta historia.
 
 **LUISITO:** Muy buenas sus palabras .Me gusto.

@@ -19,7 +19,7 @@ El día que supe que Juan Carlos había fallecido, y que Yoshiko había fallecid
 
 Lo que me vino, sin dudarlo, fue darle las gracias al escritor Ryu Murakami.
 
-En 2000, Ryu Murakami escribió, en la revista por correo electrónico que publica, sobre [mi proyecto de 1999](https://japoneson.com/es/angelsswing/dream): enviar canciones populares de la Segunda Guerra Mundial a 3.500 residencias de ancianos por todo Estados Unidos. **[(Palabras de Ryu Murakami)](https://japoneson.com/es/angelsswing/dream/ryu)**
+En 2000, Ryu Murakami escribió, en la revista por correo electrónico que publica, sobre [mi proyecto de 1999](https://japoneson.com/es/swing/dream): enviar canciones populares de la Segunda Guerra Mundial a 3.500 residencias de ancianos por todo Estados Unidos. **[(Palabras de Ryu Murakami)](https://japoneson.com/es/swing/dream/ryu)**
 
 Él fue la única persona que entendió el sentido profundo de mi proyecto.
 

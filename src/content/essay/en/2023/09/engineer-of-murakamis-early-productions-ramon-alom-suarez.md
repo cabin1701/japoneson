@@ -79,7 +79,7 @@ Tell him my Spanish is not very good but a good person.
 
 **LUISITO:** And, he answered?
 
-**SHOKO:** Yes. [https://japoneson.com/es/angelsswing/dream/ryu](https://japoneson.com/es/angelsswing/dream/ryu)
+**SHOKO:** Yes. [https://japoneson.com/en/swing/dream/ryu](https://japoneson.com/en/swing/dream/ryu)
 It's her words. tell ramon, this story.
 
 **LUISITO:** Her words were very good. I liked it.

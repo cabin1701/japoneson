@@ -19,7 +19,7 @@ On the day I learned that Juan Carlos had passed away, and that Yoshiko had pass
 
 What came to me, without hesitation, was to give my thanks to the writer Ryu Murakami.
 
-In 2000, Ryu Murakami wrote, in the e-mail magazine he publishes, about [my 1999 project](https://japoneson.com/en/angelsswing/dream) — sending popular songs from the Second World War to 3,500 nursing homes for the elderly across the United States. **[(Words from Ryu Murakami)](https://japoneson.com/en/angelsswing/dream/ryu)**
+In 2000, Ryu Murakami wrote, in the e-mail magazine he publishes, about [my 1999 project](https://japoneson.com/en/swing/dream) — sending popular songs from the Second World War to 3,500 nursing homes for the elderly across the United States. **[(Words from Ryu Murakami)](https://japoneson.com/en/swing/dream/ryu)**
 
 He was the only person who understood the deep meaning of my project.
 
