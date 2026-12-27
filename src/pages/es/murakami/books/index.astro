@@ -129,6 +129,7 @@ const trail = [
       title="Libros de Ryu Murakami"
       subtitle="Más de 100 publicaciones desde 1976 en Japón — y las obras traducidas y publicadas en todo el mundo."
       image={`${base}images/murakami/hero_books.jpg`}
+      imageAlt="El mar de Cuba"
       align="center"
       height={620}
     />
@@ -143,11 +144,24 @@ const trail = [
           <strong>Las obras de Ryu Murakami se han publicado más de 100 veces
           desde 1976 en Japón.</strong>
         </p>
+        <div class="bio">
+          <p class="bio-lead"><strong>Ryu Murakami (1952–2026)</strong> fue un novelista y cineasta japonés, nacido en Sasebo, Nagasaki. Debutó en 1976 con <em>Azul casi transparente</em>.</p>
+          <ul class="awards">
+            <li><span>1976</span><span>Premio Gunzo para nuevos escritores, Premio Akutagawa — <em>Azul casi transparente</em></span></li>
+            <li><span>1981</span><span>Premio Noma para nuevos escritores — <em>Los chicos de las taquillas</em></span></li>
+            <li><span>1996</span><span>Premio Literario Taiko Hirabayashi — <em>Relatos de cine de Ryu Murakami</em></span></li>
+            <li><span>1998</span><span>Premio Yomiuri de Literatura — <em>Sopa de miso</em></span></li>
+            <li><span>2000</span><span>Premio Tanizaki — <em>Parásitos</em></span></li>
+            <li><span>2005</span><span>Premio Noma de Literatura, Premio Cultural de Publicaciones Mainichi — <em>Desde la patria, con amor</em></span></li>
+            <li><span>2011</span><span>Premio de Arte Mainichi — <em>La ballena que canta</em></span></li>
+          </ul>
+        </div>
         <p>Esta es una lista de los títulos traducidos y publicados en todo el mundo.</p>
         <nav class="lang-jump" aria-label="Jump to language">
           {langs.map((l) => (
             <a href={`#${l.code}`}>{l.label}</a>
           ))}
+          <a href={`${base}es/murakami/cinema/`}>Cine y televisión →</a>
           <a href="#japan">Publicados en Japón</a>
         </nav>
       </div>
@@ -190,6 +204,23 @@ const trail = [
     color: var(--color-text);
     margin: 0 0 1rem;
   }
+
+  .intro-inner .bio-lead {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 17px;
+  }
+  .awards {
+    list-style: none;
+    padding: 0 0 1.5rem;
+    margin: 0 auto 2rem;
+    max-width: 640px;
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.6;
+    border-bottom: 1px solid rgba(208, 0, 0, 0.3);
+  }
+  .awards li { display: flex; gap: 1rem; padding: 0.15rem 0; }
+  .awards li span:first-child { flex: none; color: var(--color-accent); }
 
   .lang-jump {
     display: flex;

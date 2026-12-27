@@ -3,10 +3,13 @@ title: "FLUTE"
 slug: flute
 wp_id: 16725
 wp_parent: 19824
+hero_image: "/images/murakami/tosco/hero_flute_sea.jpg"
+hero_image_alt: "The sea and coastline of Cuba seen from an airplane"
+hero_height: 520
+hero_subtitle: "Almost Transparent Blue (1976)"
 ---
 
 
-## Almost Transparent Blue (1976)
 
 ![](/images/wp/2024/02/03-e1707925750233.jpg)
 

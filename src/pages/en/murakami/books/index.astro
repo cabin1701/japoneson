@@ -129,6 +129,7 @@ const trail = [
       title="Ryu Murakami's Books"
       subtitle="More than 100 publications since 1976 in Japan — and the works translated and published around the world."
       image={`${base}images/murakami/hero_books.jpg`}
+      imageAlt="The sea of Cuba"
       align="center"
       height={620}
     />
@@ -143,11 +144,24 @@ const trail = [
           <strong>Ryu Murakami's writings have been published more than 100 times
           since 1976 in Japan.</strong>
         </p>
+        <div class="bio">
+          <p class="bio-lead"><strong>Ryu Murakami (1952–2026)</strong> was a Japanese novelist and filmmaker, born in Sasebo, Nagasaki. He made his debut in 1976 with <em>Almost Transparent Blue</em>.</p>
+          <ul class="awards">
+            <li><span>1976</span><span>Gunzo Prize for New Writers, Akutagawa Prize — <em>Almost Transparent Blue</em></span></li>
+            <li><span>1981</span><span>Noma Literary New Face Prize — <em>Coin Locker Babies</em></span></li>
+            <li><span>1996</span><span>Taiko Hirabayashi Literary Award — <em>Ryu Murakami's Cinema Stories</em></span></li>
+            <li><span>1998</span><span>Yomiuri Prize for Literature — <em>In the Miso Soup</em></span></li>
+            <li><span>2000</span><span>Tanizaki Prize — <em>Parasites</em></span></li>
+            <li><span>2005</span><span>Noma Literary Prize, Mainichi Publishing Culture Award — <em>From the Fatherland with Love</em></span></li>
+            <li><span>2011</span><span>Mainichi Art Award — <em>The Singing Whale</em></span></li>
+          </ul>
+        </div>
         <p>This is a list of titles translated and published worldwide.</p>
         <nav class="lang-jump" aria-label="Jump to language">
           {langs.map((l) => (
             <a href={`#${l.code}`}>{l.label}</a>
           ))}
+          <a href={`${base}en/murakami/cinema/`}>Films &amp; TV →</a>
           <a href="#japan">Published in Japan</a>
         </nav>
       </div>
@@ -190,6 +204,23 @@ const trail = [
     color: var(--color-text);
     margin: 0 0 1rem;
   }
+
+  .intro-inner .bio-lead {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 17px;
+  }
+  .awards {
+    list-style: none;
+    padding: 0 0 1.5rem;
+    margin: 0 auto 2rem;
+    max-width: 640px;
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.6;
+    border-bottom: 1px solid rgba(208, 0, 0, 0.3);
+  }
+  .awards li { display: flex; gap: 1rem; padding: 0.15rem 0; }
+  .awards li span:first-child { flex: none; color: var(--color-accent); }
 
   .lang-jump {
     display: flex;

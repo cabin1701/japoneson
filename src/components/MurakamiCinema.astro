@@ -1,0 +1,60 @@
+---
+import { cinema } from '../data/murakamiCinema';
+import ProjectHero from './ProjectHero.astro';
+import Breadcrumb from './Breadcrumb.astro';
+
+interface Props { lang: 'en' | 'es' }
+const { lang } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+const t = lang === 'es'
+  ? { title: 'El cine y la televisión de Ryu Murakami', heads: ['Películas que dirigió', 'Películas basadas en su obra', 'Televisión'], books: 'Sus libros', alt: 'El mar de Cuba visto desde el interior de un taxi' }
+  : { title: "Ryu Murakami's Films & TV", heads: ['Films He Directed', 'Films Based on His Work', 'Television'], books: 'His books', alt: 'The sea of Cuba seen from inside a taxi' };
+
+const trail = [
+  { slug: 'murakami', title: 'MURAKAMI MAMBO !!', path: `${base}${lang}/murakami/` },
+  { slug: 'cinema', title: t.title, path: `${base}${lang}/murakami/cinema/` },
+];
+---
+
+<ProjectHero kicker="RYU MURAKAMI" title={t.title} image={`${base}images/murakami/cinema/hero-taxi.jpg`} imageAlt={t.alt} align="center" height={480} />
+
+<div class="container">
+  <Breadcrumb trail={trail} lang={lang} />
+  <p class="to-books"><a href={`${base}${lang}/murakami/books/`}>{t.books} →</a></p>
+  {cinema.map((items, i) => (
+    <section>
+      <h2>{t.heads[i]}</h2>
+      <ul>
+        {items.map((f) => (
+          <li>
+            <img src={`${base}images/murakami/cinema/${f.img}.jpg`} alt={lang === 'es' ? `${i < 2 ? 'Cartel de la película' : 'Imagen del programa de televisión'} ${f.es} (${f.year})` : `${i < 2 ? 'Poster of the film' : 'Image of the TV program'} ${f.en} (${f.year})`} width="209" height="300" loading="lazy" />
+            <strong>{f[lang]}</strong>
+            <span lang="ja">{f.ja}</span>
+            <span>{f.year}</span>
+            <span>{lang === 'es' ? f.roleEs : f.roleEn}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>
+
+<style>
+  .to-books { text-align: center; margin: 1.5rem 0 0; }
+  .to-books a { font-family: var(--font-nav); font-size: 19px; color: var(--color-accent); text-decoration: none; }
+  section { margin: 2.5rem 0 3.5rem; }
+  h2 {
+    font-family: var(--font-display-cinzel-dec);
+    font-weight: 700;
+    font-size: 26px;
+    color: var(--color-accent);
+    text-align: center;
+    margin: 0 0 1.8rem;
+  }
+  ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem 1.5rem; }
+  li { width: 209px; max-width: 45%; display: flex; flex-direction: column; text-align: center; font-size: 14px; line-height: 1.5; color: #444; }
+  li img { width: 100%; height: auto; margin-bottom: 0.6rem; }
+  li strong { font-size: 16px; color: var(--color-navy); }
+  li span[lang="ja"] { font-size: 13px; color: #666; }
+</style>

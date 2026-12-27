@@ -53,5 +53,7 @@ JMM (Japan Mail Media)
   <div style="font-family:var(--font-nav);font-size:0.8rem;letter-spacing:0.12em;color:var(--color-navy)">PROJECT</div>
   <div style="font-family:var(--font-display-cinzel);font-weight:700;font-size:1.4rem;color:var(--color-navy);margin:0.8rem 0">MURAKAMI MAMBO !!</div>
   <div style="margin-bottom:1.2rem">Seina's tribute project to Ryu Murakami — exploring his work, music, and connection to Cuba.</div>
-  <a href="/en/murakami/" style="display:inline-block;background:var(--color-navy);color:#fff;text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Visit Murakami Mambo →</a>
+  <a href="/en/murakami/" style="display:inline-block;margin:0.3rem;background:var(--color-navy);color:#fff;text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Visit Murakami Mambo →</a>
+  <a href="/en/murakami/books/" style="display:inline-block;margin:0.3rem;border:1px solid var(--color-navy);color:var(--color-navy);text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Books by Novelist Ryu Murakami →</a>
+  <a href="/en/murakami/cinema/" style="display:inline-block;margin:0.3rem;border:1px solid var(--color-navy);color:var(--color-navy);text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Films by Ryu Murakami →</a>
 </div>

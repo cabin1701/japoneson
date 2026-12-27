@@ -53,5 +53,7 @@ Mayo de 2000
   <div style="font-family:var(--font-nav);font-size:0.8rem;letter-spacing:0.12em;color:var(--color-navy)">PROYECTO</div>
   <div style="font-family:var(--font-display-cinzel);font-weight:700;font-size:1.4rem;color:var(--color-navy);margin:0.8rem 0">MURAKAMI MAMBO !!</div>
   <div style="margin-bottom:1.2rem">El proyecto de Seina en homenaje a Ryu Murakami: un recorrido por su obra, su música y su vínculo con Cuba.</div>
-  <a href="/es/murakami/" style="display:inline-block;background:var(--color-navy);color:#fff;text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Ir a Murakami Mambo →</a>
+  <a href="/es/murakami/" style="display:inline-block;margin:0.3rem;background:var(--color-navy);color:#fff;text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Ir a Murakami Mambo →</a>
+  <a href="/es/murakami/books/" style="display:inline-block;margin:0.3rem;border:1px solid var(--color-navy);color:var(--color-navy);text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Libros del novelista Ryu Murakami →</a>
+  <a href="/es/murakami/cinema/" style="display:inline-block;margin:0.3rem;border:1px solid var(--color-navy);color:var(--color-navy);text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Películas de Ryu Murakami →</a>
 </div>
