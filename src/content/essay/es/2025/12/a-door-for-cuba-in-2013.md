@@ -9,9 +9,9 @@ tags: ["Cuba"]
 
 Todo el mundo se pregunta por qué me fui a Cuba tan de repente.
 
-En 2013, la primera mitad del año fue maravillosa. Publiqué un folleto, ["The War History of Kitakyushu-City | We Remember You"](https://japoneson.com/en/swing/remember/).
+En 2013, la primera mitad del año fue maravillosa. Publiqué un folleto, ["The War History of Kitakyushu-City | We Remember You"](/es/swing/remember/).
 
-Después visité el **[Battleship Missouri Memorial](http://Then, in 2013, CUBA started...)** en Hawái, luego Nueva York, luego Norfolk, Virginia, y canté en la convención de **[la American Defenders of Bataan Corregidor Memorial Society](https://www.adbcmemorialsociety.org/)**. También visité [**el MacArthur Memorial**](https://macarthurmemorial.org/) en Norfolk. Después de Norfolk, visité San Diego para ver al Sr. David Valley, y luego subí hasta Los Ángeles para ver a la Sra. Monica Lewis. En Los Ángeles visité [**el Japanese American National Museum**](https://www.janm.org/).
+Después visité el **Battleship Missouri Memorial** en Hawái, luego Nueva York, luego Norfolk, Virginia, y canté en la convención de **[la American Defenders of Bataan Corregidor Memorial Society](https://www.adbcmemorialsociety.org/)**. También visité [**el MacArthur Memorial**](https://macarthurmemorial.org/) en Norfolk. Después de Norfolk, visité San Diego para ver al Sr. [David Valley](/es/mystery/macarthur/david-valley/), y luego subí hasta Los Ángeles para ver a la Sra. [Monica Lewis](/es/swing/for-the-boys/). En Los Ángeles visité [**el Japanese American National Museum**](https://www.janm.org/).
 
 ![](https://media.cabin1701.com/japoneson/essay/wp/2025/12/IMG_2272-1024x768.jpg)
 
@@ -27,7 +27,7 @@ Incluso después de llegar a Nueva York, me conmovía con facilidad hasta las l�
 
 Una noche, mientras caminaba por un barrio de Harlem, me detuve frente al escaparate de un restaurante cubano donde una banda cubana tocaba música.
 
-Los observaba desde afuera; un músico me hizo señas para que entrara. Así que entré. No lloré mientras los escuchaba, pero empecé a sonreír. Él era el cantante, un desertor cubano en Estados Unidos. Se llamaba Danny Rojo, y tenía muchos tatuajes y una barba de arcoíris, pero su voz era suave y agradable.
+Los observaba desde afuera; un músico me hizo señas para que entrara. Así que entré. No lloré mientras los escuchaba, pero empecé a sonreír. Él era el cantante, un desertor cubano en Estados Unidos. Se llamaba [Danny Rojo](/es/cuba/how-it-began/), y tenía muchos tatuajes y una barba de arcoíris, pero su voz era suave y agradable.
 
 Escuché el álbum de su banda, PORNOSON, una y otra vez. Mientras lo escuchaba, no derramé ni una lágrima. Pero más tarde... descubrí que las letras de PORNOSON son obscenas.
 
@@ -52,6 +52,6 @@ Mientras estés en Cuba, te recomiendo alojarte en Anita's House. ¡Shoko, escr�
 
 Pasé tres semanas en mayo en Anita's House, en Cuba. Fue entonces cuando comenzó mi relación con Cuba. Cuba es como un país al otro lado del MUNDO en el que había estado viviendo. Y fue el lugar perfecto para alejarme de mi familia.
 
-Tengo muchos recuerdos y experiencias en Cuba. Tantos. Así que los iré escribiendo poco a poco.
+Tengo [muchos recuerdos y experiencias en Cuba](/es/essay/from-los-angeles-to-havana/). Tantos. Así que los iré escribiendo poco a poco.
 
 ---

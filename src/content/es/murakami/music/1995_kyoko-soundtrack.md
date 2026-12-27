@@ -16,7 +16,7 @@ wp_parent: 19932
 composer: Ramón Cabrera/ director : Rafael Lay Jr.
 
 **2- LA CACHIMBA, CAMARÁ** | NG La Banda  
-composer & director : José Luis Cortés
+composer & director : [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/)
 
 **3- PORTAL (KYOKO version）**| NG La Banda  
 composer & director : José Luis Cortés
@@ -53,7 +53,7 @@ composer & director : José Luis Cortés
 
 <div class="murakami-cd-text-contents">
 
-La música para la película *KYOKO* — su concepto fue cambiando a medida que el guion avanzaba y se transformaba. Cuba tiene incontables canciones bellas, una cantidad inabarcable de bandas viejas y nuevas mezcladas, y tantas clases de música que no se pueden comprender de inmediato.
+La música para [la película *KYOKO*](/es/murakami/kyoko/) — su concepto fue cambiando a medida que el guion avanzaba y se transformaba. Cuba tiene incontables canciones bellas, una cantidad inabarcable de bandas viejas y nuevas mezcladas, y tantas clases de música que no se pueden comprender de inmediato.
 
 De entre todo eso, primero tenía que elegir la canción que sería "el tema de Kyoko." De todas las canciones cubanas, la más famosa es "Siboney," de Ernesto Lecuona. Para expresar cierto estado de ánimo que la película lleva, la canción tema tenía que ser familiar como para tararearla al salir del cine, y a la vez doliente, y bella, y tenía que tener también esa exaltación tan cubana.
 

@@ -132,7 +132,7 @@ Rather than a mass-market commercial product pushed through major distribution n
 * **A Primary Historical Document Pressed in Vinyl:**
 Pressed onto vinyl right at the transition era when the music market was completely shifting to CD (1987), the lengthy personal note typed by Jo on the back cover is an invaluable primary historical document that preserves the living breath of that era—scarcely preserved in text form across modern public databases.
 
-For Seina—who first encountered this music on CD in 1992 and completed the voyage of sending it across America in 1999—to have drawn this "rare LP filled with the handmade prayers of the couple" into her hands after 2010 was truly an inevitable alignment of fate.
+For Seina—who first encountered this music on CD in 1992 and completed the voyage of [sending it across America in 1999](/en/swing/dream/)—to have drawn this "rare LP filled with the handmade prayers of the couple" into her hands after 2010 was truly an inevitable alignment of fate.
 
 <p class="toc-back"><a href="#contents">↑ Contents</a></p>
 
@@ -192,3 +192,5 @@ Unlike his commercial RCA Victor releases, these discs captured live master reco
 For soldiers stationed in rain-soaked overseas camps, Glenn Miller's music pouring from a wind-up phonograph was nothing less than the sound of "Home"—the single greatest source of strength to survive another day.
 
 <p class="toc-back"><a href="#contents">↑ Contents</a></p>
+
+<p style="text-align: right;">And this is how <a href="/en/swing/">Angels Swing</a> began.</p>

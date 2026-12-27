@@ -20,7 +20,7 @@ NG La Banda
 7. COMO PANTERA  
 8. EL TRAGICO  
 9. ECHALE LIMON  
-Autor y Arreglista: José Luis Cortés
+Autor y Arreglista: [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/)
 
 ---
 
@@ -48,7 +48,7 @@ Casi todo lo que escuchamos a diario en este país difícilmente puede llamarse 
 
 "Aun así, llega el momento en que tienes muchísimas ganas de hacer música cubana; empezamos a tocarla a escondidas de los profesores, con los amigos. Y cuando nos pillaban, nos prohibían salir en los días libres — así era, día tras día. Después de todo, lo clásico no es *nuestra* música. Cualquiera, tarde o temprano, quiere tocar su propia música — es lo natural."
 
-"Yo participé en fundar Los Van Van y luego entré en Irakere. La verdad es que tenía decidido un viaje de estudio a Checoslovaquia, pero se canceló por mala conducta. Probablemente tocar música cubana a espaldas de los profesores, esas cosas, no había caído bien. Los Van Van e Irakere son de tipos distintos, pero ambas eran bandas top que representaban a Cuba; y a partir de mediados de los años 80, junto con mis viejos amigos de la escuela de música, formé una banda de sesión y empecé a tocar jazz. Esa fue la matriz de NG La Banda."
+"Yo participé en fundar [Los Van Van](/es/murakami/music/1994-los-van-van-1974/) y luego entré en Irakere. La verdad es que tenía decidido un viaje de estudio a Checoslovaquia, pero se canceló por mala conducta. Probablemente tocar música cubana a espaldas de los profesores, esas cosas, no había caído bien. Los Van Van e Irakere son de tipos distintos, pero ambas eran bandas top que representaban a Cuba; y a partir de mediados de los años 80, junto con mis viejos amigos de la escuela de música, formé una banda de sesión y empecé a tocar jazz. Esa fue la matriz de NG La Banda."
 
 ![](/images/wp/2024/02/1993-NG-Tosco.jpg)
 

@@ -42,7 +42,7 @@ Cuba's representative players (which means almost the world's representative pla
 
 "If you're going with that concept, the *sol* and *re* notes you played a moment ago are strange."
 
-What I had thought was an amazing solo, the music director José Luis Cortés would mercilessly discard. But it was because he trusted the players.
+What I had thought was an amazing solo, the music director [José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/) would mercilessly discard. But it was because he trusted the players.
 
 There has never been jazz like this anywhere.
 
@@ -300,7 +300,7 @@ César Portillo de la Luz (Spanish Lyrics)
 Jorge Mazón Mustelier ("— with gratitude for his collaboration —")
 
 Produced by:Ryu Murakami  
-Recorded & Mixed:Ramón Alom Suarez  
+Recorded & Mixed:[Ramón Alom Suarez](/en/essay/engineer-of-murakamis-early-productions-ramon-alom-suarez/)  
 Remixing Engineer:Tuneo Matsumoto  
 Shinpachiro Kawade  
 Mastering Engineer:Machiko Suzue  

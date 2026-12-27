@@ -22,7 +22,7 @@ NG La Banda
 6. Marinero soy  
 7. Un Sueño Terrible  
 8. La Bruja  
-All Songs Written by José Luis Cortés except "All of Me"
+All Songs Written by [José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/) except "All of Me"
 
 ---
 
@@ -44,7 +44,7 @@ The music scene of post-revolutionary Cuba changed in various ways, but the grea
 
 Pre-revolutionary musicians had, for the most part, received no musical education. They needed to perform at nightclubs and cabarets as early as possible, to earn a living. After the revolution, Cuba established several arts universities, invited classical professors from Czechoslovakia and Hungary, and talented children received nearly ten years of education for free.
 
-Originally, the roots of Cuban music are a fusion of a Spanish lineage centered on Gypsy music and an African lineage centered on Nigeria; but after the revolution, classical technique was added to that. The orchestras that emerged from such a musical situation and took the leadership were "Los Van Van," led by Juan Formell, and "Irakere," led by Chucho Valdés.
+Originally, the roots of Cuban music are a fusion of a Spanish lineage centered on Gypsy music and an African lineage centered on Nigeria; but after the revolution, classical technique was added to that. The orchestras that emerged from such a musical situation and took the leadership were "[Los Van Van](/en/murakami/music/1994-los-van-van-1974/)," led by Juan Formell, and "Irakere," led by Chucho Valdés.
 
 The two bands repeated experimental music — that is, fusions of rock and Cuban, of jazz and Afro-Cuban, and so on — and "Irakere" in particular drew attention at various jazz festivals and even won a Grammy.
 
@@ -52,7 +52,7 @@ And then, having passed through those two groups, a prodigy appears who forms hi
 
 His name is José Luis Cortés, with the nickname "Tosco" — flutist, lyricist, composer, arranger, band leader (and dancer too). "Tosco" joined Los Van Van at eighteen and stayed for ten years. After that, six years in Irakere; the flute improvisations he left during that time are, every one of them, unbelievably magnificent.
 
-In '86, "Tosco" gathered friends of his own generation and repeated the jazz-fusion experiments known by the *SIGLO* and *CICLO* series. That group was called the New Cuban All-Stars, and was later given the formal name Nueva Generación La Banda (The Band of the New Generation). As is clear in baseball and boxing too, in Cuba — where the base is broad, the layers are thick, and there are senior heavyweight musicians like so many stars — to declare a "new generation" is no ordinary feat.
+In '86, "Tosco" gathered friends of his own generation and repeated the jazz-fusion experiments known by the *SIGLO* and *CICLO* series. That group was called the New Cuban All-Stars, and was later given the formal name [Nueva Generación La Banda](/en/murakami/music/nueva-generacion/) (The Band of the New Generation). As is clear in baseball and boxing too, in Cuba — where the base is broad, the layers are thick, and there are senior heavyweight musicians like so many stars — to declare a "new generation" is no ordinary feat.
 
 Without overwhelming talent and leadership, no one would follow.
 

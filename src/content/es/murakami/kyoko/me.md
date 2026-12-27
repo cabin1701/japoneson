@@ -15,11 +15,11 @@ Este es mi ensayo, que conecta con "[El nuevo otro, Cuba](/es/murakami/kyoko/new
 
 Nací en la ciudad de Kitakyushu, prefectura de Fukuoka, en 1969, 17 años después del nacimiento de Ryu Murakami en 1952 y 24 años y medio después de que terminara la guerra. En el pueblo donde crecí no había bases militares, y la Segunda Guerra Mundial parecía un acontecimiento lejano que no tenía relación conmigo.
 
-Lo que me llevó a involucrarme con la historia de la Segunda Guerra Mundial y con la música de esa época fue la película "La historia de Glenn Miller", que vi cuando estaba en secundaria. Admiraba profundamente a Estados Unidos y a su música, así que a los veinte años me fui a Nueva York. Allí comencé a estudiar canto. Viví en Nueva York durante la mayor parte de los años noventa.
+Lo que me llevó a involucrarme con la historia de la Segunda Guerra Mundial y con la música de esa época fue la película "[La historia de Glenn Miller](/es/swing/beginning/)", que vi cuando estaba en secundaria. Admiraba profundamente a Estados Unidos y a su música, así que a los veinte años me fui a Nueva York. Allí comencé a estudiar canto. Viví en Nueva York durante la mayor parte de los años noventa.
 
 "[Angels Swing](/es/swing/)" fue un proyecto sobre la Segunda Guerra Mundial y la música estadounidense. A través de "Angels Swing" fui conociendo a veteranos estadounidenses y a [un antiguo guardia de honor del general MacArthur](/es/mystery/macarthur/david-valley/), Comandante Supremo de las Potencias Aliadas durante la ocupación de Japón. Canté en una convención de quienes habían sido prisioneros de guerra en Filipinas, me hice cercana a personas dedicadas a actividades relacionadas con los prisioneros de guerra (POW, Prisoner of War) y participé en varias reuniones. También elaboré [un folleto sobre la historia de la guerra de mi ciudad natal](/es/swing/remember/).
 
-En el transcurso de esas actividades, poco a poco fui dándome cuenta del "japonés herido" que había dentro de mí.
+En el transcurso de esas actividades, poco a poco fui dándome cuenta del ["japonés herido" que había dentro de mí](/es/essay/from-los-angeles-to-havana/).
 
 El "japonés herido que hay en mí" era un "japonés" que, como ciudadano de un país derrotado, cargaba con un sentimiento de culpa, no podía sentirse orgulloso de su país y no podía amarlo.
 

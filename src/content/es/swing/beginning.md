@@ -126,7 +126,7 @@ Lejos de ser una edición comercial producida en masa por una multinacional, se 
 * **Un documento histórico de primera mano grabado en vinilo:**
 Lanzado en formato LP justo en el período de transición en el que la industria musical migraba por completo hacia el disco compacto (1987), el extenso escrito mecanografiado por Jo en la contraportada constituye un documento histórico de primera mano invaluable que transmite el aliento vivo de aquella época, apenas registrado en formato de texto en las bases de datos públicas actuales.
 
-Para Seina —quien descubrió esta música en CD en 1992 y llevó a término la travesía de hacerla llegar a todo Estados Unidos en 1999—, haber atraído hacia sus manos después de 2010 este "raro LP impregnado de las oraciones artesanales de la pareja" fue, sin lugar a dudas, un encuentro predestinado.
+Para Seina —quien descubrió esta música en CD en 1992 y llevó a término la travesía de [hacerla llegar a todo Estados Unidos en 1999](/es/swing/dream/)—, haber atraído hacia sus manos después de 2010 este "raro LP impregnado de las oraciones artesanales de la pareja" fue, sin lugar a dudas, un encuentro predestinado.
 
 <p class="toc-back"><a href="#contents">↑ Contenido</a></p>
 
@@ -184,3 +184,5 @@ A diferencia de sus grabaciones comerciales de Victor, estos discos conservaron 
 Para los soldados exhaustos en el frente, escuchar un V-Disc de Glenn Miller en un fonógrafo de cuerda era sentir el abrazo de su hogar y la fuerza indispensable para seguir con vida.
 
 <p class="toc-back"><a href="#contents">↑ Contenido</a></p>
+
+<p style="text-align: right;">Así comenzó <a href="/es/swing/">Angels Swing</a>.</p>

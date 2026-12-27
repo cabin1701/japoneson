@@ -32,7 +32,7 @@ The BEST of LOS VAN VAN
 
 ## De las notas del disco
 
-Al compilar este álbum recopilatorio, seleccionando de entre más de una docena de discos de EGREM, sentí una nostalgia tan abrumadora que casi se me escaparon las lágrimas. Ya han pasado seis años desde mi primer viaje a Cuba, y Los Van Van siempre ha sido la banda cumbre, y aún hoy va al frente.
+Al compilar este álbum recopilatorio, seleccionando de entre más de una docena de discos de EGREM, sentí una nostalgia tan abrumadora que casi se me escaparon las lágrimas. Ya han pasado seis años desde mi primer viaje a Cuba, y [Los Van Van](/es/murakami/music/1994-los-van-van-1974/) siempre ha sido la banda cumbre, y aún hoy va al frente.
 
 Después de decidir "Llegué, Llegué" de Van Van como tema de la película *Topaz*, comenzó mi amistad con el líder, Juan Formell. Van Van está por cumplir treinta años desde su fundación, pero las ganas musicales de Juan Formell, por supuesto, no han decaído ni siquiera hoy.
 

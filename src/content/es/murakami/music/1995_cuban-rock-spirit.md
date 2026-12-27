@@ -22,7 +22,7 @@ NG La Banda
 7. La medicina, camará  
 8. Ojo, lengua y oído, camará  
 9. Picadillo de soya, camará  
-All Songs Written by José Luis Cortés  
+All Songs Written by [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/)  
 
 ---
 
@@ -61,7 +61,7 @@ Guillermo Amores (Güiro)
 Produced By: Ryu Murakami  
 Sound produced by: José Luis Cortés  
 Recorded & Mixed By: Shinpachirou Kawade (Music Inn)  
-except M9. : Ramón Alom  
+except M9. : [Ramón Alom](/es/essay/primeros-ingenieros-del-trabajo-de-murakami-ramon-alom-suarez/)  
 Mastering Engineer: Tomie Kato (Sony Records)  
 Art Direction & Design: Tomoaki Sakai (Blancchic)  
 Photograph: Akiyoshi Matsuoka, Atushi Kondou  

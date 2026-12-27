@@ -15,11 +15,11 @@ This is my essay that connects to "[The New Other, Cuba](/en/murakami/kyoko/newo
 
 I was born in Kitakyushu City, Fukuoka Prefecture in 1969, 17 years after Ryu Murakami was born in 1952 and 24 and a half years after the war ended. There were no military bases in the town where I grew up, and World War II seemed like a distant event that had no relation to me.
 
-I became involved in the history of World War II and the music of that era when I saw the movie "The Glenn Miller Story" in junior high school. I admired America and American music, so I went to New York when I was twenty. So I started studying singing. I lived in New York for most of the 1990s.
+I became involved in the history of World War II and the music of that era when I saw the movie "[The Glenn Miller Story](/en/swing/beginning/)" in junior high school. I admired America and American music, so I went to New York when I was twenty. So I started studying singing. I lived in New York for most of the 1990s.
 
 "[Angels Swing](/en/swing/)" was a project of World War II and American music. I met people through "Angels Swing", including American veterans and [former honor guards of General MacArthur](/en/mystery/macarthur/david-valley/) who was Supreme Commander for the Allied Powers during occupied Japan. and I became involved in POW (Prisoner of War) activities related to prisoners of war, I sang at a convention of the U.S. POWs who were captured in the Philippines, and I participated in several meetings. I also created [a booklet about the war history of my hometown](/en/swing/remember/).
 
-Through these activities, I gradually came to realize the "wounded Japanese" within me. The "wounded Japanese inside me" was a "Japanese" who felt a deep sense of guilt over the Pacific War, was unable to feel proud of his country, and was unable to love it.
+Through these activities, I gradually came to realize [the "wounded Japanese" within me](/en/essay/from-los-angeles-to-havana/). The "wounded Japanese inside me" was a "Japanese" who felt a deep sense of guilt over the Pacific War, was unable to feel proud of his country, and was unable to love it.
 
 In 2014, I went to Cuba for the first time and stayed for three weeks. The following year, in 2015, I stayed there for two months. I then lived in Cuba for about two years from 2016 to 2018.
 

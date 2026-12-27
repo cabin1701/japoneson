@@ -22,21 +22,21 @@ Me duele haber nacido como alguien de un país derrotado. Por una guerra que ocu
 
 Quizá el tema central de Ryu Murakami, su núcleo, nunca cambie. El tema central de cada quien es distinto.
 
-Hasta donde alcanzo a recordar, persigo la música y la guerra desde los 14 años. Mis puntos de vista cambian con cada experiencia y cada etapa, pero incluso 40 años después, ese sigue siendo mi tema.
+Hasta donde alcanzo a recordar, [persigo la música y la guerra desde los 14 años](/es/murakami/kyoko/me/). Mis puntos de vista cambian con cada experiencia y cada etapa, pero incluso 40 años después, ese sigue siendo mi tema.
 
 Ryu Murakami, con poco más de 30 años. Tan delicado, tan recto. Me asombra que no muriera. Akutagawa, Mishima... ellos se quitaron la vida, ¿no?
 
-Una de las razones por las que no murió quizá sea Cuba y la música. Ahí es donde volvió a la vida. No era solo que estuviera enganchado a la salsa cubana: significaba algo realmente importante.
+Una de las razones por las que no murió quizá sea Cuba y la música. Ahí es donde volvió a la vida. No era solo que estuviera enganchado a la [salsa cubana](/es/murakami/music/): significaba algo realmente importante.
 
 ¿Cómo se supone que escriba eso?
 
-Quizá — en algún punto alrededor de Cuba y "KYOKO" (1995–1996), el dolor de la herida que llevaba dentro se fue sanando, y su estilo y sus temas cambiaron por completo.
+Quizá — en algún punto alrededor de [Cuba y "KYOKO"](/es/murakami/kyoko/) (1995–1996), el dolor de la herida que llevaba dentro se fue sanando, y su estilo y sus temas cambiaron por completo.
 
 Para sus lectores y consumidores de siempre, puede que eso les haga pensar: "¿Eh?"
 
 Por ejemplo, en los años 80, cuando Motoharu Sano se fue a Nueva York y su sonido cambió por completo, muchos fans se alejaron. Yo también dejé de escucharlo. Los usuarios y consumidores dicen cosas irresponsables sobre el producto (la persona).
 
-Ahora, por alguna razón, me he convertido en una especie de "investigadora de Ryu Murakami."
+Ahora, por alguna razón, me he convertido en una especie de "[investigadora de Ryu Murakami](/es/cuba/how-it-began/)."
 
 Quizá sea el escritor que escribió sobre la sociedad japonesa, sobre el corazón de Japón, tras la derrota. Las contradicciones de aquella época, la deformación que dejó la derrota — eso que tantos japoneses prefieren no ver — él logró volcarlo en literatura y dejarlo escrito.
 

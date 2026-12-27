@@ -22,7 +22,7 @@ NG La Banda
 6. Marinero soy  
 7. Un Sueño Terrible  
 8. La Bruja  
-All Songs Written by José Luis Cortés except "All of Me"
+All Songs Written by [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/) except "All of Me"
 
 ---
 
@@ -44,7 +44,7 @@ La escena musical de la Cuba posrevolucionaria cambió de diversas maneras, pero
 
 Los músicos prerrevolucionarios, en su mayoría, no habían recibido educación musical. Necesitaban actuar en clubes nocturnos y cabarets lo antes posible, para ganarse la vida. Después de la revolución, Cuba estableció varias universidades de arte, invitó a profesores de clásico desde Checoslovaquia y Hungría, y los niños talentosos recibieron cerca de diez años de educación gratuita.
 
-Originalmente, las raíces de la música cubana son una fusión de un linaje español centrado en la música gitana y un linaje africano centrado en Nigeria; pero después de la revolución, se le añadió la técnica clásica. Las orquestas que surgieron de tal situación musical y tomaron el liderazgo fueron "Los Van Van," liderada por Juan Formell, e "Irakere," liderada por Chucho Valdés.
+Originalmente, las raíces de la música cubana son una fusión de un linaje español centrado en la música gitana y un linaje africano centrado en Nigeria; pero después de la revolución, se le añadió la técnica clásica. Las orquestas que surgieron de tal situación musical y tomaron el liderazgo fueron "[Los Van Van](/es/murakami/music/1994-los-van-van-1974/)," liderada por Juan Formell, e "Irakere," liderada por Chucho Valdés.
 
 Las dos bandas repitieron música experimental — es decir, fusiones de rock y cubano, de jazz y afrocubano, y demás — e "Irakere," en particular, llamó la atención en varios festivales de jazz e incluso ganó un Grammy.
 
@@ -52,7 +52,7 @@ Y entonces, tras haber pasado por esos dos grupos, aparece un niño prodigio que
 
 Su nombre es José Luis Cortés, con el apodo de "Tosco" — flautista, letrista, compositor, arreglista, líder de banda (y bailarín también). "Tosco" entró en Los Van Van a los dieciocho años y permaneció diez años. Después, seis años en Irakere; las improvisaciones de flauta que dejó durante ese tiempo son, todas y cada una, increíblemente magníficas.
 
-En el 86, "Tosco" reunió a amigos de su propia generación y repitió los experimentos de jazz-fusión conocidos por las series *SIGLO* y *CICLO*. Ese grupo se llamó New Cuban All-Stars, y más tarde recibió el nombre formal de Nueva Generación La Banda (La Banda de la Nueva Generación). Como queda claro también en el béisbol y el boxeo, en Cuba — donde la base es amplia, las capas son gruesas, y hay músicos veteranos de peso como estrellas en el cielo — declarar una "nueva generación" no es una hazaña cualquiera.
+En el 86, "Tosco" reunió a amigos de su propia generación y repitió los experimentos de jazz-fusión conocidos por las series *SIGLO* y *CICLO*. Ese grupo se llamó New Cuban All-Stars, y más tarde recibió el nombre formal de [Nueva Generación La Banda](/es/murakami/music/nueva-generacion/) (La Banda de la Nueva Generación). Como queda claro también en el béisbol y el boxeo, en Cuba — donde la base es amplia, las capas son gruesas, y hay músicos veteranos de peso como estrellas en el cielo — declarar una "nueva generación" no es una hazaña cualquiera.
 
 Sin un talento y un liderazgo arrolladores, nadie lo seguiría.
 

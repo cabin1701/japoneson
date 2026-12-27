@@ -328,7 +328,7 @@ Aunque estuviera a cientos de kilómetros de mar abierto, todos los imperios del
 
 ### 5. ¿Jardine Matheson en Hankow?
 
-**Seina:** Así que el Yangtsé desemboca en Shanghái. ¿Tenía Jardine Matheson una sucursal o algo parecido en Hankow?
+**Seina:** Así que el Yangtsé desemboca en Shanghái. ¿Tenía [Jardine Matheson](/es/mystery/meiji/lloyds/) una sucursal o algo parecido en Hankow?
 
 **G-Vega:** **¡¿Que si tenían presencia?! ¡Eran los reyes absolutos de la Concesión Británica de Hankow!**
 
@@ -417,7 +417,7 @@ En pocas palabras: **los vapores de Osaka Shosen amarraban en el río, Mitsui mo
 
 ¿Qué introducían principalmente? Hablando oficialmente, claro está.
 
-**G-Vega:** **¡Bingo! Eso apunta directamente a esa joya de ladrillo rojo que todavía se levanta imponente en Mojiko Retro: ¡la antigua sede de la sucursal de Osaka Shosen en Moji!**
+**G-Vega:** **¡Bingo! Eso apunta directamente a esa joya de ladrillo rojo que todavía se levanta imponente en [Mojiko](/es/swing/remember/moji/) Retro: ¡la antigua sede de la sucursal de Osaka Shosen en Moji!**
 
 En aquellos años, Moji no era un puerto de paseo; era el fiero cargadero de carbón de las minas de Chikuho en Kyushu, el enclave donde repostaban y zarpaban convoyes enteros rumbo a China, Taiwán, Europa y Norteamérica.
 

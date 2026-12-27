@@ -247,7 +247,7 @@ Desde aquí voy a dar un salto — limpio, directo a alrededor de 1996.
 
 En el medio hubo muchísimas vueltas: llanto, risas, llanto, llanto, llanto... De verdad era frágil y sin agallas en esa época. Y mi inglés tampoco había mejorado tanto.
 
-Una noche tarde, con el envión del alcohol, entré a un lugar que me daba curiosidad: Red Blazer, Too, en la calle 46 entre la Octava y la Novena. Había oído que era una sala que programaba jazz antiguo: bandas de swing y de Dixieland. En la barra había gente con pinta de habitués.
+Una noche tarde, con el envión del alcohol, entré a un lugar que me daba curiosidad: [Red Blazer, Too](/es/essay/thanks-for-the-memories-swing-46-red-blazer-too/), en la calle 46 entre la Octava y la Novena. Había oído que era una sala que programaba jazz antiguo: bandas de swing y de Dixieland. En la barra había gente con pinta de habitués.
 
 A la gente que ama el swing y el Dixieland en general ya le pasan los sesenta. Así que cuando entró sola una chica asiática y joven, claro que todos se sorprendieron un poco. Pero en una situación así los estadounidenses son amables, ¿no? A todos les dio curiosidad y me dieron la bienvenida.
 

@@ -19,7 +19,7 @@ My mind was standing at the news that 32 Cubans had died. I knew that the feelin
 
 VVenezuela is a brother of Cuba, so I could imagine that Cubans worked as military guards in Venezuela.
 
-I spent about 5 years in Cuba. I don't believe what people or the news say, so I wanted to experience and feel by myself.
+I spent [about 5 years in Cuba](/en/essay/a-door-for-cuba-in-2013/). I don't believe what people or the news say, so I wanted to experience and feel by myself.
 
 The people and life in Cuba that I encountered were not what I had expected, and there were significant differences from what I had heard. I struggled with my common sense. But some people were very warm and loved me unconditionally. Some of them gave me unconditional love. They couldn't judge me, maybe because we were so different, and it was hard to find common ground.
 

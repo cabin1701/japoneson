@@ -25,7 +25,7 @@ Taira no Kiyomori se convirtió en *Dazai Daini* (alto funcionario del gobierno 
 
 1166\. Taira no Yorimori se convirtió en *Dazai Daini*. (← Yorimori era hermanastro menor de Kiyomori. Sobrevivió a Dan-no-Ura y más tarde se hizo monje.)
 
-El clan Taira huyó de la capital y llegó a Dazaifu en 1183. Y la batalla de Dan-no-Ura, en Shimonoseki, fue el 24 de marzo de 1185 (según el calendario lunar).
+El clan Taira huyó de la capital y llegó a Dazaifu en 1183. Y la [batalla de Dan-no-Ura](/es/essay/following-the-heike-trail-9/), en Shimonoseki, fue el 24 de marzo de 1185 (según el calendario lunar).
 
 <figure><img src="https://media.cabin1701.com/japoneson/essay/2023/02/the-dazaifu-exile-fukuoka-3-02-large.jpg" alt="Cupie Danny en primer plano frente a un antiguo monumento de piedra, con una mujer de abrigo negro inclinada tocando la piedra al fondo" loading="lazy"/><figcaption>Me pregunto qué estará haciendo la persona de atrás. ¿Psicometría?</figcaption></figure>
 
@@ -49,6 +49,6 @@ Una joven de unos veinte años que trabajaba en recepción sintió curiosidad po
 
 Por cierto, al buscar en Google Maps qué distancia hay desde Dazaifu hasta el puerto de Hakozaki, sale algo menos de 19 kilómetros. Unas 4 horas a pie. Aunque eso es por las carreteras actuales.
 
-Yo pensaba que habían subido a un barco en el puerto de Hakozaki, pero al parecer fueron por tierra hasta "Ashiya", en el distrito de Onga. Harada Tanenao los escoltó desde Dazaifu hasta Ashiya.
+Yo pensaba que habían subido a un barco en el puerto de Hakozaki, pero al parecer fueron por tierra [hasta "Ashiya"](/es/essay/the-dazaifu-exile-fukuoka-5/), en el distrito de Onga. Harada Tanenao los escoltó desde Dazaifu hasta Ashiya.
 
 De Hakozaki a Ashiya hay unos 44 kilómetros. Así que tal vez caminaron unos 65 kilómetros en total.

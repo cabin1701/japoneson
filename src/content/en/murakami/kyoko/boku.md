@@ -12,7 +12,7 @@ wp_parent: 17150
 
 
 
-I used to think the story of "KYOKO" was like my own story. Thinking that, tears would come at all sorts of scenes in the work.
+I used to think the story of "KYOKO" was [like my own story](/en/murakami/kyoko/me/). Thinking that, tears would come at all sorts of scenes in the work.
 
 But one morning, just as I woke, on a sudden impulse, I tried fitting Ryu into "KYOKO." And then — it's a strange feeling — it was as though a puzzle piece clicked perfectly into place. That's how it felt.
 

@@ -7,11 +7,11 @@ category: ["Angels Swing", "History"]
 tags: ["Korean War", "War History"]   
 ---
 
-I had been... far from the Angels Swing project that was about music and the wars.
+I had been... far from the [Angels Swing project](/en/swing/) that was about music and the wars.
 
-Things related to wars are complicated. My feelings had been complicated, and things were not going well. I couldn't face them. So, I almost closed Angels Swing. I had been in Cuba for some years. I needed to be there to know another side of the world and also escaped.  
+Things related to wars are complicated. My feelings had been complicated, and things were not going well. I couldn't face them. So, I almost closed Angels Swing. I had been [in Cuba for some years](/en/essay/a-door-for-cuba-in-2013/). I needed to be there to know another side of the world and also escaped.  
   
-David (Valley), I am sorry I couldn't keep in touch.
+[David (Valley)](/en/mystery/macarthur/david-valley/), I am sorry I couldn't keep in touch.
 
 Today, I found [the poem on the General MacArthur Honor Guard Association's website](http://generalmacarthurshonorguard.com/wordpress/).
 
@@ -58,7 +58,7 @@ So please – remember us.
 
 It was like a message from David that the project title is correct.
 
-**FOR THE BOYS | We Remember You.**
+**[FOR THE BOYS](/en/swing/for-the-boys/) | We Remember You.**
 
 I'm back.
 

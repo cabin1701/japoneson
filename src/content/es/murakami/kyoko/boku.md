@@ -12,7 +12,7 @@ wp_parent: 17150
 
 
 
-Yo solía pensar que la historia de "KYOKO" era como mi propia historia. Al pensarlo, me brotaban las lágrimas en toda clase de escenas de la obra.
+Yo solía pensar que la historia de "KYOKO" era [como mi propia historia](/es/murakami/kyoko/me/). Al pensarlo, me brotaban las lágrimas en toda clase de escenas de la obra.
 
 Pero una mañana, justo al despertar, de pronto, por un impulso, probé a encajar a Ryu en "KYOKO." Y entonces —es una sensación extraña— fue como si una pieza de un rompecabezas encajara perfectamente en su lugar. Así se sintió.
 

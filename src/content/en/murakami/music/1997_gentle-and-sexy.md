@@ -32,7 +32,7 @@ The BEST of LOS VAN VAN
 
 ## From Liner notes
 
-When compiling this best-of album, selecting from more than a dozen EGREM releases, I felt such overwhelming nostalgia that I almost cried. It's already been six years since my first trip to Cuba, and Los Van Van has always been the top band, still running at the front today.
+When compiling this best-of album, selecting from more than a dozen EGREM releases, I felt such overwhelming nostalgia that I almost cried. It's already been six years since my first trip to Cuba, and [Los Van Van](/en/murakami/music/1994-los-van-van-1974/) has always been the top band, still running at the front today.
 
 After deciding on Van Van's "Llegué, Llegué" as the theme song for the film *Topaz*, my friendship with the leader Juan Formell began. Van Van is about to mark thirty years since their formation, but Juan Formell's musical drive has, of course, not waned even now.
 

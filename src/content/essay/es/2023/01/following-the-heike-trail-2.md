@@ -55,7 +55,7 @@ Pedí una oración en el santuario Itsukushima.
   <figcaption>Erika: "¡Tu hermano sí que está rezando!" / Lisa: "Pero está desnudo." / Shoko: "Seguro que no pasa nada. La barba le tapa el frente."</figcaption>
 </figure>
 
-En realidad nadie sabe cómo era Taira no Kiyomori como persona.
+En realidad nadie sabe cómo era [Taira no Kiyomori como persona](/es/essay/following-the-heike-trail-6/).
 Lo único que podemos decir es que hoy seguimos disfrutando de lo que él construyó, incluidas las historias que no sabemos si son ciertas o no.
 
 <figure>
@@ -76,7 +76,7 @@ Lo único que podemos decir es que hoy seguimos disfrutando de lo que él constr
 Para llegar al templo Daisho-in hay que caminar un poco.
 Siguiendo la recomendación de la oficina de información turística del embarcadero del ferri, pasé por el Museo de Historia y Folclore antes de subir a Daisho-in. En el camino hay un templo llamado Daigan-ji, pero mi destino es Daisho-in.
 
-Aquí se conserva la Kannon de Once Caras que antiguamente se veneraba en el santuario Itsukushima. Se dice que el tesoro nacional *Heike Nokyo* (los treinta y tres rollos de sutras dedicados por el clan Heike) fue ofrendado a esta Kannon.
+Aquí se conserva la Kannon de Once Caras que antiguamente se veneraba en el santuario Itsukushima. Se dice que el tesoro nacional *Heike Nokyo* (los treinta y tres rollos de sutras dedicados por el [clan Heike](/es/mystery/heike/)) fue ofrendado a esta Kannon.
 
 Es un templo de la escuela budista Shingon fundado en el año 806 por Kobo Daishi (Kukai).
 

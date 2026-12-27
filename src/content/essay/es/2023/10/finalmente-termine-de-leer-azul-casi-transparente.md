@@ -7,7 +7,7 @@ category: ["Murakami Mambo"]
 tags: ["Japon", "Cuba", "Ryu Murakami"]
 ---
 
-Hace unos días tuve noticias de Luisito, desde Cuba. El ingeniero de sonido que grabó las sesiones de Ryu Murakami en Cuba es amigo de Luisito, y como yo le había dicho que me gustaría hablar con él, de eso trataba su mensaje.
+Hace unos días tuve noticias de [Luisito](/es/essay/a-luisito-sobre-la-entrevista-de-ramon-alom-suarez/), desde Cuba. [El ingeniero de sonido](/es/essay/primeros-ingenieros-del-trabajo-de-murakami-ramon-alom-suarez/) que grabó las sesiones de Ryu Murakami en Cuba es amigo de Luisito, y como yo le había dicho que me gustaría hablar con él, de eso trataba su mensaje.
 
 Sentí que tenía que leer bien "Azul casi transparente", una vez más. Creo que lo leí una vez cuando tenía veintitantos años y todavía vivía en Nueva York.
 
@@ -25,7 +25,7 @@ Ahora que han pasado treinta años, creo que pude sentir algunas cosas que enton
 Fue doloroso, y me dolía el pecho.
 Hay tantas descripciones de drogas, sexo, vómitos y violencia que apenas podía avanzar.
 
-Durante estos últimos meses he estado buscando y leyendo sobre "Ryu Murakami" y "Cuba". En especial, los ensayos de la época en que él se implicó con Cuba, hizo la película "KYOKO" y escribió la novela "KYOKO" ("Todos los hombres son prescindibles") — creo que ahí había una clave para entender, al menos un poco, lo que ocurrió dentro de Ryu a través de su vínculo con Cuba.
+Durante estos últimos meses he estado buscando y leyendo sobre "Ryu Murakami" y "Cuba". En especial, los ensayos de la época en que él se implicó con Cuba, hizo [la película "KYOKO"](/es/murakami/kyoko/) y escribió la novela "KYOKO" ("Todos los hombres son prescindibles") — creo que ahí había una clave para entender, al menos un poco, lo que ocurrió dentro de Ryu a través de su vínculo con Cuba.
 
 En el obi (la faja de papel) de la primera edición de "KYOKO" estaba escrito "una historia de esperanza y renacimiento". Sentí que podía entender "esperanza", pero el significado de "renacimiento" se me escapaba. Pero en un ensayo de la época en que escribió "KYOKO":
 
@@ -33,7 +33,7 @@ En el obi (la faja de papel) de la primera edición de "KYOKO" estaba escrito "u
 (Ryu Murakami. Todos los hombres son prescindibles. VOL.1 a VOL.13: serializado de agosto de 1984 a septiembre de 2013, edición completa del 30 aniversario (p.799). MurakamiRyuDenshibonSeisakusho. Versión Kindle.)
 
 Viviendo en Cuba, pude "reconstruirme".
-No me daba cuenta mientras añoraba a los Estados Unidos y los seguía, pero a medida que me fui involucrando — a través de la música — con la historia de la Guerra del Pacífico y con los veteranos estadounidenses, comprendí que "la japonesa que hay en mí" estaba profundamente herida.
+No me daba cuenta mientras añoraba a los Estados Unidos y los seguía, pero a medida que me fui involucrando — a través de la música — con la historia de la Guerra del Pacífico y con los veteranos estadounidenses, comprendí que ["la japonesa que hay en mí" estaba profundamente](/es/murakami/kyoko/me/) herida.
 
 Japón perdió la guerra.
 A Japón le "regalaron" educación, saneamiento y una economía los Estados Unidos, pero perdió su amor propio y su orgullo.

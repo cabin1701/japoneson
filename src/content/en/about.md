@@ -234,7 +234,7 @@ In front of the Wellington Hotel (1989)
 
 We skip ahead to around 1996. There were years of tears and near-misses in between — a lot of crying, some laughing, mostly crying — but we'll come back to those.
 
-One late night, on a whim fueled by a little too much to drink, I pushed open the door of a place I'd been curious about: Red Blazer Too, on 46th Street between 8th and 9th Avenue. I'd heard it was a swing and Dixieland jazz bar. The regulars were mostly over sixty. A young Asian woman walking in alone was enough to make everyone look up — but Americans are kind in those moments. They welcomed me.
+One late night, on a whim fueled by a little too much to drink, I pushed open the door of a place I'd been curious about: [Red Blazer Too](/en/essay/thanks-for-the-memories-swing-46-red-blazer-too/), on 46th Street between 8th and 9th Avenue. I'd heard it was a swing and Dixieland jazz bar. The regulars were mostly over sixty. A young Asian woman walking in alone was enough to make everyone look up — but Americans are kind in those moments. They welcomed me.
 
 There was a pianist. I was a little bit drunk and feeling good. I walked up to him.
 

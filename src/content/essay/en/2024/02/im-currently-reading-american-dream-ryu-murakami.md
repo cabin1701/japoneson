@@ -22,21 +22,21 @@ It galls me to have been born a person of a defeated nation. Because of a war th
 
 Maybe Ryu Murakami's core theme, his center, never changes. Everybody's core theme is different.
 
-As far back as I can remember, I've been chasing music and war since I was 14. My views shift with each experience and each stage, but even 40 years on, that's still my theme.
+As far back as I can remember, I've been [chasing music and war since I was 14](/en/murakami/kyoko/me/). My views shift with each experience and each stage, but even 40 years on, that's still my theme.
 
 Ryu Murakami, just past 30. So delicate, so straight. I'm amazed he didn't die. Akutagawa, Mishima — they killed themselves, didn't they.
 
-One of the reasons he didn't die may be Cuba and music. That's where he came back to life. It wasn't just that he got hooked on Cuban salsa — it meant something really important.
+One of the reasons he didn't die may be Cuba and music. That's where he came back to life. It wasn't just that he got hooked on [Cuban salsa](/en/murakami/music/) — it meant something really important.
 
 How am I supposed to write that?
 
-Maybe — somewhere around Cuba and "KYOKO" (1995–1996), the pain of the wound inside him got worked through, and his style and his themes changed completely.
+Maybe — somewhere around [Cuba and "KYOKO"](/en/murakami/kyoko/) (1995–1996), the pain of the wound inside him got worked through, and his style and his themes changed completely.
 
 For his longtime readers and consumers, that might make them go, "Huh?"
 
 For example, in the 1980s, when Motoharu Sano went to New York and his sound changed completely, many fans left. I stopped listening too. Users and consumers say irresponsible things about the product (the person).
 
-Now, for some reason, I've turned into a kind of "Ryu Murakami researcher."
+Now, for some reason, I've turned into a kind of "[Ryu Murakami researcher](/en/cuba/how-it-began/)."
 
 Maybe he's the writer who wrote about Japanese society, the Japanese heart, after the defeat. The conflicts of that time, the warping the defeat left behind — the things so many Japanese look away from — he managed to pour into literature and leave them written down.
 

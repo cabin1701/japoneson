@@ -12,7 +12,7 @@ NG La Banda Live In Japan
 
 ---
 
-1-  Los Sitios Enteros  - José Luis Cortés -  
+1-  Los Sitios Enteros  - [José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/) -  
 2-  Que Venga La Fiera, Camará  -José Luis Cortes-  
 3-  Cha-cha-cha Cortés  - José Luis Cortés -  
 4-  Merengue Españo  - José Luis Cortés-  
@@ -34,7 +34,7 @@ In a sense, "Sasebo" and "Cuba" were the most distant pair of proper nouns insid
 
 Sasebo is a base town, and I grew up seeing as everyday scenery the sight of adults bowing and scraping before the American military.
 
-Cuba — though the capital, Havana, is only a hundred kilometers from Miami and Key West — still holds, to this day, its ethnic pride and its independence against the great power of America. For me Sasebo was a symbol of the past; and because of the next film I was making, Cuba was even a symbol of the future.
+Cuba — though the capital, Havana, is only a hundred kilometers from Miami and Key West — still holds, to this day, its ethnic pride and its independence against the great power of America. For me Sasebo was a symbol of the past; and because of the [next film I was making](/en/murakami/kyoko/), Cuba was even a symbol of the future.
 
 But at Huis Ten Bosch I ate *champon* (a Nagasaki noodle dish), *sara-udon* (crispy noodles with sauce), *ishidai* (striped beakfish), abalone, and lobster; then walked over to Utrecht Plaza, listened to NG La Banda's rehearsal, took a swim in the pool afterward, changed into a suit, returned to the venue, and drank, ate, and danced — a cabaret life I enjoyed to the full.
 

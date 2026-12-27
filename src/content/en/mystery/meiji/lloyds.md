@@ -36,7 +36,7 @@ He was an ex-SAS survival instructor and an investigator for Lloyd's— [***Mast
 
 <div class="video-embed"><iframe src="https://www.youtube.com/embed/wzfw_aamXSo" title="Master Keaton - Pioneer Entertainment Trailer (1998-2000)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 
-Years later, while walking around Mojiko, I came across a building that had "Lloyd's" written on it.  
+Years later, while walking around [Mojiko](/en/swing/remember/moji/), I came across a building that had "Lloyd's" written on it.  
 ***Whoaaa!!! That's Keaton-san's company! ! !***
 
 Years later, a dozen or so years had passed. Only now do I finally understand why Lloyd's was in the Kanmon Straits.
@@ -49,7 +49,7 @@ Years later, a dozen or so years had passed. Only now do I finally understand wh
 
 ### 1. What Did Jardine Matheson Trade in Japan?
 
-**Seina:** What commodities did Jardine, Matheson & Co. handle from the Meiji era through the Showa era?
+**Seina:** What commodities did Jardine, Matheson & Co. handle from the [Meiji era](/en/mystery/meiji/) through the Showa era?
 
 **G-Vega:** From the Meiji era through the pre-WWII Showa period, the major commodities handled in Japan by Jardine, Matheson & Co. (operating out of the "Ei-Ichiban-kan" in Yokohama, as well as branches in Kobe, Nagasaki, Moji, and Shimonoseki) shifted significantly in tandem with Japan's modernization and changing industrial structure.
 
@@ -81,7 +81,7 @@ As Japan's Industrial Revolution progressed, the main business shifted from cons
 
 #### 3. Late Taisho to Pre-WWII Showa: Agency Business, Insurance, and Shipping
 
-With the rise of Japan's domestic trading companies (Mitsui & Co., Mitsubishi Shoji, Suzuki Shoten, and others) and their growing direct trade, Jardine Matheson appears to have shifted its focus from simple in-house importing and exporting to acting as general sole agent for leading Western manufacturers, and to shipping and insurance operations.
+With the rise of Japan's domestic trading companies (Mitsui & Co., Mitsubishi Shoji, Suzuki Shoten, and others) and their growing direct trade, [Jardine Matheson](/en/mystery/meiji/hankou/) appears to have shifted its focus from simple in-house importing and exporting to acting as general sole agent for leading Western manufacturers, and to shipping and insurance operations.
 
 #### Shipping, Agency Operations, and Insurance
 

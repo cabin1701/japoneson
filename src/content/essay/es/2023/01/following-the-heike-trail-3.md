@@ -46,13 +46,13 @@ Mientras estaba poniendo el *goshuin*, sopló el viento y el papel salió voland
 
 Resultó que sí había alguien: un señor mayor lo recogió por mí.
 
-Cuando le pregunté si era del templo, me dijo que no, que era guía y estaba tomando el tiempo del recorrido porque iba a caminar con alumnos de primaria de la zona contándoles la guerra Genpei.
+Cuando le pregunté si era del templo, me dijo que no, que era guía y estaba tomando el tiempo del recorrido porque iba a caminar con alumnos de primaria de la zona contándoles la [guerra Genpei](/es/mystery/heike/).
 
 Me contó muchísimas cosas: no solo sobre Rokuman-ji y la batalla de Yashima, sino cómo hacían para que los del clan Heike se pasaran al bando Genji, sobre la inspección de cabezas (*kubijikken*) o incluso cómo se conservaban las cabezas en sal. También me dio folletos turísticos, mapas y material sobre la batalla de Yashima.
 
 Además, me contó que el anterior monje principal había vivido en Paraguay y, tras regresar a Japón, se ordenó monje. La conversación derivó hacia la inmigración japonesa a Brasil, y me explicó que muchos segundos y terceros hijos de familias agricultoras de la prefectura de Kagawa emigraron a Sudamérica.
 
-Me dijo que su hermano mayor había recortado y guardado una serie de artículos que el periódico *Shikoku Shimbun* publicó durante un año sobre la guerra Genpei, y que me enviaría los artículos sobre la batalla de Dan-no-ura. Al parecer hay una interpretación o teoría muy interesante. Le entregué la tarjeta que hice antes de salir y le pedí que me los enviara ahí.
+Me dijo que su hermano mayor había recortado y guardado una serie de artículos que el periódico *Shikoku Shimbun* publicó durante un año sobre la guerra Genpei, y que me enviaría los artículos sobre la [batalla de Dan-no-ura](/es/essay/following-the-heike-trail-9/). Al parecer hay una interpretación o teoría muy interesante. Le entregué la tarjeta que hice antes de salir y le pedí que me los enviara ahí.
 
 Después, me guió por el mismo recorrido que pensaba hacer con los niños de primaria.
 

@@ -12,9 +12,9 @@ Spring has come to Yamaguchi Prefecture, where I live.
 
 I'm sorry for not being able to move forward. I kept thinking about the meaning of doing this.
 
-José Luis Cortés and Ryu Murakami may be one page in Cuban music from the very difficult times when the Soviet Union collapsed. If we don't do this, who will?
+[José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/) and Ryu Murakami may be one page in [Cuban music](/en/murakami/music/) from the very difficult times when the Soviet Union collapsed. If we don't do this, who will?
 
-When I found that you were close to Ramón Alom Suarez, the recording engineer for early Murakami and José Luis productions, how small the world is. Or perhaps someone invisible is guiding me?
+When I found that you were close to [Ramón Alom Suarez](/en/essay/engineer-of-murakamis-early-productions-ramon-alom-suarez/), the recording engineer for early Murakami and José Luis productions, how small the world is. Or perhaps someone invisible is guiding me?
 
 When I recorded with you guys in Cuba, I realized that for foreigners to record and produce Cuban music, it is important to have someone who understands the country's musical knowledge. So definitely Ramón played an important role, I guess. There are many things I want to ask Ramon.
 

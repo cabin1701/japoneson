@@ -21,7 +21,7 @@ NG La Banda
 6. QUE VENGA LA FIERA, CAMARÁ  
 7. RAP DE LA MUERTA  
 8. NO SE PUEDE TAPAR EL SOL  
-Autor y Arreglista: José Luis Cortés
+Autor y Arreglista: [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/)
 
 ---
 
@@ -57,7 +57,7 @@ La palabra *son* significa "canto"; quizá su origen esté en la *trova* de los 
 
 Otras corrientes comunes son la *guaracha*, de tempo más rápido que el *son*; el *mambo*; el *cha-cha-chá*; el lento *bolero*; el canto de los campesinos, la *guajira*; la *conga*, que se cree fue la forma original de la samba; y el *danzón*, que tal vez sea la forma original del tango. Y luego están los compuestos como *son-cha* y *bolero-cha*; y cuando se llega a *Obatalá*, *Arará* y *Bembé* usados en los rituales religiosos africanos, ya no tengo idea de qué es qué.
 
-Y cuando se llega a bandas contemporáneas con grandes formaciones (NG es una de ellas), crean ritmos nuevos propios — el ejemplo representativo es el *songo*, creado por el percusionista genial Changuito de Los Van Van — y la confusión solo se profundiza.
+Y cuando se llega a bandas contemporáneas con grandes formaciones (NG es una de ellas), crean ritmos nuevos propios — el ejemplo representativo es el *songo*, creado por el percusionista genial Changuito de [Los Van Van](/es/murakami/music/1994-los-van-van-1974/) — y la confusión solo se profundiza.
 
 De la *rumba* al *son*, un rasgo común a la música cubana es lo que se llama *montuno*. Existe incluso una categoría llamada *son montuno*. En japonés sería "kakeai" (vaivén); en inglés, "call and response."
 
@@ -170,7 +170,7 @@ Guillermo Amores (Guiro)
 
 Producción: Josê Luis Cortés  
 Grabación y Mezcla: Tony Lopez Alonso (1, 2, 3, 8)  
-Ramon Alom (4, 5, 6, 7)  
+[Ramon Alom](/es/essay/primeros-ingenieros-del-trabajo-de-murakami-ramon-alom-suarez/) (4, 5, 6, 7)  
 Grabado: Estudio de grabaciones EGREM  
 Ciudad de la Habana, Cuba 1990/91  
 Pintura de la Carátula: Jennifer Markes ('When Morning Breaks Dawn')  

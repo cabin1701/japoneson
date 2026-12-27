@@ -32,7 +32,7 @@ Estrellas de Cuba
 
 Desde los años 50 hasta principios de los 60, la *canzone* dominó el mundo. Resulta interesante que esto coincida justo con el apogeo del cine italiano.
 
-Hubo varias canciones maravillosamente bellas. Justo en aquella época yo estaba en los últimos grados de la primaria y en la secundaria, y las canciones de Gigliola Cinquetti, Bobby Solo y Wilma Goich que sonaban en la radio, las escuchaba con placer. Entre Presley y los Beatles y los Stones, aquellas canciones me entretenían, como árboles raros y bellos que florecen apenas un instante. Este es un álbum en el que hice que José Luis Cortés arreglara ese tipo de canciones al estilo cubano, y se las hice cantar a varios cantantes.
+Hubo varias canciones maravillosamente bellas. Justo en aquella época yo estaba en los últimos grados de la primaria y en la secundaria, y las canciones de Gigliola Cinquetti, Bobby Solo y Wilma Goich que sonaban en la radio, las escuchaba con placer. Entre Presley y los Beatles y los Stones, aquellas canciones me entretenían, como árboles raros y bellos que florecen apenas un instante. Este es un álbum en el que hice que [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/) arreglara ese tipo de canciones al estilo cubano, y se las hice cantar a varios cantantes.
 
 Creo que se disfruta al máximo en un día de descanso fresco, escuchándolo junto con buena pasta, ensalada y un café espresso.
 
@@ -68,7 +68,7 @@ Guillermo Amores (Guiro)
 
 Produced By: Ryu Murakami  
 Sound produced By: José Luis Cortés  
-Recorded & Mixed By: Ramón Alom, Rolando Santos,  Sinji Nishikubo (Music Inn)  
+Recorded & Mixed By: [Ramón Alom](/es/essay/primeros-ingenieros-del-trabajo-de-murakami-ramon-alom-suarez/), Rolando Santos,  Sinji Nishikubo (Music Inn)  
 Mastering Engineer: Tomie Kato (Sony Records)  
 Art Direction & Design: Tomoaki Sakai (Blancchic)  
 Illastration: Tadasu Arita  

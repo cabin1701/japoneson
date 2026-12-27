@@ -7,11 +7,11 @@ category: ["Angels Swing", "Historia"]
 tags: ["Guerra de Corea", "Historia de guerra"]  
 ---
 
-Había estado... lejos del proyecto Angels Swing, que trataba sobre música y las guerras.
+Había estado... lejos del [proyecto Angels Swing](/es/swing/), que trataba sobre música y las guerras.
 
-Las cosas relacionadas con las guerras son complicadas. Mis sentimientos habían sido complicados, y las cosas no iban bien. No podía enfrentarlas. Así que estuve a punto de cerrar Angels Swing. Había estado en Cuba durante varios años. Necesitaba estar allí para conocer otro lado del mundo, y también para escapar.  
+Las cosas relacionadas con las guerras son complicadas. Mis sentimientos habían sido complicados, y las cosas no iban bien. No podía enfrentarlas. Así que estuve a punto de cerrar Angels Swing. Había estado [en Cuba durante varios años](/es/essay/a-door-for-cuba-in-2013/). Necesitaba estar allí para conocer otro lado del mundo, y también para escapar.  
   
-David (Valley), lamento no haber podido mantener el contacto.
+[David (Valley)](/es/mystery/macarthur/david-valley/), lamento no haber podido mantener el contacto.
 
 Hoy encontré [el poema en el sitio web de la General MacArthur Honor Guard Association](http://generalmacarthurshonorguard.com/wordpress/).
 
@@ -58,7 +58,7 @@ Así que, por favor, recuérdennos.
 
 Fue como un mensaje de David de que el título del proyecto es el correcto.
 
-**FOR THE BOYS | We Remember You.**
+**[FOR THE BOYS](/es/swing/for-the-boys/) | We Remember You.**
 
 He vuelto.
 

@@ -12,7 +12,7 @@ NG La Banda Live In Japan
 
 ---
 
-1-  Los Sitios Enteros  - José Luis Cortés -  
+1-  Los Sitios Enteros  - [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/) -  
 2-  Que Venga La Fiera, Camará  -José Luis Cortes-  
 3-  Cha-cha-cha Cortés  - José Luis Cortés -  
 4-  Merengue Españo  - José Luis Cortés-  
@@ -34,7 +34,7 @@ En cierto sentido, "Sasebo" y "Cuba" eran el par de nombres propios más distant
 
 Sasebo es una ciudad de base militar, y crecí viendo como escenografía cotidiana cómo los adultos hacían reverencias serviles ante el ejército estadounidense.
 
-Cuba — aunque la capital, La Habana, esté apenas a cien kilómetros de Miami y Key West — sigue conservando hoy su orgullo étnico y su independencia frente a la gran potencia estadounidense. Para mí, Sasebo era un símbolo del pasado; y, por el siguiente filme que estaba haciendo, Cuba era incluso un símbolo del futuro.
+Cuba — aunque la capital, La Habana, esté apenas a cien kilómetros de Miami y Key West — sigue conservando hoy su orgullo étnico y su independencia frente a la gran potencia estadounidense. Para mí, Sasebo era un símbolo del pasado; y, por el [siguiente filme que estaba haciendo](/es/murakami/kyoko/), Cuba era incluso un símbolo del futuro.
 
 Pero en Huis Ten Bosch comí *champon* (un plato de fideos de Nagasaki), *sara-udon* (fideos crujientes con salsa), *ishidai* (pez beso de bandas), abulón y langosta; luego caminé hasta Utrecht Plaza, escuché el ensayo de NG La Banda, después di un baño en la piscina, me cambié al traje, volví al lugar, y bebí, comí y bailé: una vida de cabaret que disfruté a fondo.
 

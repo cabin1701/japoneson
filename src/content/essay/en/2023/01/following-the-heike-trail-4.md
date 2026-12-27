@@ -7,7 +7,7 @@ category: ["Mystery Entertainment", "The Heike Story"]
 tags: ["Following the Heike Trail", "The Heike Story"]
 ---
 
-The guide I met at Rokuman-ji Temple walked with me all the way to Yakuri Station (Kotoden), and from there I headed to Yashima Station.
+The guide I met at [Rokuman-ji](/en/essay/following-the-heike-trail-3/) Temple walked with me all the way to Yakuri Station (Kotoden), and from there I headed to Yashima Station.
 
 From Yashima Station, there was one bus per hour going up to the scenic overlook where Yashima-ji Temple is located.
 
@@ -54,7 +54,7 @@ And then, while I was down on the ground taking photos of the Kewpie doll, a str
   <img src="https://media.cabin1701.com/japoneson/essay/2023/01/following-the-heike-trail-4-08-large.jpg" alt="Elevated view from Yashima overlooking the cityscape of Takamatsu, coastal bay, and surrounding hills" loading="lazy" />
 </figure>
 
-After this, I took the Jumbo Ferry from Takamatsu heading toward Kobe.
+After this, I took the Jumbo Ferry from Takamatsu heading [toward Kobe](/en/essay/following-the-heike-trail-5/).
 
 I realized the ferry was passing near the old battlefield of Yashima, so I rushed out onto the deck.
 

@@ -37,7 +37,7 @@ Era un exinstructor de supervivencia del SAS e investigador de Lloyd's: [***Mast
 
 <div class="video-embed"><iframe src="https://www.youtube.com/embed/wzfw_aamXSo" title="Master Keaton - Pioneer Entertainment Trailer (1998-2000)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 
-Años después, paseando por Mojiko, encontré un edificio que decía "Lloyd's".  
+Años después, paseando por [Mojiko](/es/swing/remember/moji/), encontré un edificio que decía "Lloyd's".  
 ***¡¡¡Uooooooohhhh!!! ¡¡¡Es la empresa de Keaton-san!!!***
 
 Y luego pasaron más de diez años. Hasta ahora es que entiendo por qué había una sede de Lloyd's en Kanmon.
@@ -50,7 +50,7 @@ Y luego pasaron más de diez años. Hasta ahora es que entiendo por qué había 
 
 ### 1. ¿Qué mercancías comerciaba Jardine Matheson en Japón?
 
-**Seina:** ¿Qué mercancías manejaba Jardine Matheson desde la era Meiji hasta la era Showa?
+**Seina:** ¿Qué mercancías manejaba [Jardine Matheson](/es/mystery/meiji/hankou/) desde la [era Meiji](/es/mystery/meiji/) hasta la era Showa?
 
 **G-Vega:** Desde la era Meiji hasta el período Showa anterior a la guerra, los principales productos que Jardine, Matheson & Co. (con sede en Yokohama, la "Ei-Ichiban-kan", y sucursales en Kobe, Nagasaki, Moji, Shimonoseki y otros lugares) manejó en Japón cambiaron mucho al ritmo de la modernización del país y de los cambios en su estructura industrial.
 

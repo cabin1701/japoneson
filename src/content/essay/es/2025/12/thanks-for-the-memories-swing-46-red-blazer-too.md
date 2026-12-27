@@ -39,6 +39,6 @@ Allí conocí a George Gee. Éramos los jóvenes entre ellos. Éramos como sus h
 
 Las personas y músicos que se reunían en "RED BLAZER, TOO" han fallecido. Pero los recuerdos y el espíritu de RED BLAZER, TOO siguen vivos en nosotros.
 
-Si no hubiera tenido esos momentos en "RED BLAZER, TOO", no habría podido realizar mis proyectos relacionados con la música de la Segunda Guerra Mundial, ni habría podido conocer a personas y músicos como Leonard Gaskin, Grady Tate, Monica Lewis, Bob Cranshaw, Donald Versaw y David Valley.
+Si no hubiera tenido esos momentos en "RED BLAZER, TOO", no habría podido realizar [mis proyectos relacionados con la música de la Segunda Guerra Mundial](/es/swing/), ni habría podido conocer a personas y músicos como [Leonard Gaskin](/es/swing/leonard-gaskin/), Grady Tate, [Monica Lewis](/es/swing/for-the-boys/), Bob Cranshaw, [Donald Versaw](/es/mystery/macarthur/donald-versaw/) y [David Valley](/es/mystery/macarthur/david-valley/).
 
 Gracias al Sr. John Akhtar y a mi querido amigo George Gee por mantener cálido ese lugar durante los últimos 30 años. El lugar, su historia y la energía de la gente que se reunió allí pasarán a la siguiente generación.

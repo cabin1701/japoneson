@@ -15,10 +15,12 @@ wp_parent: 576
 ---
 
 
+In 1999, I sent my CD "[I Have a Dream… Seina](/en/swing/dream/)" as a Christmas gift to nursing homes across the United States. These are the thank-you letters and emails I received from the residents and staff.
+
 Taking this opportunity I must apologize for throwing the recipients of the gift CD into confusion which may be caused by my simple mistake in providing the wrong sender’s address mentioned in my letter to Nursing Homes. I left America right after the project without realizing this oversight. For this reason, perhaps some letters didn’t reach me. Also, I apologize for not answering the people who wrote me.  
 These letters are my precious treasure and they encourage me to further action. I thank you all from the bottom of my heart.
 
-Seina
+<p style="text-align: right;"><a href="/en/swing/">Angels Swing</a> - Seina</p>
 
 <hr class="navy-rule" />
 

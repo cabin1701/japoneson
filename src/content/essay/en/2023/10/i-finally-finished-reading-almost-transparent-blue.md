@@ -7,7 +7,7 @@ category: ["Murakami Mambo"]
 tags: ["Cuba", "Ryu Murakami"]
 ---
 
-A few days ago, I heard from Luisito in Cuba. The sound engineer who recorded Ryu Murakami's sessions in Cuba is a friend of Luisito's, and since I'd said I wanted to hear from him, that was what his message was about.
+A few days ago, I heard from [Luisito](/en/essay/to-luisito-about-interview-of-ramon-alom-suarez/) in Cuba. [The sound engineer](/en/essay/engineer-of-murakamis-early-productions-ramon-alom-suarez/) who recorded Ryu Murakami's sessions in Cuba is a friend of Luisito's, and since I'd said I wanted to hear from him, that was what his message was about.
 
 I felt I had to read "Almost Transparent Blue" properly, one more time. I think I read it once in my twenties, when I was still living in New York.
 
@@ -25,7 +25,7 @@ Now that thirty years have passed, I think I was able to feel a few things I cou
 It was painful, and aching.
 There are so many descriptions of drugs, sex, vomiting, and violence that I could barely move through it.
 
-Over these past few months, I've been searching out and reading about "Ryu Murakami" and "Cuba." In particular, the essays from around the time he became involved with Cuba, made the film "KYOKO," and wrote the novel "KYOKO" ("All Men Are Expendable") — I think they held a key to understanding, at least a little, what happened inside Ryu through his involvement with Cuba.
+Over these past few months, I've been searching out and reading about "Ryu Murakami" and "Cuba." In particular, the essays from around the time he became involved with Cuba, made [the film "KYOKO,"](/en/murakami/kyoko/) and wrote the novel "KYOKO" ("All Men Are Expendable") — I think they held a key to understanding, at least a little, what happened inside Ryu through his involvement with Cuba.
 
 The obi (the paper band) on the first edition of "KYOKO" read "a story of hope and rebirth." I felt I could understand "hope," but the meaning of "rebirth" escaped me. But in an essay from around the time he wrote "KYOKO":
 
@@ -33,7 +33,7 @@ The obi (the paper band) on the first edition of "KYOKO" read "a story of hope a
 (Ryu Murakami. All Men Are Expendable. VOL.1–VOL.13: serialized August 1984 to September 2013, 30th anniversary complete edition (p.799). MurakamiRyuDenshibonSeisakusho. Kindle edition.)
 
 Living in Cuba, I was able to "rebuild" myself.
-I hadn't noticed it while I was longing for America and chasing after it, but as I became involved — through music — with the history of the Pacific War and with American veterans, I realized that "the Japanese person in me" was deeply wounded.
+I hadn't noticed it while I was longing for America and chasing after it, but as I became involved — through music — with the history of the Pacific War and with American veterans, I realized that ["the Japanese person in me" was deeply wounded](/en/murakami/kyoko/me/).
 
 Japan lost the war.
 Japan was "given" education, sanitation, and an economy by the United States, but it lost its self-respect and its pride.

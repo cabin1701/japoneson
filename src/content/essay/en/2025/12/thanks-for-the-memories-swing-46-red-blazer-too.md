@@ -39,6 +39,6 @@ I met George Gee there. We were young among them. We were like their children or
 
 People and musicians who gathered "RED BLAZER, TOO" have passed away. But memories and the gene of RED BLAZERS, TOO, are still alive in us.
 
-If I couldn't have times in "RED BLAZER, TOO", I couldn't have done my projects related the WWII music, and I couldn't have met people and musicians such as Leonard Gaskin, Grady Tate, Monica Lewis, Bob Cranshaw, Donald Versaw, and David Valley.
+If I couldn't have times in "RED BLAZER, TOO", I couldn't have done [my projects related the WWII music](/en/swing/), and I couldn't have met people and musicians such as [Leonard Gaskin](/en/swing/leonard-gaskin/), Grady Tate, [Monica Lewis](/en/swing/for-the-boys/), Bob Cranshaw, [Donald Versaw](/en/mystery/macarthur/donald-versaw/), and [David Valley](/en/mystery/macarthur/david-valley/).
 
 Thank you to Mr. John Akhtar and my dear friend George Gee for keeping the place warm for the last 30 years. The place, its history, and the people’s energy who gathered there will be passed on to the next generation.

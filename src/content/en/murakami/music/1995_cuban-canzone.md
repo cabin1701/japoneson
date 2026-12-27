@@ -32,7 +32,7 @@ Estrellas de Cuba
 
 From the 1950s into the early 1960s, *canzone* ruled the world. It's interesting that this overlaps exactly with the peak of Italian cinema.
 
-There were several wonderfully beautiful songs. At just that time, I was in the upper grades of elementary school and in junior high, and the songs of Gigliola Cinquetti, Bobby Solo, and Wilma Goich that came from the radio — I listened to them with pleasure. Between Presley and the Beatles and the Stones, those songs entertained me, like rare and beautiful trees that bloom for only a very short while. This is an album in which I had José Luis Cortés arrange that kind of song in a Cuban style, and had various singers sing them.
+There were several wonderfully beautiful songs. At just that time, I was in the upper grades of elementary school and in junior high, and the songs of Gigliola Cinquetti, Bobby Solo, and Wilma Goich that came from the radio — I listened to them with pleasure. Between Presley and the Beatles and the Stones, those songs entertained me, like rare and beautiful trees that bloom for only a very short while. This is an album in which I had [José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/) arrange that kind of song in a Cuban style, and had various singers sing them.
 
 I think it's best on a refreshing holiday, listening together with good pasta and salad and espresso.
 
@@ -68,7 +68,7 @@ Guillermo Amores (Guiro)
 
 Produced By: Ryu Murakami  
 Sound produced By: José Luis Cortés  
-Recorded & Mixed By: Ramón Alom, Rolando Santos,  Sinji Nishikubo (Music Inn)  
+Recorded & Mixed By: [Ramón Alom](/en/essay/engineer-of-murakamis-early-productions-ramon-alom-suarez/), Rolando Santos,  Sinji Nishikubo (Music Inn)  
 Mastering Engineer: Tomie Kato (Sony Records)  
 Art Direction & Design: Tomoaki Sakai (Blancchic)  
 Illastration: Tadasu Arita  

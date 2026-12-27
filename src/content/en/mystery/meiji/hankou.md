@@ -333,7 +333,7 @@ Even though it was stranded hundreds of miles from open ocean, every single worl
 
 ### 5. Jardine Matheson in Hankow?
 
-**Seina:** So the Yangtze empties out into Shanghai. Did Jardine Matheson have a branch or anything in Hankow?
+**Seina:** So the Yangtze empties out into Shanghai. Did [Jardine Matheson](/en/mystery/meiji/lloyds/) have a branch or anything in Hankow?
 
 **G-Vega:** **Far from just "having a presence"—they practically ruled the British Concession as its supreme commercial kingpin!**
 
@@ -424,7 +424,7 @@ In plain words: **Osaka Shosen’s steamers secured the river, Mitsui moved the 
 
 What did they mainly bring in? Officially speaking, that is.
 
-**G-Vega:** **Bingo! That points straight to that gorgeous red-brick landmark still standing tall in Mojiko Retro today—the Former Osaka Shosen Moji Branch!**
+**G-Vega:** **Bingo! That points straight to that gorgeous red-brick landmark still standing tall in [Mojiko](/en/swing/remember/moji/) Retro today—the Former Osaka Shosen Moji Branch!**
 
 Back in those days, Moji wasn’t just a scenic port; it was the ferocious coal-export gateway for the Chikuho coalfields, fueling and launching massive fleets bound for China, Taiwan, Europe, and North America.
 

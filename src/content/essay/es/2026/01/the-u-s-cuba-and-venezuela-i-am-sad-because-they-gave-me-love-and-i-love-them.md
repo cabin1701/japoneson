@@ -19,7 +19,7 @@ Mi mente se quedó detenida en la noticia de que habían muerto 32 cubanos. Supe
 
 Venezuela es hermana de Cuba, así que podía imaginar que había cubanos trabajando como guardias militares en Venezuela.
 
-Pasé unos 5 años en Cuba. No creo en lo que dice la gente ni las noticias, así que quise experimentarlo y sentirlo por mí misma.
+Pasé [unos 5 años en Cuba](/es/essay/a-door-for-cuba-in-2013/). No creo en lo que dice la gente ni las noticias, así que quise experimentarlo y sentirlo por mí misma.
 
 La gente y la vida que encontré en Cuba no eran lo que había imaginado, y había diferencias importantes con lo que había escuchado. Luché contra mi propio sentido común. Pero algunas personas fueron muy cálidas y me amaron sin condiciones. Algunas de ellas me dieron un amor incondicional. No podían juzgarme, quizás porque éramos tan diferentes que era difícil encontrar un terreno común.
 

@@ -15,10 +15,12 @@ wp_parent: 576
 ---
 
 
+En 1999 envié mi CD "[I Have a Dream… Seina](/es/swing/dream/)" como regalo de Navidad a asilos de ancianos de todo Estados Unidos. Estas son las cartas y correos de agradecimiento que recibí de los residentes y del personal.
+
 Aprovecho esta oportunidad para disculparme por haber causado confusión entre quienes recibieron el CD de regalo, posiblemente debido a un simple error mío al indicar la dirección incorrecta del remitente en mi carta a los asilos de ancianos. Dejé Estados Unidos justo después del proyecto sin darme cuenta de este descuido. Por esta razón, quizás algunas cartas no me llegaron. También pido disculpas por no haber respondido a quienes me escribieron.  
 Estas cartas son mi tesoro más preciado y me animan a seguir actuando. Les agradezco a todos desde el fondo de mi corazón.
 
-Seina
+<p style="text-align: right;"><a href="/es/swing/">Angels Swing</a> - Seina</p>
 
 <hr class="navy-rule" />
 

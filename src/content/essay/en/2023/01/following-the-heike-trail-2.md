@@ -55,7 +55,7 @@ I had a prayer performed at Itsukushima Shrine.
   <figcaption>Erika: "Your brother's actually praying!" / Lisa: "He's naked, though." / Shoko: "It's probably fine. His beard covers the front."</figcaption>
 </figure>
 
-No one really knows what kind of person Taira no Kiyomori actually was.
+No one really knows what kind of person [Taira no Kiyomori actually was](/en/essay/following-the-heike-trail-6/).
 All we can say is that today, we are still enjoying what he built—including the stories that may or may not be true.
 
 <figure>
@@ -76,7 +76,7 @@ All we can say is that today, we are still enjoying what he built—including th
 Daisho-in Temple is a bit of a walk.
 Following a recommendation from the tourist information desk at the ferry terminal, I stopped by the History and Folklore Museum first, and then headed to Daisho-in. There's a temple called Daigan-ji along the way, but my destination today is Daisho-in.
 
-This temple houses the Eleven-Faced Kannon that used to be enshrined at Itsukushima Shrine. The national treasure *Heike Nokyo* (the thirty-three scrolls of sutras dedicated by the Heike clan) is said to have been offered to this Kannon.
+This temple houses the Eleven-Faced Kannon that used to be enshrined at Itsukushima Shrine. The national treasure *Heike Nokyo* (the thirty-three scrolls of sutras dedicated by [the Heike clan](/en/mystery/heike/)) is said to have been offered to this Kannon.
 
 It's a Shingon Buddhist temple founded in 806 by Kobo Daishi (Kukai).
 

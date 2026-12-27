@@ -26,7 +26,7 @@ Son al Son | Javier Olmo
 
 <div class="murakami-cd-text-contents">
 
-Javier came to the studio when he(Murakami) was searching for a singer to sing "Siboney" in the film KYOKO. He was the son of José "Pepe" Olmo, who had been side vocalist of Orquesta Aragón, and was a member of the National Choir.  
+Javier came to the studio when he(Murakami) was searching for a singer to sing "Siboney" in [the film KYOKO](/en/murakami/kyoko/). He was the son of José "Pepe" Olmo, who had been side vocalist of Orquesta Aragón, and was a member of the National Choir.  
 
 Most Cuban singers have a powerful way of singing. But his voice and singing were simply natural, transparent, flowing like wind or water — a voice that seemed like it might drift away and disappear with the wind or water, with nothing forced about it, a voice you want to hear again and again. This album was published by Shueisha and is not available to the general public — it seems to be an extremely rare Album.  
 

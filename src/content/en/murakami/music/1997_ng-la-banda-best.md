@@ -20,7 +20,7 @@ MURAKAMI’s NG La Banda Best
 6.Picadilo de Soya, Camará  
 7.La Bruja  
 8.Murakami Mambo (Live)  
-All Songs Written by José Luis Cortés
+All Songs Written by [José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/)
 
 ---
 

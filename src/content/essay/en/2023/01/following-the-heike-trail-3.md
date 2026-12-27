@@ -46,13 +46,13 @@ While I was stamping the *goshuin*, a gust of wind blew the paper away.
 
 Turns out someone was there—an older gentleman picked it up for me.
 
-When I asked, "Are you with the temple?", he said he wasn't; he was a local guide timing the route because he was going to walk it with local elementary school students while telling them about the Genpei War.
+When I asked, "Are you with the temple?", he said he wasn't; he was a local guide timing the route because he was going to walk it with local elementary school students while telling them about the [Genpei War](/en/mystery/heike/).
 
 He told me all kinds of stories—not just about Rokuman-ji and the Battle of Yashima, but how the Heike were persuaded to defect to the Genji, about inspecting severed heads (*kubijikken*), even how heads were preserved in salt. He also gave me tourist pamphlets, maps, and materials about the Battle of Yashima.
 
 On top of that, he told me that the previous head priest had lived in Paraguay and became a monk after returning to Japan. Our conversation drifted to Japanese emigration to Brazil, and he mentioned that many second and third sons of farming families in Kagawa Prefecture emigrated to South America.
 
-He said his older brother had kept a scrapbook of a year-long newspaper series by the *Shikoku Shimbun* about the Genpei War, and offered to send me the articles around the Battle of Dan-no-ura. Apparently there's an interesting perspective or theory in them. I handed him a business card I'd made before the trip and asked him to send them there.
+He said his older brother had kept a scrapbook of a year-long newspaper series by the *Shikoku Shimbun* about the Genpei War, and offered to send me the articles around the [Battle of Dan-no-ura](/en/essay/following-the-heike-trail-9/). Apparently there's an interesting perspective or theory in them. I handed him a business card I'd made before the trip and asked him to send them there.
 
 After that, he guided me along the very course he was planning to walk with the elementary school kids.
 

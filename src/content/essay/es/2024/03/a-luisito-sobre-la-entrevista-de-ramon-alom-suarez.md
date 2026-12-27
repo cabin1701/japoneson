@@ -12,9 +12,9 @@ Ha llegado la primavera a la prefectura de Yamaguchi, donde vivo.
 
 Lamento no poder avanzar. Seguí pensando en el significado de hacer esto.
 
-José Luis Cortés y Ryu Murakami pueden ser una página de la música cubana de los tiempos muy difíciles en que se derrumbó la Unión Soviética. Si no hacemos esto, ¿quién lo hará?
+[José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/) y Ryu Murakami pueden ser una página de la [música cubana](/es/murakami/music/) de los tiempos muy difíciles en que se derrumbó la Unión Soviética. Si no hacemos esto, ¿quién lo hará?
 
-Cuando descubrí que eras cercano a Ramón Alom Suarez, el ingeniero de grabación de las primeras producciones de Murakami y José Luis, qué pequeño es el mundo. ¿O tal vez alguien invisible me está guiando?
+Cuando descubrí que eras cercano a [Ramón Alom Suarez](/es/essay/primeros-ingenieros-del-trabajo-de-murakami-ramon-alom-suarez/), el ingeniero de grabación de las primeras producciones de Murakami y José Luis, qué pequeño es el mundo. ¿O tal vez alguien invisible me está guiando?
 
 Cuando grabé con ustedes en Cuba, me di cuenta de que para que los extranjeros graban y producen música cubana, es importante tener a alguien que comprenda el conocimiento musical del país. Definitivamente Ramón jugó un papel importante, supongo. Hay muchas cosas que quiero preguntarle a Ramón.
 

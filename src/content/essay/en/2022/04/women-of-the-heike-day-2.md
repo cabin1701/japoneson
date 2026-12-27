@@ -44,7 +44,7 @@ I was 18 when I came here while studying to be a guide. Back then, I had no idea
   <figcaption>Inside the quiet hermitage of Gio-ji Temple, looking toward the round Yoshino window.</figcaption>
 </figure>
 
-After this, I take a slight detour from the Heike story.
+After this, I take a slight detour from [the Heike story](/en/mystery/heike/).
 
 I walked through Okusaga toward Tenryu-ji Temple. Along the way, I stopped by a temple called Nison-in.
 
@@ -116,4 +116,4 @@ Covering a building in gold leaf... people with money and power really do some a
 
 After this, I met up with a roommate from my New York days who lives in Kyoto, and we checked into the hotel.
 
-On Day 3, I'll head to Choraku-ji Temple in Higashiyama.
+On Day 3, I'll head to [Choraku-ji Temple](/en/essay/women-of-the-heike-day-3/) in Higashiyama.

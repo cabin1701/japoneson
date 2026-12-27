@@ -35,7 +35,7 @@ Ver a los cubanos escuchar con tanta seriedad me hizo sentir muy feliz.
 Cuando le pregunté a Kojima-san por un amigo mío que vive en Los Ángeles, parecía conocerlo.
 Cuando me puse en contacto con ese amigo por Facebook, me dijo que él también conocía muy bien a Kojima-san.
 
-Hace tres años, debido a mi interés por la historia de la Guerra del Pacífico, asistí a la convención de la American Defenders of Bataan & Corregidor Memorial Society celebrada en Norfolk, Virginia, donde tuve el honor de cantar. Ese vínculo comenzó cuando conocí a exprisioneros de guerra estadounidenses a través de un proyecto que llevé a cabo en 1999.
+Hace tres años, debido a mi interés por la historia de la Guerra del Pacífico, [asistí a la convención](/es/essay/a-door-for-cuba-in-2013/) de la American Defenders of Bataan & Corregidor Memorial Society celebrada en Norfolk, Virginia, donde tuve el honor de cantar. Ese vínculo comenzó cuando conocí a exprisioneros de guerra estadounidenses a través de [un proyecto que llevé a cabo en 1999](/es/swing/dream/).
 
 ![Mi credencial con mi nombre.](https://media.cabin1701.com/crystallize/2016/IMG_1927.jpg) Mi credencial con mi nombre.
 
@@ -43,7 +43,7 @@ Por alguna razón, mi vuelo hacía escala en Hawái, así que tuve que pasar all
 
 ![USS Missouri](https://media.cabin1701.com/crystallize/2016/IMG_1729.jpg) USS Missouri
 
-Hice una parada en Nueva York, donde había vivido durante mucho tiempo, y luego fui a Virginia para asistir a la convención. Visité el Monumento a MacArthur en esa misma ciudad y, después, viajé a San Diego, California, para conocer a alguien que había servido como guardaespaldas del general MacArthur en Japón. Gracias a la atenta gestión de ese antiguo guardaespaldas, el Monumento a MacArthur había sido informado de mi visita con antelación y el personal del museo me trató con gran amabilidad. Después de San Diego, visité Los Ángeles para conocer a Monica Lewis, la cantante que había recorrido Corea junto a Danny Kaye para animar a las tropas durante la Guerra de Corea.
+Hice una parada en Nueva York, donde había vivido durante mucho tiempo, y luego fui a Virginia para asistir a la convención. Visité el Monumento a MacArthur en esa misma ciudad y, después, viajé a San Diego, California, para conocer a alguien que había servido como [guardaespaldas del general MacArthur en Japón](/es/mystery/macarthur/david-valley/). Gracias a la atenta gestión de ese antiguo guardaespaldas, el Monumento a MacArthur había sido informado de mi visita con antelación y el personal del museo me trató con gran amabilidad. Después de San Diego, visité Los Ángeles para conocer a [Monica Lewis](/es/swing/for-the-boys/), la cantante que había recorrido Corea junto a Danny Kaye para animar a las tropas durante la Guerra de Corea.
 
 En Los Ángeles, visité a ese amigo que había conocido en Facebook. Trabajaba en el Museo Nacional Japonés-Estadounidense (JANM), difundiendo la historia de los japoneses-estadounidenses. También era músico, y nos habíamos hecho cercanos por internet en torno a temas como la música, Estados Unidos, Japón y la Guerra del Pacífico. Gracias a mi amistad con él, pude aprender muchísimo también sobre la historia de los japoneses-estadounidenses durante la Guerra del Pacífico.
 
@@ -61,7 +61,7 @@ La visita del presidente Obama a Hiroshima.
 Hablan de un «mundo sin armas nucleares»,
 pero ¿cuál es la verdadera intención? Realmente no entiendo los motivos ni las intenciones de la comunidad internacional.
 
-En 2012, cuando vi la noticia de que Clifton Truman Daniel, nieto del expresidente Truman, iba a visitar Hiroshima y luego Nagasaki, volé de inmediato a Nagasaki.
+En 2012, cuando vi la noticia de que [Clifton Truman Daniel](/es/swing/remember/atomicbomb/), nieto del expresidente Truman, iba a visitar Hiroshima y luego Nagasaki, volé de inmediato a Nagasaki.
 
 Porque quería ver a Clifton con mis propios ojos, sentirlo y pensar por mí misma.
 Y, más que nada, pensé que desde la perspectiva de la visión histórica y la opinión pública estadounidense, y también desde el lado japonés, lo que él estaba haciendo debía de ser muy, muy difícil. Al verlo superar todo eso para visitar de esa manera las ciudades bombardeadas con bombas atómicas, simplemente quise, por impulso propio, decirle «gracias» a Clifton.
@@ -86,7 +86,7 @@ Debajo de eso había una parte de mí que consideraba a mi propio país como un 
 
 Y aún más en el fondo, tal vez había una parte de mí que quería sentirse orgullosa de mi país.
 
-No sé explicarlo bien, pero el «ser japonés» dentro de mí estaba profundamente herido y hecho pedazos.
+No sé explicarlo bien, pero [el «ser japonés» dentro de mí estaba profundamente herido](/es/murakami/kyoko/me/) y hecho pedazos.
 
 Lo que me hizo darme cuenta de esa herida, y de que mi alma es profundamente japonesa, fue cuando tuve el honor de cantar tanto el himno nacional estadounidense como el japonés en la ceremonia del Día de la Independencia de Estados Unidos en el Consulado estadounidense en Japón.
 

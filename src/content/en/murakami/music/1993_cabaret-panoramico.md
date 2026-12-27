@@ -20,7 +20,7 @@ NG La Banda
 7. COMO PANTERA  
 8. EL TRAGICO  
 9. ECHALE LIMON  
-Autor y Arreglista: José Luis Cortés
+Autor y Arreglista: [José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/)
 
 ---
 
@@ -44,7 +44,7 @@ Thinking about it now, I may have been right. Because I was thoroughly exposed t
 
 It is natural for everyone to want to make their own music someday, isn't it? ”
 
-“I participated in the founding of Los Van Van and then joined Irakere.I was scheduled to go to the Czech Republic to study music, but it was canceled because of my bad behavior. I guess it wasn't a good idea to perform Cuban music without the professor's attention. Although Los Van Van and Irakere are different types, they were both top bands representing Cuba. However, in the mid-1980s, I formed a session band with my old friends from music school and started playing jazz. That's the origin of NG La Banda. ”
+“I participated in the founding of [Los Van Van](/en/murakami/music/1994-los-van-van-1974/) and then joined Irakere.I was scheduled to go to the Czech Republic to study music, but it was canceled because of my bad behavior. I guess it wasn't a good idea to perform Cuban music without the professor's attention. Although Los Van Van and Irakere are different types, they were both top bands representing Cuba. However, in the mid-1980s, I formed a session band with my old friends from music school and started playing jazz. That's the origin of NG La Banda. ”
 
 ![](/images/wp/2024/02/1993-NG-Tosco.jpg)
 

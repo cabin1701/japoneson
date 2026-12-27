@@ -26,7 +26,7 @@ Son al Son | Javier Olmo
 
 <div class="murakami-cd-text-contents">
 
-Javier llegó al estudio cuando Murakami buscaba un cantante para cantar "Siboney" en la película KYOKO. Era el hijo de José "Pepe" Olmo, que había sido vocalista secundario de la Orquesta Aragón, y era miembro del Coro Nacional.
+Javier llegó al estudio cuando Murakami buscaba un cantante para cantar "Siboney" en [la película KYOKO](/es/murakami/kyoko/). Era el hijo de José "Pepe" Olmo, que había sido vocalista secundario de la Orquesta Aragón, y era miembro del Coro Nacional.
 
 La mayoría de los cantantes cubanos cantan con mucha fuerza. Pero su voz y su canto eran simplemente naturales, transparentes, fluyendo como el viento o el agua — una voz que parecía poder alejarse y desaparecer con el viento o el agua, sin nada impuesto, una voz que uno quiere escuchar una y otra vez. Este álbum fue publicado por Shueisha y no está a la venta para el público general — parece ser un álbum extremadamente raro.
 

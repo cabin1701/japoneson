@@ -42,7 +42,7 @@ Los intérpretes representativos de Cuba (lo que significa casi los intérpretes
 
 "Si vas con ese concepto, las notas *sol* y *re* que tocaste hace un momento son raras."
 
-Lo que yo había pensado que era un solo asombroso, el director musical José Luis Cortés lo descartaba sin piedad. Pero era porque confiaba en los intérpretes.
+Lo que yo había pensado que era un solo asombroso, el director musical [José Luis Cortés](/es/murakami/music/the-man-who-called-tosco/) lo descartaba sin piedad. Pero era porque confiaba en los intérpretes.
 
 No ha habido jazz como este en ninguna parte.
 
@@ -300,7 +300,7 @@ César Portillo de la Luz (Letra en español)
 Jorge Mazón Mustelier ("— con agradecimiento por su colaboración —")
 
 Produced by:Ryu Murakami  
-Recorded & Mixed:Ramón Alom Suarez  
+Recorded & Mixed:[Ramón Alom Suarez](/es/essay/primeros-ingenieros-del-trabajo-de-murakami-ramon-alom-suarez/)  
 Remixing Engineer:Tuneo Matsumoto  
 Shinpachiro Kawade  
 Mastering Engineer:Machiko Suzue  

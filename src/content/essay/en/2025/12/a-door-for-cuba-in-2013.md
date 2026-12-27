@@ -11,7 +11,7 @@ Everybody wonders why I went to Cuba so suddenly.
 
 In 2013, the first half of the year was wonderful. I published a booklet, ["The War History of Kitakyushu-City | We Remember You"](https://japoneson.com/en/swing/remember/).
 
-Then, I visited **[Battleship Missouri Memorial](http://Then, in 2013, CUBA started...)** in Hawaii, then New York, then Norfolk, Virginia, and sang at the convention of **[the American Defenders of Bataan Corregidor Memorial Society](https://www.adbcmemorialsociety.org/)**. I also visited [**the MacArthur Memorial**](https://macarthurmemorial.org/) in Norfolk. After Norfolk, I visited San Diego to see Mr. David Valley, then up to Los Angeles to see Ms. Monica Lewis. In Los Angeles, I visited [**the Japanese American National Museum**](https://www.janm.org/).
+Then, I visited **Battleship Missouri Memorial** in Hawaii, then New York, then Norfolk, Virginia, and sang at the convention of **[the American Defenders of Bataan Corregidor Memorial Society](https://www.adbcmemorialsociety.org/)**. I also visited [**the MacArthur Memorial**](https://macarthurmemorial.org/) in Norfolk. After Norfolk, I visited San Diego to see Mr. [David Valley](/en/mystery/macarthur/david-valley/), then up to Los Angeles to see Ms. [Monica Lewis](/en/swing/for-the-boys/). In Los Angeles, I visited [**the Japanese American National Museum**](https://www.janm.org/).
 
 ![](https://media.cabin1701.com/japoneson/essay/wp/2025/12/IMG_2272-1024x768.jpg)
 
@@ -27,7 +27,7 @@ Even after I arrived in New York, I was easily moved to tears. Once I started, I
 
 One night, when I walked neighborhood in Harlem, I stopped in front of a window of a Cuban restaurant where the Cuban band was playing music.
 
-I was watching them from outside; a musician beckoned me inside. So I went in. I didn't cry while I was listening to them, but I started to smile. He was a vocalist and a Cuban defector in the United States. His name is Danny Rojo, and he had many tattoos and a rainbow beard, but his voice was soft and nice.
+I was watching them from outside; a musician beckoned me inside. So I went in. I didn't cry while I was listening to them, but I started to smile. He was a vocalist and a Cuban defector in the United States. His name is [Danny Rojo](/en/cuba/how-it-began/), and he had many tattoos and a rainbow beard, but his voice was soft and nice.
 
 I listened to his band PORNOSON's album over and over again. While listening to it, I didn't shed a tear. But later... I knew the lyrics of PORNOSON are obscene.
 
@@ -52,6 +52,6 @@ While in Cuba, I recommend staying at Anita's House. Shoko, Email Lulu-san!"
 
 I spent three weeks in May at Anita's House in Cuba. That's when my relationship with Cuba began. Cuba is like a country on the other side of the WORLD I have been living. And it was the perfect place to get away from my family.
 
-I have many memories and experiences in Cuba. So many. So, I will write little by little.
+I have [many memories and experiences in Cuba](/en/essay/from-los-angeles-to-havana/). So many. So, I will write little by little.
 
 ---

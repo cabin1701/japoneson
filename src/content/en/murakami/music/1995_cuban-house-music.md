@@ -17,7 +17,7 @@ NG La Banda
 2. SALA  
 3. CUARTO  
 4. COCINA  
-Autor y Arreglista: José Luis Cortés
+Autor y Arreglista: [José Luis Cortés](/en/murakami/music/the-man-who-called-tosco/)
 
 ---
 

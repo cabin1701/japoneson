@@ -35,7 +35,7 @@ Seeing the Cuban people listen so earnestly made me feel happy.
 When I asked Kojima-san about a certain friend of mine living in Los Angeles, he seemed to know him.
 When I contacted that friend on Facebook, he said he knew Kojima-san very well, too.
 
-Three years ago, because of my interest in the history of the Pacific War, I attended the convention of the American Defenders of Bataan & Corregidor Memorial Society held in Norfolk, Virginia, where I had the honor of singing. That connection began when I met former American prisoners of war through a project I carried out in 1999.
+Three years ago, because of my interest in the history of the Pacific War, I [attended the convention](/en/essay/a-door-for-cuba-in-2013/) of the American Defenders of Bataan & Corregidor Memorial Society held in Norfolk, Virginia, where I had the honor of singing. That connection began when I met former American prisoners of war through [a project I carried out in 1999](/en/swing/dream/).
 
 ![My name tag.](https://media.cabin1701.com/crystallize/2016/IMG_1927.jpg) My name tag.
 
@@ -43,7 +43,7 @@ For some reason, my flight routed through Hawaii, so I had to stay there for one
 
 ![USS Missouri](https://media.cabin1701.com/crystallize/2016/IMG_1729.jpg) USS Missouri
 
-I stopped by New York, where I had lived for a long time, and then went to Virginia to attend the convention. I visited the MacArthur Memorial in the same city, and afterward traveled to San Diego, California, to meet someone who had served as General MacArthur's bodyguard in Japan. Through that former bodyguard's thoughtful arrangement, the MacArthur Memorial had been informed of my visit in advance, and the museum staff treated me with great kindness. After San Diego, I visited Los Angeles to meet Monica Lewis, the singer who had toured Korea with Danny Kaye to entertain the troops during the Korean War.
+I stopped by New York, where I had lived for a long time, and then went to Virginia to attend the convention. I visited the MacArthur Memorial in the same city, and afterward traveled to San Diego, California, to meet someone who had served as [General MacArthur's bodyguard in Japan](/en/mystery/macarthur/david-valley/). Through that former bodyguard's thoughtful arrangement, the MacArthur Memorial had been informed of my visit in advance, and the museum staff treated me with great kindness. After San Diego, I visited Los Angeles to meet [Monica Lewis](/en/swing/for-the-boys/), the singer who had toured Korea with Danny Kaye to entertain the troops during the Korean War.
 
 In Los Angeles, I visited that friend I had met on Facebook. He worked at the Japanese American National Museum (JANM), sharing the history of Japanese Americans. He was also a musician, and we had become close online over the themes of music, America, Japan, and the Pacific War. Thanks to my friendship with him, I was able to learn a great deal about the history of Japanese Americans during the Pacific War as well.
 
@@ -61,7 +61,7 @@ President Obama's visit to Hiroshima.
 They talk about a "world without nuclear weapons,"
 but what is the true intention? I don't really understand the motives and intentions of the international community.
 
-In 2012, when I saw the news that Clifton Truman Daniel, the grandson of former President Truman, was visiting Hiroshima and then Nagasaki, I flew straight down to Nagasaki.
+In 2012, when I saw the news that [Clifton Truman Daniel](/en/swing/remember/atomicbomb/), the grandson of former President Truman, was visiting Hiroshima and then Nagasaki, I flew straight down to Nagasaki.
 
 Because I wanted to see Clifton with my own eyes, feel it, and think for myself.
 And more than anything, I thought that from the perspective of American historical views and public opinion, and from the Japanese side as well, what he was doing must be very, very difficult. Overcoming all of that to visit the atomic-bombed cities the way he did, I just wanted, on my own impulse, to say "thank you" to Clifton.
@@ -86,7 +86,7 @@ Beneath that was a part of me that thought of my own country as cruel and terrib
 
 And even deeper beneath that, there may have been a part of me that wanted to feel proud of my country.
 
-I can't explain it well, but the "Japanese" inside me was deeply wounded and tattered.
+I can't explain it well, but [the "Japanese" inside me was deeply wounded](/en/murakami/kyoko/me/) and tattered.
 
 What made me realize that wound, and that my soul is deeply Japanese, was when I had the honor of singing both the American and Japanese national anthems at the U.S. Independence Day ceremony at the U.S. Consulate in Japan.
 

@@ -44,7 +44,7 @@ Tenía 18 años cuando vine aquí mientras estudiaba para ser guía. En aquel en
   <figcaption>Dentro de la tranquila ermita del templo Gio-ji, mirando hacia la ventana redonda Yoshino.</figcaption>
 </figure>
 
-Después de esto, me desvío un poco de la historia de los Heike.
+Después de esto, me desvío un poco de [la historia de los Heike](/es/mystery/heike/).
 
 Caminé por Okusaga hacia el templo Tenryu-ji. En el camino, pasé por un templo llamado Nison-in.
 
@@ -114,4 +114,4 @@ Cubrir un edificio con pan de oro... la gente con dinero y poder realmente hace 
 
 Después de esto, me encontré con un compañero de piso de mis días en Nueva York que vive en Kioto, y nos registramos en el hotel.
 
-El día 3, iré al templo Choraku-ji en Higashiyama.
+El día 3, iré al [templo Choraku-ji](/es/essay/women-of-the-heike-day-3/) en Higashiyama.

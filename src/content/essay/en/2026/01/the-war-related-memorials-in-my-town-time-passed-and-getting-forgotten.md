@@ -7,7 +7,7 @@ category: ["Angels Swing", "History"]
 tags: ["WWII", "War History"]  
 ---
 
-When I was little, my dad loved driving his car. Sometimes he would take us to Memorial Cross. He said it was where he used to take my mom on dates.
+When I was little, my dad loved driving his car. Sometimes he would take us to [Memorial Cross](/en/swing/remember/memorial_cross/). He said it was where he used to take my mom on dates.
 
 I had never visited on dates, but the Memorial Cross gave me chances for meetings with Americans related to the war.
 
@@ -15,17 +15,17 @@ When I started thinking that I wanted to build a memorial for POWs. Unfortunatel
 
 Then I realized that I didn't know much about the Memorial Cross, which is a war-related memorial that already exist but I didn't care much about it. Neither did the people in my hometown.
 
-It is one of the dating or walking spots. I realized that they didn't care much about the lives of those who were in the Korean War. I went to the Ward Office of Kokura, but I couldn't get details or information.
+It is one of the dating or walking spots. I realized that they didn't care much about the lives of those who were in the [Korean War](/en/mystery/macarthur/korea/). I went to the Ward Office of Kokura, but I couldn't get details or information.
 
 No, even Japanese lives of the Pacific War, much. already.
 
-In Mojiko, there is [the Moji World Peace Pagoda](https://japoneson.com/en/swing/remember/pagoda/), which was built in 1958. When I visited the Pagoda in 2012, I realized that the Pagoda had been supported by veterans and their family of the Burma front of the Pacific War. Yes, I didn't know it, even though I often saw the pagoda while driving.
+In Mojiko, there is [the Moji World Peace Pagoda](/en/swing/remember/pagoda/), which was built in 1958. When I [visited the Pagoda in 2012](/en/essay/i-visited-the-world-peace-pagoda-in-moji-and-learned-about-the-history-of-the-death-railway/), I realized that the Pagoda had been supported by veterans and their family of the Burma front of the Pacific War. Yes, I didn't know it, even though I often saw the pagoda while driving.
 
 ![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0968-768x1024.jpg)
 
 And in 2012, most of the veterans and their family members had passed away or were very old, so the pagoda was in a difficult situation.
 
-Furthermore, I found another memorial grave for the French people of the Shimonoseki Campaign in 1864. I didn't know it, not even the history.
+Furthermore, I found another memorial grave for the French people of the [Shimonoseki Campaign in 1864](/en/mystery/meiji/). I didn't know it, not even the history.
 
 ![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0977-768x1024.jpg)
 

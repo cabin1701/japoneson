@@ -7,7 +7,7 @@ category: ["Mystery Entertainment", "La Historia de los Heike"]
 tags: ["Siguiendo la ruta de los Heike", "La Historia de los Heike"]
 ---
 
-El guía que conocí en el templo Rokuman-ji me acompañó caminando hasta la estación de Yakuri (línea Kotoden), y desde allí me dirigí a la estación de Yashima.
+El guía que conocí en el templo [Rokuman-ji](/es/essay/following-the-heike-trail-3/) me acompañó caminando hasta la estación de Yakuri (línea Kotoden), y desde allí me dirigí a la estación de Yashima.
 
 Desde la estación de Yashima salía un autobús cada hora hacia el mirador donde se encuentra el templo Yashima-ji.
 
@@ -54,7 +54,7 @@ Y entonces, mientras estaba pegada al suelo sacando fotos del muñeco Kewpie, un
   <img src="https://media.cabin1701.com/japoneson/essay/2023/01/following-the-heike-trail-4-08-large.jpg" alt="Vista elevada desde Yashima sobre la ciudad de Takamatsu, la bahía y las colinas circundantes" loading="lazy" />
 </figure>
 
-Después de esto, tomo el Jumbo Ferry desde Takamatsu rumbo a Kobe.
+Después de esto, tomo el Jumbo Ferry desde Takamatsu rumbo a [Kobe](/es/essay/following-the-heike-trail-5/).
 
 Al darme cuenta de que el ferry pasaba cerca del antiguo campo de batalla de Yashima, salí corriendo a la cubierta.
 
