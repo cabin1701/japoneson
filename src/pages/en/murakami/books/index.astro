@@ -6,6 +6,8 @@ import Footer from '../../../../components/Footer.astro';
 import Breadcrumb from '../../../../components/Breadcrumb.astro';
 import ProjectHero from '../../../../components/ProjectHero.astro';
 
+import MurakamiJapanBooks from '../../../../components/MurakamiJapanBooks.astro';
+
 const base = import.meta.env.BASE_URL;
 
 type LangBlock = { code: string; label: string; titles: string[] };
@@ -146,6 +148,7 @@ const trail = [
           {langs.map((l) => (
             <a href={`#${l.code}`}>{l.label}</a>
           ))}
+          <a href="#japan">Published in Japan</a>
         </nav>
       </div>
     </section>
@@ -162,6 +165,8 @@ const trail = [
         ))}
       </div>
     </section>
+
+    <MurakamiJapanBooks lang="en" />
   </main>
   <Footer lang="en" />
 </Layout>

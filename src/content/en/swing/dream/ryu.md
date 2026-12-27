@@ -3,10 +3,19 @@ title: "From Ryu Murakami"
 slug: ryu
 wp_id: 15274
 wp_parent: 576
+hero_image: "/images/swing/dream/ny-rooftops-twin-towers.jpg"
+hero_image_alt: "The Twin Towers seen from the rooftop of an apartment on St. Mark's Place, New York"
+hero_height: 560
+hero_title_hidden: true
 ---
 
+<p style="font-style:italic;text-align:center;color:#666;font-size:0.85rem;margin:0 0 1.5rem">From the rooftop of the apartment where I lived on St. Mark's Place, New York.</p>
+
+# From Ryu Murakami
 
 ![](/images/wp/2023/01/ryu.jpg)
+
+<p style="font-style:italic;text-align:center;color:#666;font-size:0.95rem;margin:2rem 0 2.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(208,0,0,0.3)">This is an email I received from Ryu Murakami following my 1999 project, <a href="/en/swing/dream/"><em>I Have a Dream… Seina</em></a>.</p>
 
 Dear Ms. Shoko Shiraishi,
 
@@ -36,6 +45,13 @@ May 2000
 JMM (Japan Mail Media)
 
 <figure style="margin:1.8rem 0;text-align:center">
-  <img src="https://media.cabin1701.com/japoneson/swing/dream/ryu/jmm-weekly-report-p193.jpg" alt="Open page 193 (dated May 2000) and front cover of Ryu Murakami's book &quot;Damasarenai Tame ni, Watashi wa Keizai o Mananda (Weekly Report)&quot;, showing the original Japanese essay about the 1999 charity CD sent to US nursing homes." loading="lazy" style="width:100%;height:auto;max-width:720px" data-zoom />
-  <figcaption style="font-size:0.9em;margin-top:0.5rem">Original Japanese publication in Ryu Murakami's book <em>Damasarenai Tame ni, Watashi wa Keizai o Mananda: Weekly Report</em> (2002, p. 193), recording the May 2000 JMM essay.</figcaption>
+  <img src="https://media.cabin1701.com/japoneson/swing/dream/ryu/jmm-weekly-report-p193.jpg" alt="Open page 193 (dated May 2000) and front cover of Ryu Murakami's book &quot;I Studied Economics So as Not to Be Fooled: Ryu Murakami WEEKLY REPORT&quot;, showing the original Japanese essay about the 1999 charity CD sent to US nursing homes." loading="lazy" style="width:100%;height:auto;max-width:720px" data-zoom />
+  <figcaption style="font-size:0.9em;margin-top:0.5rem">Original Japanese publication in Ryu Murakami's book <a href="/en/murakami/books/#japan"><em>I Studied Economics So as Not to Be Fooled: Ryu Murakami WEEKLY REPORT</em></a> (2002, p. 193), recording the May 2000 JMM essay.</figcaption>
 </figure>
+
+<div style="border:1px solid var(--color-navy);border-radius:4px;margin:3rem auto 0;padding:2rem 1.5rem;text-align:center">
+  <div style="font-family:var(--font-nav);font-size:0.8rem;letter-spacing:0.12em;color:var(--color-navy)">PROJECT</div>
+  <div style="font-family:var(--font-display-cinzel);font-weight:700;font-size:1.4rem;color:var(--color-navy);margin:0.8rem 0">MURAKAMI MAMBO !!</div>
+  <div style="margin-bottom:1.2rem">Seina's tribute project to Ryu Murakami — exploring his work, music, and connection to Cuba.</div>
+  <a href="/en/murakami/" style="display:inline-block;background:var(--color-navy);color:#fff;text-decoration:none;font-family:var(--font-nav);padding:0.8rem 1.5rem;border-radius:4px">Visit Murakami Mambo →</a>
+</div>

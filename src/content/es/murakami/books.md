@@ -10,7 +10,7 @@ wp_parent: 19793
 [Inglés](https://japoneson.com/en/murakami/books/#en) - [Español](https://japoneson.com/en/murakami/books/#es) - [Francés](https://japoneson.com/en/murakami/books/#fr) - [Italiano](https://japoneson.com/en/murakami/books/#it) - [Alemán](https://japoneson.com/en/murakami/books/#de) - [Ruso](https://japoneson.com/en/murakami/books/#ru)  
 [Turco](https://japoneson.com/en/murakami/books/#tr) - [Griego](https://japoneson.com/en/murakami/books/#el) - [Croata](https://japoneson.com/en/murakami/books/#hr) - [Portugués](https://japoneson.com/en/murakami/books/#pt)- [Catalán](https://japoneson.com/en/murakami/books/#ca) - [Neerlandés](https://japoneson.com/en/murakami/books/#nl)
 
-Puedes encontrar los libros publicados en Japón en la [página en japonés](https://japoneson.com/ja/murakami/books/).
+Puedes encontrar los libros publicados en Japón en la [página en japonés](https://japoneson.com/es/murakami/books/#japan).
 
 ---
 

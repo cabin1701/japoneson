@@ -1,0 +1,73 @@
+---
+import { japanBooks } from '../data/murakamiBooksJapan';
+
+interface Props { lang: 'en' | 'es' }
+const { lang } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+const t = lang === 'es'
+  ? { title: 'Publicados en Japón', note: '＊ Traducción nuestra.', heads: ['Novelas', 'Cuentos', 'Ensayos', 'Otros'] }
+  : { title: 'Published in Japan', note: '＊ Our translation.', heads: ['Novels', 'Short Stories', 'Essays', 'Others'] };
+// Dream のページ（龍さんの手紙）に載っている本
+const linked = 'だまされないために';
+---
+
+<section class="japan" id="japan">
+  <div class="japan-inner">
+    <h2 class="japan-title">{t.title}</h2>
+    <p class="note">{t.note}</p>
+    <div class="cols">
+      {japanBooks.map((books, i) => (
+        <div class="group">
+          <h3>{t.heads[i]}</h3>
+          <ul>
+            {books.map((b) => (
+              <li>
+                {b.ja.startsWith(linked)
+                  ? <a href={`${base}${lang}/swing/dream/ryu/`}>{b[lang]}</a>
+                  : b[lang]}
+                <span lang="ja">{b.ja}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .japan { padding: 1rem 1.5rem 4rem; }
+  .japan-inner { max-width: 960px; margin: 0 auto; }
+  .japan-title {
+    font-family: var(--font-display-cinzel-dec);
+    font-weight: 700;
+    font-size: 30px;
+    color: var(--color-accent);
+    text-align: center;
+    margin: 0 0 0.5rem;
+  }
+  .note { text-align: center; margin: 0 0 2.5rem; font-size: 15px; }
+  .cols { column-count: 2; column-gap: 3rem; }
+  @media (max-width: 720px) { .cols { column-count: 1; } }
+  .group { margin-bottom: 2.5rem; }
+  h3 {
+    font-family: var(--font-display-cinzel-dec);
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--color-accent);
+    border-bottom: 1px solid rgba(208, 0, 0, 0.3);
+    padding-bottom: 0.4rem;
+    margin: 0 0 1rem;
+  }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #2a2a2a;
+    padding: 0.3rem 0;
+    break-inside: avoid;
+  }
+  li span { display: block; font-size: 13px; color: #666; }
+</style>
