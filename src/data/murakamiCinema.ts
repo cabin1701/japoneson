@@ -30,7 +30,7 @@ export const cinema = [
     },
     {
       "img": "tokyo-decadence",
-      "year": "1991",
+      "year": "1992",
       "en": "Tokyo Decadence (Topaz)",
       "es": "Tokyo Decadence (Topaz)",
       "ja": "トパーズ",
@@ -77,7 +77,7 @@ export const cinema = [
     },
     {
       "img": "karaoke-terror",
-      "year": "2002",
+      "year": "2003",
       "en": "Karaoke Terror",
       "es": "Karaoke Terror",
       "ja": "昭和歌謡大全集",
