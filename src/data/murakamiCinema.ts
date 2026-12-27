@@ -13,8 +13,8 @@ export const cinema = [
     {
       "img": "daijoubu-my-friend",
       "year": "1983",
-      "en": "Daijoub My Friend",
-      "es": "Daijoub My Friend",
+      "en": "Daijoubu My Friend",
+      "es": "Daijoubu My Friend",
       "ja": "だいじょうぶマイ・フレンド",
       "roleEn": "Director, screenplay, original work",
       "roleEs": "Dirección, guion y obra original"
