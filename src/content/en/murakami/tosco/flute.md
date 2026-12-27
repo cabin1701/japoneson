@@ -6,6 +6,7 @@ wp_parent: 19824
 hero_image: "/images/murakami/tosco/hero_flute_sea.jpg"
 hero_image_alt: "The sea and coastline of Cuba seen from an airplane"
 hero_height: 520
+description: "The flute in Ryu Murakami's Almost Transparent Blue (1976), and the flute he gave to José Luis \"Tosco\" Cortés."
 hero_subtitle: "Almost Transparent Blue (1976)"
 ---
 

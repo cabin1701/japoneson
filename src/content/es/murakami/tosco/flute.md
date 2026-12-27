@@ -6,6 +6,7 @@ wp_parent: 19824
 hero_image: "/images/murakami/tosco/hero_flute_sea.jpg"
 hero_image_alt: "El mar y la costa de Cuba vistos desde un avión"
 hero_height: 520
+description: "La flauta en Azul casi transparente (1976) de Ryu Murakami, y la flauta que regaló a José Luis \"Tosco\" Cortés."
 hero_subtitle: "Azul casi transparente (1976)"
 ---
 
