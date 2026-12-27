@@ -26,11 +26,12 @@ Unos diez días después conseguí *Ensayos completos de Ryu Murakami, 1987–19
 >
 > — Ryu Murakami, *Ensayos completos de Ryu Murakami, 1987–1991* (Kodansha Bunko)
 
-\* \* \* \* \* \* \* \*
+La actriz principal abandonó de repente, y la historia fue cambiando cada vez más.
 
-A partir de entonces, para cuando la película estuvo terminada, la historia de KYOKO había cambiado hasta parecer una criatura viva que crecía.
+>A partir de entonces, para cuando la película estuvo terminada, la historia de KYOKO había cambiado hasta parecer una criatura viva que crecía.
 
-## El comienzo de "KYOKO" — Prólogo / Monólogo: Kyoko
+## El comienzo de "KYOKO" 
+## Prólogo / Monólogo: Kyoko
 
 > Alambrada.
 >
@@ -79,9 +80,8 @@ A partir de entonces, para cuando la película estuvo terminada, la historia de 
 > — Kyoko, final de la novela *KYOKO*
 
 ---
-
-## **Y la alambrada ya no está.**
-
+## Y la alambrada ya no está.
+---
 ![](/images/wp/2024/02/kyoko06-1-e1707922668173-1024x647.jpg)
 
 ## Del epílogo de "KYOKO" (Shueisha)

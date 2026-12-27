@@ -26,11 +26,12 @@ About ten days later, I got hold of The Complete Essays of Ryu Murakami, 1987–
 >
 > — Ryu Murakami, *The Complete Essays of Ryu Murakami, 1987–1991* (Kodansha Bunko)
 
-\* \* \* \* \* \* \* \*
+The lead actress suddenly dropped out, and the story kept changing.
 
-From then on, by the time the movie was completed, the story of KYOKO had changed to resemble a growing creature.
+>From then on, by the time the movie was completed, the story of KYOKO had changed to resemble a growing creature.
 
-## The opening of "KYOKO" — Prologue / Monologue: Kyoko
+## The opening of "KYOKO" 
+## Prologue / Monologue: Kyoko
 
 > Barbed wire.
 >
@@ -77,11 +78,9 @@ From then on, by the time the movie was completed, the story of KYOKO had change
 > Because the dance that José taught me is there, in my body, he lives in me.
 >
 > — Kyoko, ending of the novel *KYOKO*
-
 ---
-
-## **And the barbed wire is gone.**
-
+## And the barbed wire is gone.
+---
 ![](/images/wp/2024/02/kyoko06-1-e1707922668173-1024x647.jpg)
 
 ## From "KYOKO"'s afterword (Shueisha)
