@@ -78,7 +78,7 @@ Shoko "Seina" Shiraishi**
 
 <div class="ozanam-photo">
 
-![](/images/wp/2026/05/IMAGE_049-768x1024.jpg)
+![Cartel del concierto homenaje al contrabajista Leonard Gaskin, 27 de marzo](/images/wp/2026/05/IMAGE_049-768x1024.jpg)
 
 </div>
 
@@ -152,7 +152,7 @@ I'm looking at the moon, but I'll be seeing you, Mr. Leonard Gaskin.
 
 <div class="tribute-image">
 
-[![](/images/wp/2026/05/2008_leonard802_1000.jpg)](/images/wp/2026/05/2008_leonard802_1000.jpg)
+[![Artículo de Allegro, abril de 2009, titulado I'll Be Seeing You, sobre el concierto para Leonard Gaskin](/images/wp/2026/05/2008_leonard802_1000.jpg)](/images/wp/2026/05/2008_leonard802_1000.jpg)
 
 </div>
 

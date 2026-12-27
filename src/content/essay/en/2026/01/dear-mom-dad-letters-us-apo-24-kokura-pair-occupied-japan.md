@@ -17,7 +17,7 @@ The letters reminded me of the song "P.S. I Love You".
 
 On a whim, I entered the recipient's address into Google. I found a charming old house on Google Maps. According to a real estate website, the house was built in 1890.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-01-07-4.28.11-1024x732.png)
+![A Google Maps view of an old two-story house with a porch and a For Sale sign](https://media.cabin1701.com/japoneson/essay/wp/2026/01/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-01-07-4.28.11-1024x732.png)
 
 The boy rose, and maybe he was born in the house, then went to the war.
 
@@ -37,7 +37,7 @@ I will write about [the atomic bombs](/en/swing/remember/atomicbomb/) another es
 
 Then... I found this page.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-01-07-5.13.00-1024x521.png)
+![A screenshot of the online obituary of Barbara Baggett, with her portrait](https://media.cabin1701.com/japoneson/essay/wp/2026/01/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-01-07-5.13.00-1024x521.png)
 
 > ## Barbara Baggett
 >

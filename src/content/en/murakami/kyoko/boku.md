@@ -81,7 +81,7 @@ The lead actress suddenly dropped out, and the story kept changing.
 ---
 ## And the barbed wire is gone.
 ---
-![](/images/wp/2024/02/kyoko06-1-e1707922668173-1024x647.jpg)
+![A band playing in front of a Cuban flag, the singer in a yellow suit and hat](/images/wp/2024/02/kyoko06-1-e1707922668173-1024x647.jpg)
 
 ## From "KYOKO"'s afterword (Shueisha)
 

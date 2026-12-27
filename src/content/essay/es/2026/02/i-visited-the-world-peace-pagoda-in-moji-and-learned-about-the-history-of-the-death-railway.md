@@ -11,7 +11,7 @@ Ayer visité la Pagoda de la Paz Mundial de Moji, sobre la que escribí un poco 
 
 La pagoda se construyó gracias al esfuerzo y la dedicación de quienes sobrevivieron a la Campaña de Birmania, sus familias en duelo, el entonces alcalde de la ciudad de Moji, y la cooperación con el gobierno birmano.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0968-768x1024.jpg)
+![La Pagoda de la Paz Mundial en Mekari, Moji](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0968-768x1024.jpg)
 
 Pero en 2012, muchas de las personas que habían sobrevivido a la Campaña de Birmania y sus familias en duelo ya habían fallecido, así que se cerró. Sin embargo, ese mismo año, gracias a los esfuerzos del presidente de la empresa local Sunray, fue posible reabrirla. Aun así, él falleció en septiembre de 2024, y quienes habían estado colaborando en aquel entonces ya habían envejecido, mientras los tiempos y las circunstancias habían cambiado.
 
@@ -29,7 +29,7 @@ Yo, nosotros, no sabemos mucho de historia. Aunque supiéramos, solo podríamos 
 
 Caminando por los terrenos del templo, tomé conciencia de una de esas partes de la historia.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/02/121226%E7%B9%9D%E4%B8%8A%EF%BD%99%E7%B9%A7%EF%BD%B3%E7%B9%A7%E5%90%B6%E3%81%A1%E7%B9%A7%E5%90%B6%E2%97%8E%E7%B8%BA%EF%BD%AE%E8%8E%89%E3%83%BB5W9Q9680-1024x683.jpg)
+![La aguja de la pagoda y hojas de palmera reflejadas en el agua](https://media.cabin1701.com/japoneson/essay/wp/2026/02/121226%E7%B9%9D%E4%B8%8A%EF%BD%99%E7%B9%A7%EF%BD%B3%E7%B9%A7%E5%90%B6%E3%81%A1%E7%B9%A7%E5%90%B6%E2%97%8E%E7%B8%BA%EF%BD%AE%E8%8E%89%E3%83%BB5W9Q9680-1024x683.jpg)
 
 Ayer, 4 de febrero, fue Risshun, el comienzo de la primavera, que marca el inicio del año nuevo en el calendario antiguo.
 
@@ -39,7 +39,7 @@ Yo, y muchos de nuestra generación y los más jóvenes, tampoco sabíamos esas 
   
 Ha comenzado un nuevo año.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/02/img_0508-1024x768.jpg)
+![Un farol de piedra en el mar bajo el puente Kanmon, en el santuario Mekari](https://media.cabin1701.com/japoneson/essay/wp/2026/02/img_0508-1024x768.jpg)
 
 en el Santuario Mekari
 

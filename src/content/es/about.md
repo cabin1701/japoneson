@@ -93,9 +93,9 @@ Por eso, seguramente, pude conocer a gente tan hermosa. Por eso me amaron músic
 
 El universo lo sabe todo, estoy segura, y nos concede los encuentros.
 
-![](/images/about/about-ch1-stereo.jpg)
+![Seina con Quincy Jones, con su CD I Have a Dream](/images/about/about-ch1-stereo.jpg)
 
-2013. Quincy Jones. El universo siempre reúne sus presagios en el momento exacto.
+2013\. Quincy Jones. El universo siempre reúne sus presagios en el momento exacto.
 
 #### [Volver al Índice](#table-of-contents)
 
@@ -171,7 +171,7 @@ Pero, ¿sabes?, dejé de ser guía de autobús a los tres meses... Ja, ja.
 
 Dejé Teisan Kanko en tres meses. Pero haber conocido allí un lugar llamado Ryozen Kannon se convirtió, veinticinco años después, en el único —y absolutamente necesario— "idioma común" que uniría mi vida con el camino recorrido por antiguos prisioneros de guerra.
 
-![](/images/about/about-ch2-prayer.jpg)
+![El nuevo personal de Teisan Kanko ante el Ryozen Kannon de Kioto (1987)](/images/about/about-ch2-prayer.jpg)
 
 Ceremonia de ingreso a Teisan Kanko (1987)
 
@@ -231,7 +231,7 @@ Todavía lo recuerdo — cómo se veía todo aquel día.
 
 Muchos años después, iba a enterarme de que The Whitby —ese mismo edificio— fue donde nació "Sentimental Journey".
 
-![](/images/about/about-ch3-ny1989.jpg)
+![Seina frente al Hotel Wellington en Nueva York (1989), con un transeúnte a la derecha](/images/about/about-ch3-ny1989.jpg)
 
 Frente al Wellington Hotel (1989)
 
@@ -319,7 +319,7 @@ Le mandé la cinta terminada, y Artie me escribió.
 
 "Seina, es verdad. Esa canción es hermosísima como balada. Tenías razón."
 
-![](/images/about/about-ch4-legends-1.jpg)
+![Leonard Gaskin, Toya, Seina y Artie Baker (1997)](/images/about/about-ch4-legends-1.jpg)
 
 Leonard Gaskin, Toya, Seina, Artie Baker (1997)
 
@@ -369,7 +369,7 @@ Justo antes de la grabación los Yankees de Nueva York salieron campeones. Así 
 
 Dos días después de la grabación volví a Japón. Al día siguiente empecé a trabajar como hostess en un lounge para juntar el dinero del proyecto.
 
-![](/images/about/about-ch4-legends-2.jpg)
+![Seina con Grady Tate en el estudio de grabación (1998)](/images/about/about-ch4-legends-2.jpg)
 
 En el estudio de grabación con Grady Tate (1998)
 
@@ -434,7 +434,7 @@ Grady me contó que vino a Japón por primera vez en 1969 — así que le dije e
 
 *Una tesis en la que aparece su nombre → [Joe Henderson: A Biographical Study of His Life and Career](https://digscholarship.unco.edu/cgi/viewcontent.cgi?article=1380&context=dissertations)*
 
-![](/images/about/about-mariko.jpg)
+![Seina con Grady Tate en un autobús (1999)](/images/about/about-mariko.jpg)
 
 Con Grady Tate (1999) — Foto de Cyrus Chestnut
 

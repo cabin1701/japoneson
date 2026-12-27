@@ -21,13 +21,13 @@ No, even Japanese lives of the Pacific War, much. already.
 
 In Mojiko, there is [the Moji World Peace Pagoda](/en/swing/remember/pagoda/), which was built in 1958. When I [visited the Pagoda in 2012](/en/essay/i-visited-the-world-peace-pagoda-in-moji-and-learned-about-the-history-of-the-death-railway/), I realized that the Pagoda had been supported by veterans and their family of the Burma front of the Pacific War. Yes, I didn't know it, even though I often saw the pagoda while driving.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0968-768x1024.jpg)
+![The World Peace Pagoda in Mekari, Moji](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0968-768x1024.jpg)
 
 And in 2012, most of the veterans and their family members had passed away or were very old, so the pagoda was in a difficult situation.
 
 Furthermore, I found another memorial grave for the French people of the [Shimonoseki Campaign in 1864](/en/mystery/meiji/). I didn't know it, not even the history.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0977-768x1024.jpg)
+![A tall stone memorial topped with a cross, for French sailors of the 1864 Shimonoseki Campaign](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0977-768x1024.jpg)
 
 I began to understand that it was really difficult to build the memorial and the meanings and topics of war-related things between people.
 

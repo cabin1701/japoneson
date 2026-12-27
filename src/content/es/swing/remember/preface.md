@@ -5,7 +5,7 @@ wp_id: 17727
 wp_parent: 1022
 ---
 
-![](/images/wp/2024/04/preface_don_seina.jpg)
+![Donald Versaw de joven, como marine de Estados Unidos, y Seina con kimono](/images/wp/2024/04/preface_don_seina.jpg)
 
 En 1999, conocí a [Donald Versaw](https://japoneson.com/es/mystery/macarthur/donald-versaw/), un veterano estadounidense retirado que vivía en California, a través de mis actividades musicales en Estados Unidos. Durante la Guerra del Pacífico, había sido obligado a trabajar como prisionero de guerra en una mina de carbón en Iizuka. En 2011, por pura casualidad, descubrí que en el otoño de 2010, a sus 89 años, había visitado Japón dentro de un programa del gobierno japonés de invitación a antiguos prisioneros de guerra estadounidenses. Al saber que aún vivía, contacté de inmediato con las organizaciones correspondientes. Investigando sobre los prisioneros de guerra en internet, aprendí que muchos eran transportados por barco desde el sur y entraban por [Moji](https://japoneson.com/es/swing/remember/moji/); los que llegaban con vida a Moji eran enviados desde allí a campos de todo el país. Kitakyushu fue el lugar donde murió el mayor número de prisioneros de guerra de todo Japón.
 

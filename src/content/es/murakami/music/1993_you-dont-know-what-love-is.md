@@ -5,7 +5,7 @@ wp_id: 17424
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/01/1993-xiomara-laugart_500.jpg)
+![Portada del álbum You Don't Know What Love Is de Xiomara Laugart](/images/wp/2024/01/1993-xiomara-laugart_500.jpg)
 
 Xiomara Laugart  
 1993

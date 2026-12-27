@@ -5,7 +5,7 @@ wp_id: 16450
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/02/1995-bruja.jpg)
+![Cover of the album La Bruja by NG La Banda](/images/wp/2024/02/1995-bruja.jpg)
 
 LA BRUJA  
 NG La Banda  
@@ -67,7 +67,7 @@ Far surpassing the concept of "salsa," they reveal the true meaning the word "fu
 
 Ryu Murakami
 
-![](/images/wp/2024/02/1995bruja02_1000.jpg)
+![Liner notes of La Bruja: photos from the recording studio](/images/wp/2024/02/1995bruja02_1000.jpg)
 
 </div>
 

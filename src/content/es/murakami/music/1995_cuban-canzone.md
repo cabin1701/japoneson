@@ -5,7 +5,7 @@ wp_id: 16459
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/02/1995canzone.jpg)
+![Portada del álbum Cuban Canzone de Estrellas de Cuba](/images/wp/2024/02/1995canzone.jpg)
 
 Cuban Canzone  
 Estrellas de Cuba  

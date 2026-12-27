@@ -21,13 +21,13 @@ No, ni siquiera las vidas japonesas de la Guerra del Pacífico, mucho. ya.
 
 En Mojiko está [la Pagoda de la Paz Mundial de Moji](/es/swing/remember/pagoda/), construida en 1958. Cuando [visité la Pagoda en 2012](/es/essay/i-visited-the-world-peace-pagoda-in-moji-and-learned-about-the-history-of-the-death-railway/), me di cuenta de que había sido sostenida por veteranos y sus familias del frente de Birmania en la Guerra del Pacífico. Sí, no lo sabía, aunque a menudo veía la pagoda mientras conducía.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0968-768x1024.jpg)
+![La Pagoda de la Paz Mundial en Mekari, Moji](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0968-768x1024.jpg)
 
 Y en 2012, la mayoría de los veteranos y sus familiares ya habían fallecido o eran muy mayores, así que la pagoda se encontraba en una situación difícil.
 
 Además, encontré otra tumba conmemorativa para los franceses de la [Campaña de Shimonoseki de 1864](/es/mystery/meiji/). No lo sabía, ni siquiera conocía esa historia.
 
-![](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0977-768x1024.jpg)
+![Un alto monumento de piedra con una cruz, dedicado a marinos franceses de la campaña de Shimonoseki de 1864](https://media.cabin1701.com/japoneson/essay/wp/2026/01/IMG_0977-768x1024.jpg)
 
 Empecé a comprender lo realmente difícil que era construir el memorial, y los significados y temas de las cosas relacionadas con la guerra entre las personas.
 

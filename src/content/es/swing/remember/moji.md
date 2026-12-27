@@ -96,7 +96,7 @@ El campo también sirvió como alojamiento temporal para los pacientes graves pr
 
 Inmediatamente después del fin de la guerra, la ciudad de Moji quedó reducida a ruinas calcinadas. El templo Daiyū-ji al pie de la montaña, y un cementerio común a media ladera (Archivos Nacionales de EE. UU.)
 
-![](/images/wp/2024/04/5f76d588738d3a1c857b3b20f4c74de2.jpg)
+![Foto en blanco y negro de ruinas bombardeadas y casas al pie de una montaña en Moji](/images/wp/2024/04/5f76d588738d3a1c857b3b20f4c74de2.jpg)
 
 ##### **Estación de Cuarentena de Shimonoseki**
 

@@ -21,13 +21,13 @@ Ella había estado publicando en una página de Facebook dedicada a recordar la 
 
 <div class="gallery-4col">
 
-[![](/images/wp/2026/05/korea2.jpg)](/images/wp/2026/05/korea2.jpg)
+[![Monica Lewis canta en un escenario ante una multitud de soldados](/images/wp/2026/05/korea2.jpg)](/images/wp/2026/05/korea2.jpg)
 
-[![](/images/wp/2026/05/korea1.jpg)](/images/wp/2026/05/korea1.jpg)
+[![Monica Lewis con gorra militar, sonriendo por encima del hombro](/images/wp/2026/05/korea1.jpg)](/images/wp/2026/05/korea1.jpg)
 
-[![](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)
+[![Monica Lewis en una larga mesa con soldados, dentro de una tienda](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)
 
-[![](/images/wp/2026/05/monica_danny03.jpg)](/images/wp/2026/05/monica_danny03.jpg)
+[![Monica Lewis y Danny Kaye sonríen ante un micrófono](/images/wp/2026/05/monica_danny03.jpg)](/images/wp/2026/05/monica_danny03.jpg)
 
 </div>
 
@@ -39,7 +39,7 @@ Ella había estado publicando en una página de Facebook dedicada a recordar la 
 
 <div class="seeingyou-image">
 
-[![](/images/wp/2026/05/neverforgotten.jpg)](/images/wp/2026/05/neverforgotten.jpg)
+[![Publicación de Facebook de Monica Lewis, NEVER FORGOTTEN, con una foto de la Cruz Conmemorativa](/images/wp/2026/05/neverforgotten.jpg)](/images/wp/2026/05/neverforgotten.jpg)
 
 </div>
 
@@ -105,7 +105,7 @@ así que, por favor, recuérdennos.
 
 <div class="poem-image">
 
-![](/images/wp/2026/05/koreanwar.jpg) 
+![Estatuas de soldados en el Monumento a los Veteranos de la Guerra de Corea en Washington, D.C.](/images/wp/2026/05/koreanwar.jpg) 
 
 *El Memorial de los Veteranos de la Guerra de Corea en Washington, D.C. (visitado en 2013)*
 
@@ -141,7 +141,7 @@ Hay varias esculturas y otras obras de arte que bien merecen una visita.
 
 <div class="bridging-image">
 
-![](/images/wp/2026/05/monica-and-me.jpg)
+![Monica Lewis y Seina abrazadas y sonrientes durante un almuerzo](/images/wp/2026/05/monica-and-me.jpg)
 
 </div>
 
@@ -159,7 +159,7 @@ Recientemente tuve un almuerzo encantador con mi amiga de Facebook y colega cant
 
 <div class="okay90-image">
 
-![](/images/wp/2026/05/monicaCD-1024x943.jpg)
+![Monica Lewis con dos CD: Thanks for the Memory y I Have a Dream](/images/wp/2026/05/monicaCD-1024x943.jpg)
 
 </div>
 

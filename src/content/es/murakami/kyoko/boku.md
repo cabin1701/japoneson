@@ -82,7 +82,7 @@ La actriz principal abandonó de repente, y la historia fue cambiando cada vez m
 ---
 ## Y la alambrada ya no está.
 ---
-![](/images/wp/2024/02/kyoko06-1-e1707922668173-1024x647.jpg)
+![Una banda toca ante una bandera cubana; el cantante viste traje y sombrero amarillos](/images/wp/2024/02/kyoko06-1-e1707922668173-1024x647.jpg)
 
 ## Del epílogo de "KYOKO" (Shueisha)
 

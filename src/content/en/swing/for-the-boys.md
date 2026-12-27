@@ -21,13 +21,13 @@ She had been posting on a Korean War remembrance page on Facebook; her visits to
 
 <div class="gallery-4col">
 
-[![](/images/wp/2026/05/korea2.jpg)](/images/wp/2026/05/korea2.jpg)
+[![Monica Lewis singing on stage before a large crowd of soldiers](/images/wp/2026/05/korea2.jpg)](/images/wp/2026/05/korea2.jpg)
 
-[![](/images/wp/2026/05/korea1.jpg)](/images/wp/2026/05/korea1.jpg)
+[![Monica Lewis in a military cap, smiling over her shoulder](/images/wp/2026/05/korea1.jpg)](/images/wp/2026/05/korea1.jpg)
 
-[![](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)
+[![Monica Lewis at a long dinner table with soldiers in a tent](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)](/images/wp/2026/05/monica-lewis-thanks-giving.jpg)
 
-[![](/images/wp/2026/05/monica_danny03.jpg)](/images/wp/2026/05/monica_danny03.jpg)
+[![Monica Lewis and Danny Kaye smiling at a microphone](/images/wp/2026/05/monica_danny03.jpg)](/images/wp/2026/05/monica_danny03.jpg)
 
 </div>
 
@@ -39,7 +39,7 @@ She had been posting on a Korean War remembrance page on Facebook; her visits to
 
 <div class="seeingyou-image">
 
-[![](/images/wp/2026/05/neverforgotten.jpg)](/images/wp/2026/05/neverforgotten.jpg)
+[![Monica Lewis's Facebook post, NEVER FORGOTTEN, with a photo of the Memorial Cross](/images/wp/2026/05/neverforgotten.jpg)](/images/wp/2026/05/neverforgotten.jpg)
 
 </div>
 
@@ -105,7 +105,7 @@ So please – remember us.
 
 <div class="poem-image">
 
-![](/images/wp/2026/05/koreanwar.jpg) 
+![Statues of soldiers at the Korean War Veterans Memorial in Washington, D.C.](/images/wp/2026/05/koreanwar.jpg) 
 
 *The Korean War Veterans Memorial in Washington, D.C (visited in 2013)*
 
@@ -141,7 +141,7 @@ There are several sculptures and other works of art that are well worth a visit.
 
 <div class="bridging-image">
 
-![](/images/wp/2026/05/monica-and-me.jpg)
+![Monica Lewis and Seina embracing and smiling at lunch](/images/wp/2026/05/monica-and-me.jpg)
 
 </div>
 
@@ -159,7 +159,7 @@ I had a lovely lunch recently with my Facebook friend and fellow vocalist / huma
 
 <div class="okay90-image">
 
-![](/images/wp/2026/05/monicaCD-1024x943.jpg)
+![Monica Lewis holding two CDs, Thanks for the Memory and I Have a Dream](/images/wp/2026/05/monicaCD-1024x943.jpg)
 
 </div>
 

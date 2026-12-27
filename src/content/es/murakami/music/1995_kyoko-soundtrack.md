@@ -5,7 +5,7 @@ wp_id: 16301
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/01/1995-KYOKO_500.jpg)
+![Portada de la banda sonora original de KYOKO](/images/wp/2024/01/1995-KYOKO_500.jpg)
 
 **"KYOKO" Original Soundtrack**  
 **(1995-1996)**

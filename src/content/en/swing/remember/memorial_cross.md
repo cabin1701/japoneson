@@ -62,7 +62,7 @@ Warm regards,
 
 Seina
 
-![](/images/wp/2024/04/121226W9Q9761_1000-683x1024.jpg)
+![Seina crouching on the steps below the Memorial Cross in Kokura](/images/wp/2024/04/121226W9Q9761_1000-683x1024.jpg)
 
 ---
 
@@ -94,7 +94,7 @@ I now need to get to some of those other pressing matters.
 
 Tom Thiel
 
-![](/images/wp/2024/04/koreanwar01-e1713443631159.jpg)
+![Seina's letter published in TARO LEAF, the magazine of the 24th Infantry Division Association](/images/wp/2024/04/koreanwar01-e1713443631159.jpg)
 
 ---
 

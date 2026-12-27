@@ -47,4 +47,4 @@ wp_parent: 17150
 >
 > — Kyoko (from the novel)
 
-![](/images/wp/2026/05/kyoko-dancin-BW02.jpg)
+![A scene from KYOKO: a girl and a man dancing behind a bench](/images/wp/2026/05/kyoko-dancin-BW02.jpg)

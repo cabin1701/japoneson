@@ -5,7 +5,7 @@ wp_id: 16356
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/01/1992_nueva.jpg)
+![Cover of the album Nueva Generación by NG La Banda](/images/wp/2024/01/1992_nueva.jpg)
 
 Nueva Generación  
 NG La Banda  

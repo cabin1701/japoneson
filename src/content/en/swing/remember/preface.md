@@ -5,7 +5,7 @@ wp_id: 17727
 wp_parent: 1022
 ---
 
-![](/images/wp/2024/04/preface_don_seina.jpg)
+![Donald Versaw as a young U.S. Marine, and Seina in a kimono](/images/wp/2024/04/preface_don_seina.jpg)
 
 In 1999, through my musical activities in the United States, I met [Donald Versaw](https://japoneson.com/en/mystery/macarthur/donald-versaw/), a U.S. Marine veteran living in California. During the Pacific War, he was forced to work as a prisoner of war in a coal mine in Iizuka. In 2011, I happened to discover that in the fall of 2010, at the age of 89, he had visited Japan as part of the Japanese government's invitation program for former POWs. Realizing he was still alive, I immediately contacted the relevant organizations.
 

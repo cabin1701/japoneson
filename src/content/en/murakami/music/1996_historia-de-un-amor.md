@@ -5,7 +5,7 @@ wp_id: 16505
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/02/1996_javierolmo.jpg)
+![Cover of the album Historia de un Amor by Javier Olmo](/images/wp/2024/02/1996_javierolmo.jpg)
 
 Historia de un Amor  
 Javier Olmo  
@@ -44,7 +44,7 @@ Pepe Olmo, que hace el coro en "Suavito," es el antiguo vocalista secundario de 
 
 Ryu Murakami
 
-![](/images/wp/2024/02/1996_javier_back-298x300.jpg)
+![Back cover of Historia de un Amor by Javier Olmo, with the track list](/images/wp/2024/02/1996_javier_back-298x300.jpg)
 
 </div>
 

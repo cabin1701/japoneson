@@ -5,7 +5,7 @@ wp_id: 16450
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/02/1995-bruja.jpg)
+![Portada del álbum La Bruja de NG La Banda](/images/wp/2024/02/1995-bruja.jpg)
 
 LA BRUJA  
 NG La Banda  
@@ -67,7 +67,7 @@ Superando con creces el concepto de "salsa," revelan el verdadero significado qu
 
 Ryu Murakami
 
-![](/images/wp/2024/02/1995bruja02_1000.jpg)
+![Libreto de La Bruja: fotos del estudio de grabación](/images/wp/2024/02/1995bruja02_1000.jpg)
 
 </div>
 

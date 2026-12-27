@@ -43,4 +43,4 @@ Así fue como "yo" destruí muchas de las cosas que había dentro de mí, y las 
 
 
 
-![](/images/wp/2026/05/IMG_2210-1024x768.jpg)
+![Seina, con dos hombres que conversan junto a un muro de bloques](/images/wp/2026/05/IMG_2210-1024x768.jpg)

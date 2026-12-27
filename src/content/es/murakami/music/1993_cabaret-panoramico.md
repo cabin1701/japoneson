@@ -5,7 +5,7 @@ wp_id: 16374
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/02/1993NG.jpg)
+![Portada del álbum Cabaret Panorámico (Échale Limón) de NG La Banda](/images/wp/2024/02/1993NG.jpg)
 
 Cabaret Panorámico (Échale Limón)  
 NG La Banda  
@@ -50,7 +50,7 @@ Casi todo lo que escuchamos a diario en este país difícilmente puede llamarse 
 
 "Yo participé en fundar [Los Van Van](/es/murakami/music/1994-los-van-van-1974/) y luego entré en Irakere. La verdad es que tenía decidido un viaje de estudio a Checoslovaquia, pero se canceló por mala conducta. Probablemente tocar música cubana a espaldas de los profesores, esas cosas, no había caído bien. Los Van Van e Irakere son de tipos distintos, pero ambas eran bandas top que representaban a Cuba; y a partir de mediados de los años 80, junto con mis viejos amigos de la escuela de música, formé una banda de sesión y empecé a tocar jazz. Esa fue la matriz de NG La Banda."
 
-![](/images/wp/2024/02/1993-NG-Tosco.jpg)
+![José Luis Cortés (TOSCO) trabaja en una mesa del estudio](/images/wp/2024/02/1993-NG-Tosco.jpg)
 
 Los miembros que reunió José Luis eran realmente un grupo tremendo.
 

@@ -5,7 +5,7 @@ wp_id: 16313
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/01/1994-jose-luis_500.jpg)
+![Portada del álbum "The Man" who called "TOSCO" de José Luis Cortés](/images/wp/2024/01/1994-jose-luis_500.jpg)
 
 **"The Man" who called "TOSCO"  
 José Luis Cortés**  
@@ -98,7 +98,7 @@ Sentí solo la música — es decir, solo los sonidos combinados de diversas man
 
 Así fue como, a través de la música cubana, pude despertar a "la música." Un receptor que ha aprendido una vez el camino al orgasmo llega, con toda naturalidad, a emitir los juicios más simples posibles, sin importar el género.
 
-![](/images/wp/2024/01/1994-jose-luis_photo-1024x513.jpg)
+![Libreto de "The Man" who called "TOSCO": fotos de los músicos y una pintura de un faro de La Habana](/images/wp/2024/01/1994-jose-luis_photo-1024x513.jpg)
 
 
 ### Música que sigue sin fin

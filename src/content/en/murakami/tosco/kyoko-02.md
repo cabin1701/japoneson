@@ -6,7 +6,7 @@ wp_parent: 19824
 ---
 
 
-![](/images/wp/2024/02/01b-e1707982539922.jpg)
+![José Luis Cortés (TOSCO) leaning on a table and Ryu Murakami standing behind him in a studio, both looking up](/images/wp/2024/02/01b-e1707982539922.jpg)
 
 A few months after I started working on this site, on an impulse, I tried fitting “Ryu Murakami” into the role of [“Kyoko.”](https://japoneson.com/en/murakami/kyoko/) At that moment, I felt as though a puzzle piece had fallen into place.
 

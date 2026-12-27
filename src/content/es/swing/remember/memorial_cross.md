@@ -61,7 +61,7 @@ Un cordial saludo,
 
 Seina
 
-![](/images/wp/2024/04/121226W9Q9761_1000-683x1024.jpg)
+![Seina en cuclillas en la escalinata bajo la Cruz Conmemorativa de Kokura](/images/wp/2024/04/121226W9Q9761_1000-683x1024.jpg)
 
 ---
 
@@ -93,7 +93,7 @@ Ahora necesito atender otros asuntos urgentes.
 
 Tom Thiel
 
-![](/images/wp/2024/04/koreanwar01-e1713443631159.jpg)
+![La carta de Seina publicada en TARO LEAF, la revista de la asociación de la 24.ª División de Infantería](/images/wp/2024/04/koreanwar01-e1713443631159.jpg)
 
 ---
 

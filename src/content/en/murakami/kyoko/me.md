@@ -45,4 +45,4 @@ And so, "I" destroyed many of the things inside me, and regenerated them.
 
 
 
-![](/images/wp/2026/05/IMG_2210-1024x768.jpg)
+![Seina, with two men talking beside a block wall](/images/wp/2026/05/IMG_2210-1024x768.jpg)

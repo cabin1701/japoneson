@@ -7,7 +7,7 @@ wp_parent: 1022
 
 Durante la Guerra del Pacífico (la Gran Guerra del Asia Oriental), numerosos prisioneros de guerra fueron obligados a trabajar en las minas de carbón de Mizumaki, distrito de Onga (en el Campo Sucursal de Prisioneros de Orio). En Mizumaki hubo un gran número de prisioneros neerlandeses, de los cuales 53 perdieron la vida allí. Justo después de la derrota de Japón, y poco antes de la investigación de crímenes de guerra del GHQ, la compañía minera Nittan Takamatsu erigió apresuradamente una cruz en su memoria.
 
-![](/images/wp/2024/04/adf3679deedf4acae1b94e272d7007df-1024x682.jpg)
+![El monumento de la cruz blanca en Mizumaki](/images/wp/2024/04/adf3679deedf4acae1b94e272d7007df-1024x682.jpg)
 
 ### El vínculo entre un superviviente neerlandés y la comunidad local
 
@@ -25,7 +25,7 @@ La amistad cultivada por el Sr. Winkler y Hiroshi Kurokawa sigue sirviendo de pu
 
 ---
 
-![](/images/wp/2024/04/IMG_1324-e1713448175376.jpg)
+![Un anciano holandés rodeado de niños que agitan banderas japonesas](/images/wp/2024/04/IMG_1324-e1713448175376.jpg)
 
 ### Reflexiones personales (2012)
 

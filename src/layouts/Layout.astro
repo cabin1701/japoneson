@@ -865,6 +865,7 @@ const pageJsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [w
   /* Caption pattern: ![]() immediately followed by a paragraph of text */
   main.page-about article p:has(> img:only-child) + p {
     text-align: center;
+    font-style: italic;
     font-size: 0.95rem;
     color: var(--color-muted);
     margin-top: -0.5rem;

@@ -47,4 +47,4 @@ wp_parent: 17150
 >
 > — Kyoko (de la novela)
 
-![](/images/wp/2026/05/kyoko-dancin-BW02.jpg)
+![Escena de KYOKO: una niña y un hombre bailan detrás de un banco](/images/wp/2026/05/kyoko-dancin-BW02.jpg)

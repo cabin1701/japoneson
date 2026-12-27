@@ -12,7 +12,7 @@ hero_subtitle: "Azul casi transparente (1976)"
 
 
 
-![](/images/wp/2024/02/03-e1707925750233.jpg)
+![José Luis Cortés (TOSCO) toca la flauta ante un micrófono](/images/wp/2024/02/03-e1707925750233.jpg)
 
 Drogas. Sexo. Soldados negros americanos. Orgías. Fluidos corporales, saliva, jugos gástricos y vómito. Para mí, "Azul casi transparente" fue un libro sumamente difícil de comprender. Esta vez, al releerlo por primera vez en unos treinta años, me di cuenta de que en esta obra ya había una flauta.
 

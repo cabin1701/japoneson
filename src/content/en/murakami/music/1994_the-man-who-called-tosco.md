@@ -5,7 +5,7 @@ wp_id: 16313
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/01/1994-jose-luis_500.jpg)
+![Cover of the album "The Man" who called "TOSCO" by José Luis Cortés](/images/wp/2024/01/1994-jose-luis_500.jpg)
 
 **"The Man" who called "TOSCO"  
 José Luis Cortés**  
@@ -98,7 +98,7 @@ I felt only the music — that is, only the variously combined sounds — adheri
 
 That is how, through Cuban music, I was able to awaken to "music." A receptor that has once learned the way to orgasm comes, quite naturally, to render the simplest possible judgments, regardless of genre.
 
-![](/images/wp/2024/01/1994-jose-luis_photo-1024x513.jpg)
+![Liner notes of "The Man" who called "TOSCO": photos of the musicians and a painting of a lighthouse in Havana](/images/wp/2024/01/1994-jose-luis_photo-1024x513.jpg)
 
 
 ### Music That Goes On Without End

@@ -98,7 +98,7 @@ The camp also served as temporary housing for seriously ill patients from transp
 
 Immediately after the end of the war, the town of Moji became a burnt-out ruin. Daiyuji Temple at the foot of the mountain, and a mass graveyard halfway up the mountain (owned by the U.S. National Archives)
 
-![](/images/wp/2024/04/5f76d588738d3a1c857b3b20f4c74de2.jpg)
+![Black-and-white photo of bombed ruins and houses below a mountain in Moji](/images/wp/2024/04/5f76d588738d3a1c857b3b20f4c74de2.jpg)
 
 ##### **Shimonoseki Quarantine Station**
 

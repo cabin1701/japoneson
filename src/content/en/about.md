@@ -90,9 +90,9 @@ That's probably why I ended up meeting the people I met. Why the real musicians 
 
 The universe always knows. It arranges the meetings.
 
-![](/images/about/about-ch1-stereo.jpg)
+![Seina with Quincy Jones, holding her CD I Have a Dream](/images/about/about-ch1-stereo.jpg)
 
-2013. Quincy Jones. The universe always collects its foreshadowing at exactly the right moment.
+2013\. Quincy Jones. The universe always collects its foreshadowing at exactly the right moment.
 
 #### [Return to Table of Contents](#table-of-contents)
 
@@ -168,7 +168,7 @@ I quit in three months. Ha.
 
 But at that job, I visited a place called Ryozen Kannon. I didn't know it then. Twenty-five years later, that one visit became the single shared language — the only thread — connecting my path to the journey of the former POWs I would spend years trying to remember.
 
-![](/images/about/about-ch2-prayer.jpg)
+![New staff of Teisan Kanko lined up before the Ryozen Kannon in Kyoto (1987)](/images/about/about-ch2-prayer.jpg)
 
 Teisan Kanko Entrance Ceremony (1987)
 
@@ -220,7 +220,7 @@ Past ten o'clock at night. I stepped out of the car in front of The Whitby.
 
 Years later, I learned that The Whitby was where "Sentimental Journey" was written.
 
-![](/images/about/about-ch3-ny1989.jpg)
+![Seina outside the Wellington Hotel in New York (1989), with a passer-by on the right](/images/about/about-ch3-ny1989.jpg)
 
 In front of the Wellington Hotel (1989)
 
@@ -296,7 +296,7 @@ Artie called after the tape was done.
 
 *"Seina. You were right. That song really is beautiful as a ballad. You were right."*
 
-![](/images/about/about-ch4-legends-1.jpg)
+![Leonard Gaskin, Toya, Seina and Artie Baker (1997)](/images/about/about-ch4-legends-1.jpg)
 
 Leonard Gaskin, Toya, Seina, Artie Baker (1997)
 
@@ -340,7 +340,7 @@ The Yankees won the World Series two days before the recording. I showed up to t
 
 Two days after the recording, I flew back to Japan. The next day, I started working nights at a lounge — hostess work — to raise money for the project.
 
-![](/images/about/about-ch4-legends-2.jpg)
+![Seina with Grady Tate at the recording studio (1998)](/images/about/about-ch4-legends-2.jpg)
 
 At recording studio with Grady Tate (1998)
 
@@ -403,7 +403,7 @@ Mariko-san's name appears in an academic biography of Joe Henderson: ["Joe Hende
 
 *I hadn't known. I just knew she was kind, and honest, and that she loved the music.*
 
-![](/images/about/about-mariko.jpg)
+![Seina with Grady Tate on a bus (1999)](/images/about/about-mariko.jpg)
 
 With Grady Tate (1999) — Photo by Cyrus Chestnut
 

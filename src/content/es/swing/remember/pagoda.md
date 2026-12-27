@@ -7,7 +7,7 @@ wp_parent: 1022
 
 ## La Pagoda de la Paz Mundial
 
-![](/images/wp/2024/04/pagoda01.jpg)
+![La Pagoda de la Paz Mundial en Mekari, Moji](/images/wp/2024/04/pagoda01.jpg)
 
 Una "pagoda" es una torre-relicario budista donde se guardan las cenizas de Buda (shari). En Myanmar se la llama "paya".
 
@@ -36,7 +36,7 @@ El Comité de Construcción de la Pagoda de la Paz Mundial de Moji se estableci�
 
 Los monjes permanecieron residiendo allí, observando estrictamente los 227 preceptos del budismo Theravada (entre ellos el celibato de por vida, comer solo dos veces al día, abstenerse de la política y no tener ningún vínculo con el dinero). Predicaban a los visitantes y oraban cada mañana por el descanso de las almas de quienes perecieron en la Gran Guerra del Asia Oriental.
 
-![](/images/wp/2024/04/pagoda02.jpg)
+![Un farol de piedra en la pagoda, con una inscripción sobre Birmania](/images/wp/2024/04/pagoda02.jpg)
 
 ### Situación actual y rumbo futuro (a 2012)
 La Pagoda de la Paz Mundial de Moji funcionó sin contratiempos durante muchos años. Sin embargo, tras el fallecimiento del venerable sumo sacerdote U Khemin-da en diciembre de 2011, la instalación cerró temporalmente. Esto se debió a dificultades financieras y al envejecimiento de las asociaciones de veteranos que durante tanto tiempo habían sido su principal sostén.
@@ -47,4 +47,4 @@ En paralelo a estos esfuerzos, la Asociación Budista de Myanmar y la Embajada d
 
 Actualmente, los dos monjes se dedican a su labor misionera. A medida que se difunde la noticia de la reapertura, aumenta el número de visitantes de la comunidad local y de otros lugares, y la Pagoda de la Paz Mundial va recuperando gradualmente su antigua vitalidad.
 
-![](/images/wp/2024/04/pagoda03-1.jpg)
+![Dos monjes con túnicas rojas en la escalinata de la pagoda](/images/wp/2024/04/pagoda03-1.jpg)

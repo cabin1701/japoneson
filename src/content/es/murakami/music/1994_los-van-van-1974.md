@@ -5,7 +5,7 @@ wp_id: 16437
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/02/1994-los-vanvan.jpg)
+![Portada del álbum Los Van Van 1974 de Los Van Van](/images/wp/2024/02/1994-los-vanvan.jpg)
 
 LOS VAN VAN 1974  
 1994

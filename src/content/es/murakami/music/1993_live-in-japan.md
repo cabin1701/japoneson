@@ -5,7 +5,7 @@ wp_id: 16411
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/01/1993-live.jpg)
+![Portada del álbum Live in Japan de NG La Banda](/images/wp/2024/01/1993-live.jpg)
 
 NG La Banda Live In Japan  
 1993
@@ -58,7 +58,7 @@ Suban el volumen, escuchen, y prueben a bailar — como un cubano, de manera pos
 
 Ryu Murakami
 
-![](/images/wp/2024/02/1993_Live-in-PHOTO-1024x509.jpg)
+![Libreto de Live in Japan: fotos de los conciertos de NG La Banda y del estudio](/images/wp/2024/02/1993_Live-in-PHOTO-1024x509.jpg)
 
 </div>
 
@@ -101,6 +101,6 @@ Recorded at On Air, Shibuya Tokyo
 
 <div class="murakami-cd-photo-wide">
 
-![](/images/wp/2024/02/1993_NG_03.jpg)
+![Libreto de Live in Japan: el público aplaude en el concierto](/images/wp/2024/02/1993_NG_03.jpg)
 
 </div>

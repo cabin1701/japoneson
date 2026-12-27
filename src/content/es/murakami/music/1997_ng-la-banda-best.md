@@ -5,7 +5,7 @@ wp_id: 16524
 wp_parent: 19932
 ---
 
-![](/images/wp/2024/02/1995_NG-best.jpg)
+![Portada del álbum MURAKAMI's NG La Banda Best de NG La Banda](/images/wp/2024/02/1995_NG-best.jpg)
 
 MURAKAMI’s NG La Banda Best  
 1997
