@@ -42,7 +42,7 @@ Y fue así como este concierto se hizo realidad.
 
 #### **Me gustaría contar con ayuda generosa, amor... y sus instrumentos.**
 
-![](/images/wp/2023/01/IMAGE0042-scaled-e1673080417880.jpg)
+![Seina y Leonard Gaskin](/images/wp/2023/01/IMAGE0042-scaled-e1673080417880.jpg)
 
 Mi nombre es Seina.
 

@@ -112,7 +112,7 @@ Juan Nogueras (Tumbadora)
 Pablo Cortés (Bongo)  
 Guillermo Amores (Güiro)
 
-![](/images/wp/2024/02/1993-NG-03-e1706798499935.jpg)
+![Photo from the CD booklet: the audience clapping at the concert](/images/wp/2024/02/1993-NG-03-e1706798499935.jpg)
 
 ---
 

@@ -13,7 +13,6 @@ hero_title_hidden: true
 
 # From Ryu Murakami
 
-![](/images/wp/2023/01/ryu.jpg)
 
 <p style="font-style:italic;text-align:center;color:#666;font-size:0.95rem;margin:2rem 0 2.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(208,0,0,0.3)">This is an email I received from Ryu Murakami following my 1999 project, <a href="/en/swing/dream/"><em>I Have a Dream… Seina</em></a>.</p>
 

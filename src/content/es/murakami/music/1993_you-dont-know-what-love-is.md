@@ -274,7 +274,7 @@ YO QUIERO QUE TU COMPRENDAS MI AMOR
 QUE ME SIENTO MUY DICHOSA Y MUY FELIZ  
 CUANDO BAILO CON TU CUERPO JUNTO A MÍ
 
-![](/images/wp/2024/01/1993-xiomara-laugart_photo-1024x509.jpg)
+![Libreto del CD You Don't Know What Love Is: fotos de los músicos y de Ryu Murakami durante la grabación](/images/wp/2024/01/1993-xiomara-laugart_photo-1024x509.jpg)
 
 ---
 

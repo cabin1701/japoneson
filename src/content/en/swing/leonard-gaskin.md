@@ -42,7 +42,7 @@ And that is how this concert came to life.
 
 #### **I would like to have some generous help, love… and your instruments.**
 
-![](/images/wp/2023/01/IMAGE0042-scaled-e1673080417880.jpg)
+![Seina and Leonard Gaskin](/images/wp/2023/01/IMAGE0042-scaled-e1673080417880.jpg)
 
 My name is Seina.
 
