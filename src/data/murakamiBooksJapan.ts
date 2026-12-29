@@ -230,7 +230,7 @@ export const japanBooks = [
     },
     {
       "ja": "トパーズ（1988）",
-      "en": "Topaz ＊",
+      "en": "Topaz",
       "es": "Topacio ＊"
     },
     {
