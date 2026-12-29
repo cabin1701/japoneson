@@ -53,7 +53,7 @@ export const japanBooks = [
     },
     {
       "ja": "イビサ（1992）",
-      "en": "Ibiza ＊",
+      "en": "Ibiza",
       "es": "Ibiza ＊"
     },
     {
@@ -63,7 +63,7 @@ export const japanBooks = [
     },
     {
       "ja": "エクスタシー（1993）",
-      "en": "Ecstasy ＊",
+      "en": "Ecstasy",
       "es": "Éxtasis ＊"
     },
     {
@@ -98,7 +98,7 @@ export const japanBooks = [
     },
     {
       "ja": "KYOKO（1995）",
-      "en": "KYOKO ＊",
+      "en": "KYOKO",
       "es": "KYOKO ＊"
     },
     {
@@ -108,12 +108,12 @@ export const japanBooks = [
     },
     {
       "ja": "メランコリア（1996）",
-      "en": "Melancholia ＊",
+      "en": "Melancholia",
       "es": "Melancolía ＊"
     },
     {
       "ja": "ラブ＆ポップ　トパーズⅡ（1996）",
-      "en": "Love & Pop: Topaz II ＊",
+      "en": "Love & Pop: Topaz II",
       "es": "Love & Pop: Topacio II ＊"
     },
     {
@@ -128,7 +128,7 @@ export const japanBooks = [
     },
     {
       "ja": "ストレンジデイズ（1997）",
-      "en": "Strange Days ＊",
+      "en": "Strange Days",
       "es": "Días extraños ＊"
     },
     {
@@ -138,7 +138,7 @@ export const japanBooks = [
     },
     {
       "ja": "ライン（1998）",
-      "en": "Lines ＊",
+      "en": "The Line",
       "es": "Líneas ＊"
     },
     {
@@ -148,22 +148,22 @@ export const japanBooks = [
     },
     {
       "ja": "共生虫（2000）",
-      "en": "Parasites ＊",
+      "en": "Parasites",
       "es": "Parásitos ＊"
     },
     {
       "ja": "タナトス（2001）",
-      "en": "Thanatos ＊",
+      "en": "Thanatos",
       "es": "Tánatos ＊"
     },
     {
       "ja": "最後の家族（2001）",
-      "en": "The Last Family ＊",
+      "en": "Out of Home",
       "es": "La última familia ＊"
     },
     {
       "ja": "THE MASK CLUB（2001）",
-      "en": "THE MASK CLUB ＊",
+      "en": "THE MASK CLUB",
       "es": "THE MASK CLUB ＊"
     },
     {
@@ -198,7 +198,7 @@ export const japanBooks = [
     },
     {
       "ja": "オールド・テロリスト（2015）",
-      "en": "Old Terrorist ＊",
+      "en": "Old Terrorist",
       "es": "El viejo terrorista ＊"
     },
     {
@@ -208,7 +208,7 @@ export const japanBooks = [
     },
     {
       "ja": "ユーチューバー（2023）",
-      "en": "YouTuber ＊",
+      "en": "YouTuber",
       "es": "YouTuber ＊"
     }
   ],
@@ -282,7 +282,7 @@ export const japanBooks = [
   [
     {
       "ja": "アメリカン★ドリーム（1985）",
-      "en": "American★Dream ＊",
+      "en": "American★Dream",
       "es": "American★Dream ＊"
     },
     {
@@ -292,7 +292,7 @@ export const japanBooks = [
     },
     {
       "ja": "テニスボーイ・アラウンド・ザ・ワールド（1987）",
-      "en": "Tennis Boy Around the World ＊",
+      "en": "Tennis Boy Around the World",
       "es": "El chico del tenis alrededor del mundo ＊"
     },
     {
@@ -322,7 +322,7 @@ export const japanBooks = [
     },
     {
       "ja": "フィジカル・インテンシティ 1-5（1998-2002）",
-      "en": "Physical Intensity 1–5 ＊",
+      "en": "Physical Intensity 1–5",
       "es": "Physical Intensity 1–5 ＊"
     },
     {
@@ -397,12 +397,12 @@ export const japanBooks = [
     },
     {
       "ja": "ラストワルツ（2015）",
-      "en": "Last Waltz ＊",
+      "en": "Last Waltz",
       "es": "El último vals ＊"
     },
     {
       "ja": "星に願いを、いつでも夢を（2016）",
-      "en": "Wish upon a Star, Dream Anytime ＊",
+      "en": "When You Wish upon a Star, Dream Anytime ＊",
       "es": "Pide a una estrella, sueña siempre ＊"
     },
     {
@@ -438,6 +438,11 @@ export const japanBooks = [
       "es": "Hotel Raffles: Guion (con Hisashi Nozawa) ＊"
     },
     {
+      "ja": "シボネイ 遥かなるキューバ（1991）",
+      "en": "CIBONEYES",
+      "es": "CIBONEYES"
+    },
+    {
       "ja": "セビロとルージュと秘密の手紙（1992）",
       "en": "Business Suit, Rouge, and a Secret Letter ＊",
       "es": "El traje, el carmín y la carta secreta ＊"
@@ -450,7 +455,7 @@ export const japanBooks = [
     {
       "ja": "新世界のビート　快楽のキューバ音楽ガイド（1993）",
       "en": "The Beat of the New World: A Guide to the Pleasures of Cuban Music ＊",
-      "es": "El ritmo del Nuevo Mundo: Guía del placer de la música cubana ＊"
+      "es": "El ritmo del Nuevo Mundo"
     },
     {
       "ja": "KYOKOの軌跡　神が試した映画（1996）",
@@ -463,9 +468,9 @@ export const japanBooks = [
       "es": "La maravillosa Jennifer ＊"
     },
     {
-      "ja": "バイオテック・レイヤード（1998）",
-      "en": "Biotech Layered ＊",
-      "es": "Biotech Layered ＊"
+      "ja": "バイオティック レイヤード（1998）",
+      "en": "Biotic Layered",
+      "es": "Biotic Layered ＊"
     },
     {
       "ja": "あの金で何が買えたか　バブル・ファンタジー（1999）",
@@ -484,7 +489,7 @@ export const japanBooks = [
     },
     {
       "ja": "ストレイト・ストーリー（2000）",
-      "en": "The Straight Story ＊",
+      "en": "The Straight Story",
       "es": "Una historia sencilla ＊"
     },
     {
@@ -504,7 +509,7 @@ export const japanBooks = [
     },
     {
       "ja": "盾（シールド）（2006）",
-      "en": "The Shield ＊",
+      "en": "Shield",
       "es": "El escudo ＊"
     },
     {
