@@ -29,7 +29,7 @@ interface Props {
   imageAlt?: string;
   // 2026-07-31 追加。文字の影。既定は黒（従来どおり）。
   // 'light' にすると白い光になる。明るい写真に濃い影を落とすと重く見えるため。
-  glow?: 'dark' | 'light';
+  glow?: 'dark' | 'light' | 'title';  // 'title' は題の影だけ白
   // 2026-08-21 追加。HERO のタイトルを出さない。
   // HERO は h1 を持っているので、隠すと本文側で h1 を立て直す必要がある
   // （[...slug].astro は HERO がある時、自分の h1 を出さないため）。
@@ -277,6 +277,7 @@ const titleStyle = [
   .p-hero[data-align="center"] .subtitle { margin: 0 auto; }
 
   /* 明るい写真の上では、黒い影より白い光の方が軽い */
+  .p-hero[data-glow="title"] .p-hero-title,
   .p-hero[data-glow="light"] .p-hero-title {
     text-shadow: 0 0 18px rgba(255, 255, 255, 0.95), 0 0 6px rgba(255, 255, 255, 0.9);
   }
