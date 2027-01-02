@@ -4,7 +4,7 @@ date: 2022-04-25T02:00:00Z
 hero: "images/essay/2022/04/women-of-the-heike-day-3.jpg"
 lang: es
 category: ["Mystery Entertainment", "La Historia de los Heike"]
-tags: ["Las mujeres del clan Heike — Kioto", "La Historia de los Heike"]
+tags: ["Las mujeres del clan Heike — Kioto", "La Historia de los Heike", "Segunda Guerra Mundial", "Historia de guerra", "Prisioneros de guerra"]
 ---
 
 El día 3 es el templo Choraku-ji, donde Tokuko (Kenreimon-in, también conocida como Taira no Tokuko) —la hija de Taira no Kiyomori y madre del emperador Antoku— fue sacada viva del mar por las fuerzas Genji en Dan-no-ura, llevada de regreso a Kioto, se cortó el cabello y se convirtió en monja.
